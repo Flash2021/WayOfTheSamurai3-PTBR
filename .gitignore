@@ -9,3 +9,4 @@ teste/
 instalador/arquivos/
 instalador/saida/
 __pycache__/
+*.log
