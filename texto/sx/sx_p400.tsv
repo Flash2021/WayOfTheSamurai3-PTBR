@@ -1,0 +1,88 @@
+Script/scenario/p400/C00_2_01.sx#7	おいッ！~n貴様が持っているその小箱	Hey! What's with the box?	SetTelopTable
+Script/scenario/p400/C00_2_01.sx#32	それはなんだ？！	What is that?	SetTelopTable
+Script/scenario/p400/C00_2_01.sx#44	なんだとは？	What is it?	SetTelopTable
+Script/scenario/p400/C00_2_01.sx#69	ただ 薬が入っているだけだが	It just contains some medicine...	SetTelopTable
+Script/scenario/p400/C00_2_01.sx#81	俺が言っているのは~nその箱の蒔絵のことだ！	I'm not talking about the contents,~nI'm talking about the markings on it!	SetTelopTable
+Script/scenario/p400/C00_2_01.sx#106	それは 桜井の家紋ではないか！	Isn't that the family crest of~nthe Sakurai Clan?	SetTelopTable
+Script/scenario/p400/C00_2_01.sx#157	俺は知っているぞ	I know about you.	SetTelopTable
+Script/scenario/p400/C00_2_01.sx#169	貴様がかつて~n桜井の三本刀と呼ばれていたことをな	You used to be one of the ^Three Swords of~nthe Sakurai Clan,^ if I remember correctly.	SetTelopTable
+Script/scenario/p400/C00_2_01.sx#181	おかしいと思っていたのだ	I always thought it strange...	SetTelopTable
+Script/scenario/p400/C00_2_01.sx#206	桜井の忠臣が~n藤森家に仕官するなどな！	that a Sakurai loyalist, would~nserve the Fujimori Clan!	SetTelopTable
+Script/scenario/p400/C00_2_01.sx#218	昔の話はよしてもらおう	That's enough talk of the past.	SetTelopTable
+Script/scenario/p400/C00_2_01.sx#243	今の拙者は~n大殿に忠誠を誓っている	My allegiance, now lies with our lord.	SetTelopTable
+Script/scenario/p400/C00_2_01.sx#255	小箱も便利だから使っているだけ……	This box has no real meaning.	SetTelopTable
+Script/scenario/p400/C00_2_01.sx#307	下種の勘ぐりはやめてくれ	Quit it with your petty suspicions.	SetTelopTable
+Script/scenario/p400/C00_2_01.sx#338	下種の勘ぐりだと？	^Petty suspicions^?	SetTelopTable
+Script/scenario/p400/C00_2_01.sx#363	どうかな……	We'll see about that.	SetTelopTable
+Script/scenario/p400/C00_2_01.sx#375	貴様の魂胆など~nわかっているのだぞ	I'm on to you and your ulterior motives.	SetTelopTable
+Script/scenario/p400/C00_2_01.sx#387	なにを根拠にしての~nその物言いだ？	And on what do you base your accusations?	SetTelopTable
+Script/scenario/p400/C00_2_01.sx#412	なにか証拠でもあるのか？	Do you have any proof?	SetTelopTable
+Script/scenario/p400/C00_2_01.sx#424	証拠もないのに ~nおかしな言いがかりは やめてもらおう	Unless you have proof,~ndon't bother me with your accusations.	SetTelopTable
+Script/scenario/p400/C00_2_01.sx#449	迷惑だ	I'm busy.	SetTelopTable
+Script/scenario/p400/C00_2_01.sx#474	いつか貴様の尻尾を~nつかんでやるぞ！	Every rat eventually gets trapped!	SetTelopTable
+Script/scenario/p400/C00_2_01.sx#1085	なんだ 貴様~nなにか言いたいことでもありそうだな	What do you want? It looks like you've~ngot something on your mind.	SetTelopTable
+Script/scenario/p400/C00_2_01.sx#1110	どうした？	Well, what is it?	SetTelopTable
+Script/scenario/p400/C00_2_01.sx#1235	その家紋 高種村で見た	I saw that crest in Takatane Village.	SetTalkSelect
+Script/scenario/p400/C00_2_01.sx#1236	いや……なにも……	Oh... it's nothing...	SetTalkSelect
+Script/scenario/p400/C00_2_01.sx#1267	役立たずが！	Useless!	SetTelopTable
+Script/scenario/p400/C00_2_01.sx#1279	どいつも こいつも……	Every last one of you!	SetTelopTable
+Script/scenario/p400/C00_2_01.sx#1291	おぬし まさか……	I know you...	SetTelopTable
+Script/scenario/p400/C00_2_01.sx#1316	いや なんでもない……	No, I must be mistaken...	SetTelopTable
+Script/scenario/p400/C00_2_01.sx#1456	どうやら尻尾をつかんだようだ	It looks like I've finally caught you.	SetTelopTable
+Script/scenario/p400/C00_2_01.sx#1468	信之助 首を洗って待っていろ	Shinnosuke... Prepare to lose your head.	SetTelopTable
+Script/scenario/p400/C00_2_01.sx#1480	よし ただちに高種村へ向かうぞ	Perfect. We'll leave for~nTakatane Village right now.	SetTelopTable
+Script/scenario/p400/C00_2_01.sx#1505	貴様もこい！	You're coming, too!	SetTelopTable
+Script/scenario/p400/C00_2_01.sx#1517	これで……	I suppose...	SetTelopTable
+Script/scenario/p400/C00_2_01.sx#1542	我が夢も幻と消えるか……	My dream was... never meant to be...	SetTelopTable
+Script/scenario/p400/D00_3_00.sx#32	来たな	You're here.	SetTelopTable
+Script/scenario/p400/D00_3_00.sx#44	おぬしもやれ~n飲めぬとは言わせんぞ	Join me. I won't take no for an answer.	SetTelopTable
+Script/scenario/p400/D00_3_00.sx#93	儂が酔っているかどうか気になるか？	Are you wondering whether I'm drunk or not?	SetTelopTable
+Script/scenario/p400/D00_3_00.sx#130	酒の十斗や二十斗で~n酔うような儂ではない	I'm not the type to just sit and drink all day.	SetTelopTable
+Script/scenario/p400/D00_3_00.sx#142	儂は もっとべつのものに 酔うておる	I'm drunk... on something more than sake!	SetTelopTable
+Script/scenario/p400/D00_3_00.sx#167	十の初陣以来 あまたの戦場で戦い	Since my first battle, at the age of 10,	SetTelopTable
+Script/scenario/p400/D00_3_00.sx#219	千と二十の首級をあげてきた儂よ	I've taken over 1,000 heads.	SetTelopTable
+Script/scenario/p400/D00_3_00.sx#250	それが成せたは 初陣より此の方	That was only possible,~nbecause of my natural thirst,	SetTelopTable
+Script/scenario/p400/D00_3_00.sx#275	激しく酔うておるからに他ならん……	for complete and total power!	SetTelopTable
+Script/scenario/p400/D00_3_00.sx#287	天下取りという夢にな	I will rule all these lands.	SetTelopTable
+Script/scenario/p400/D00_3_00.sx#324	蘭  これよりは 漢の話よ	Araragi, only the men shall talk now.	SetTelopTable
+Script/scenario/p400/D00_3_00.sx#349	下がっておれ	Leave us alone.	SetTelopTable
+Script/scenario/p400/D00_3_00.sx#804	あれはな	She is...	SetTelopTable
+Script/scenario/p400/D00_3_00.sx#816	天下取りのために買った女よ	part of my plan to rule this land.	SetTelopTable
+Script/scenario/p400/D00_3_00.sx#828	高貴な血を受け継ぎ 位だけは高い	She's of royal blood, and holds a high rank.	SetTelopTable
+Script/scenario/p400/D00_3_00.sx#878	いずれ儂が天下を治めるときに~nいろいろと役にたつ	She'll be useful to me...~nonce my plan succeeds.	SetTelopTable
+Script/scenario/p400/D00_3_00.sx#890	いま 天に手をとどかそうとするは ~n儂と信長のみ	Only... Nobunaga and I are in~na position, to become ruler.	SetTelopTable
+Script/scenario/p400/D00_3_00.sx#915	だが 天はひとつ	However, there is only one land.	SetTelopTable
+Script/scenario/p400/D00_3_00.sx#940	いずれ どちらかが倒れるは宿命	Eventually, one shall fall.	SetTelopTable
+Script/scenario/p400/D00_3_00.sx#952	どうだ？ おぬし	So I ask... will you...	SetTelopTable
+Script/scenario/p400/D00_3_00.sx#977	どちらが天下を取るか	stand by my side,	SetTelopTable
+Script/scenario/p400/D00_3_00.sx#989	儂の隣で見定めてみぬか？	and help make sure that ruler is me?	SetTelopTable
+Script/scenario/p400/D00_3_00.sx#1399	ほう 儂に牙をむくか？	You dare to challenge me?	SetTelopTable
+Script/scenario/p400/D00_3_00.sx#1456	うむ 随分とおもしろい余興だ	This is very interesting.	SetTelopTable
+Script/scenario/p400/D00_3_00.sx#1468	酒の肴くらいにはなるだろうて	This should go well with the sake.	SetTelopTable
+Script/scenario/p400/D00_3_00.sx#1493	できれば	I only hope that...	SetTelopTable
+Script/scenario/p400/D00_3_00.sx#1518	儂の酔いを醒ますほどの~n強者であって欲しいものだが……	You can fight hard enough to~nallow me to sober up a little.	SetTelopTable
+Script/scenario/p400/D00_3_00.sx#1689	おぬしも舞うというのか	You think you can best me?	SetTelopTable
+Script/scenario/p400/D00_3_00.sx#1701	よかろう 相手をしてやる	Very well, then face me.	SetTelopTable
+Script/scenario/p400/D00_3_00.sx#1713	だが この舞は命がけぞ	However, this could prove fatal.	SetTelopTable
+Script/scenario/p400/D00_3_00.sx#1738	儂かおぬし……	For either you...	SetTelopTable
+Script/scenario/p400/D00_3_00.sx#1750	どちらかのな！	No, just for you...	SetTelopTable
+Script/scenario/p400/D00_3_00.sx#1915	なんだと……	What?	SetTelopTable
+Script/scenario/p400/D00_3_00.sx#1940	この儂がこんな……	This can't be... I...	SetTelopTable
+Script/scenario/p400/D00_3_00.sx#1952	こんなところ……で……	Not... here...	SetTelopTable
+Script/scenario/p400/D00_3_00.sx#1964	おぬし 強いのう	You must be very powerful.	SetTelopTable
+Script/scenario/p400/D00_3_00.sx#1989	あの主膳を倒すとは……	I didn't expect Shuzen's death...	SetTelopTable
+Script/scenario/p400/D00_3_00.sx#2001	じゃが 頭は悪いようじゃ	However, you are also very foolish...	SetTelopTable
+Script/scenario/p400/D00_3_00.sx#2026	今の天奈に 主膳の力はまだ必要	Amana still needs Shuzen's power.	SetTelopTable
+Script/scenario/p400/D00_3_00.sx#2038	主膳が倒れた今 信長は一気に~n天奈に攻め込んでくるじゃろうな	With Shuzen dead, Nobunaga will~nnot hesitate to attack Amana.	SetTelopTable
+Script/scenario/p400/D00_3_00.sx#2063	それを止め 押し戻す力は 	And there is no other in Amana,	SetTelopTable
+Script/scenario/p400/D00_3_00.sx#2088	この国にはないぞぇ……	with the power to stop him...	SetTelopTable
+Script/scenario/p400/D00_3_00.sx#2392	なぜ とどめを刺さん……	Why didn't you kill me?	SetTelopTable
+Script/scenario/p400/D00_3_00.sx#2404	甘いわ！	You fool!	SetTelopTable
+Script/scenario/p400/D00_3_00.sx#2429	そのような考えで ~n乱世を生き抜くことができるか！	Do you think that honor alone~ncan calm such a chaotic world?	SetTelopTable
+Script/scenario/p400/D00_3_00.sx#2518	生きのびたくば……	If you want to survive...	SetTelopTable
+Script/scenario/p400/D00_3_00.sx#2530	非情になれ……	you must throw away your humanity...	SetTelopTable
+Script/scenario/p400/D00_3_00.sx#2542	それが……できねば……	If you can't do that...	SetTelopTable
+Script/scenario/p400/D00_3_00.sx#2554	滅ぶ…まで……！	Then you are doomed!	SetTelopTable
+Script/scenario/p400/D00_3_00.sx#2621	おぬし 思いきりが悪い上に~n頭も悪いようじゃな	You are a very stupid samurai.~nFar more foolish than I thought.	SetTelopTable
+Script/scenario/p400/D00_3_00.sx#2646	主膳がおらんで~nどう信長に対抗するつもりじゃ	Without Shuzen, how do you~nexpect to fight Nobunaga?	SetTelopTable
+Script/scenario/p400/D00_3_00.sx#2671	わらわは こんな小国と~n心中するつもりはないぞぇ	I'm not going to stay in such~na small, worthless country!	SetTelopTable

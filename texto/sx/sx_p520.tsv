@@ -1,0 +1,48 @@
+Script/scenario/p520/E00_4_01b.sx#7	待て！~n貴様ら 何者だ！	Wait! Who are you?!	SetTelopTable
+Script/scenario/p520/E00_4_01b.sx#71	一気に行くぞ	Ready?	SetTelopTable
+Script/scenario/p520/E00_4_01b.sx#96	ここで手間取っていたら~n主膳までは届かない！	We can't waste time here,~nwe'll never make it to Shuzen!	SetTelopTable
+Script/scenario/p520/E00_4_01b.sx#108	敵襲だ！ であえ！	We're under attack!	SetTelopTable
+Script/scenario/p520/E00_4_01b.sx#133	ちっ 見つかったか	They found us!	SetTelopTable
+Script/scenario/p520/E00_4_01b.sx#158	私の背中はおまえに預ける~n任せたぞ！	I trust your strength.~nDon't let me down!	SetTelopTable
+Script/scenario/p520/E00_4_01b.sx#183	曲者だー！ であえー！	Ruffians! Get them! Get them!	SetTelopTable
+Script/scenario/p520/E00_4_01b.sx#221	おのれ 曲者め！	You ruffian!	SetTelopTable
+Script/scenario/p520/E00_4_01b.sx#246	たった二人で何のつもりか？！	What do you two, hope to accomplish alone?!	SetTelopTable
+Script/scenario/p520/E00_4_01c.sx#7	ほう 妙に城内が騒がしいと思って~n来てみれば……	I heard something inside the castle.	SetTelopTable
+Script/scenario/p520/E00_4_01c.sx#45	なかなか面白い舞を~n舞っている者がいるではないか	Well, I see you two are adding~nsome entertainment.	SetTelopTable
+Script/scenario/p520/E00_4_01c.sx#70	藤森主膳！	Shuzen Fujimori!	SetTelopTable
+Script/scenario/p520/E00_4_01c.sx#95	それにしても	Even so...	SetTelopTable
+Script/scenario/p520/E00_4_01c.sx#120	たった二匹のアリに~nここまで攻め込まれるとは……	Letting two rats come attack us...	SetTelopTable
+Script/scenario/p520/E00_4_01c.sx#132	我が兵の不甲斐ないことよ	How disappointing our soldiers are!	SetTelopTable
+Script/scenario/p520/E00_4_01c.sx#157	おまえたちには見込みがある	You two, however, have impressed me.	SetTelopTable
+Script/scenario/p520/E00_4_01c.sx#182	どうだ 儂の配下とならんか？	What do you say?~nWill you serve me?	SetTelopTable
+Script/scenario/p520/E00_4_01c.sx#194	黙れ！	Shut up!	SetTelopTable
+Script/scenario/p520/E00_4_01c.sx#219	私は おまえを殺すために~n今まで生きてきたんだ！	I've waited my whole life to kill you!	SetTelopTable
+Script/scenario/p520/E00_4_01c.sx#231	ふん 復讐だと……	A revenge?	SetTelopTable
+Script/scenario/p520/E00_4_01c.sx#256	つまらん！	Nonsense!	SetTelopTable
+Script/scenario/p520/E00_4_01c.sx#268	後ろばかり見ている者が~nこの儂を倒せると思うか！	How can someone so tormented~nby the past, defeat me?!	SetTelopTable
+Script/scenario/p520/E00_4_01c.sx#664	おまえのような者を~nこれまでに何度も屠ってきた……	I've killed many like yourself in the past...	SetTelopTable
+Script/scenario/p520/E00_4_01c.sx#689	儂に勝てると思うなよッ！	Don't think, that you can best me!	SetTelopTable
+Script/scenario/p520/F00_3_00a.sx#7	藤森の主力が戻ってくるまでに~n片をつけるぞ！	Finish this. Before Shuzen's~nmain forces come back!	SetTelopTable
+Script/scenario/p520/F00_3_00b.sx#7	待て！	Wait!	SetTelopTable
+Script/scenario/p520/F00_3_00b.sx#32	ここから先へは 行かせん！	I cannot let you go any further!	SetTelopTable
+Script/scenario/p520/F00_3_00b.sx#57	今こそ主膳を討ち	This is the only chance!	SetTelopTable
+Script/scenario/p520/F00_3_00b.sx#82	桜井家再興を成し遂げる~n千載一遇の好機！	We have to take out Shuzen~nand rebuild Sakurai Clan!	SetTelopTable
+Script/scenario/p520/F00_3_00b.sx#94	通りたければ~n俺を倒してから行け！	If you want to go through,~nyou'll have to face me!	SetTelopTable
+Script/scenario/p520/F00_3_00c.sx#7	そこまでだ	Stop right there.	SetTelopTable
+Script/scenario/p520/F00_3_00c.sx#32	これより先~nお主を進ませるわけにはいかぬ	I cannot... allow you to go any further.	SetTelopTable
+Script/scenario/p520/F00_3_00c.sx#44	主家滅亡後	After our lord fell,	SetTelopTable
+Script/scenario/p520/F00_3_00c.sx#69	裏切り者として この身を宿敵	I gave myself over to my arch-nemesis,	SetTelopTable
+Script/scenario/p520/F00_3_00c.sx#81	藤森に投じたのはなんのためか……	Lord Shuzen, as a despicable traitor...	SetTelopTable
+Script/scenario/p520/F00_3_00c.sx#93	今まで 生き恥をさらしてきたのは~nなんのためか……	I have endured so much disgrace and shame...	SetTelopTable
+Script/scenario/p520/F00_3_00c.sx#118	すべては 今日 この日のため……	But it was... for today.	SetTelopTable
+Script/scenario/p520/F00_3_00c.sx#143	拙者 桜井家家臣 梅宮信之助なり！	I am, Shinnosuke Umemiya,~nvassal of Sakurai Clan!	SetTelopTable
+Script/scenario/p520/F00_3_00c.sx#168	今こそ 桜井家 再興のとき！	Now, Sakurai Clan will rise again!	SetTelopTable
+Script/scenario/p520/F00_3_00d.sx#94	あ 兄者！	Shinnosuke!	SetTelopTable
+Script/scenario/p520/F00_3_00d.sx#119	拙者が藤森の家臣になった……	I became a vassal of Fujimori Clan...	SetTelopTable
+Script/scenario/p520/F00_3_00d.sx#144	いや なったと見せかけたのは~nこの時の為	I pretended to be one...~nSo, this day would come!	SetTelopTable
+Script/scenario/p520/F00_3_00d.sx#156	今こそ 桜井家を再興すべし！	Now, we shall rebuild Sakurai Clan!	SetTelopTable
+Script/scenario/p520/F00_3_00d.sx#181	兄者……それでは……！	Brother, does that mean...	SetTelopTable
+Script/scenario/p520/F00_3_00d.sx#206	祐馬……	Yuma...	SetTelopTable
+Script/scenario/p520/F00_3_00d.sx#231	今まで世話をかけた	You've been through so much.	SetTelopTable
+Script/scenario/p520/F00_3_00d.sx#243	すまなかったな……	For that, I apologize...	SetTelopTable
+Script/scenario/p520/F00_3_00d.sx#255	さあ 共に戦おうぞ！	Now... we fight together!	SetTelopTable

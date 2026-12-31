@@ -1,0 +1,130 @@
+Script/scenario/p110/A00_1_01.sx#7	ここは戦場ではない	This isn't a battlefield.	SetTelopTable
+Script/scenario/p110/A00_1_01.sx#32	血の臭いを振りまきながら歩くな	You cannot go around spilling blood here.	SetTelopTable
+Script/scenario/p110/A00_1_01.sx#57	この馬鹿者が！	Do you understand what I am saying?	SetTelopTable
+Script/scenario/p110/A00_1_01.sx#69	わしらが 朽葉ヶ原で倒れていたおまえを~n助けてやらねば 骸になっていたのだぞ	I could have left you for dead, lying on the battlefield~nin Kuchihagahara. But, I didn't. I brought you here.	SetTelopTable
+Script/scenario/p110/A00_1_01.sx#94	ありがたく思うなら	If you are truly thankful...	SetTelopTable
+Script/scenario/p110/A00_1_01.sx#119	これ以上 村に戦場の影を落とすな！	You shall refrain from fighting,~nor causing trouble in this village.	SetTelopTable
+Script/scenario/p110/A00_1_02.sx#7	なんだ おまえは？	Hey, who are you?!	SetTelopTable
+Script/scenario/p110/A00_1_02.sx#32	侍が村ん中をうろちょろするな！	Samurai shouldn't be in this village.	SetTelopTable
+Script/scenario/p110/A00_1_02.sx#44	おまえら侍がいると~n姉ちゃんが怖がるんだ！ 	My sister gets scared when~nshe sees samurai.	SetTelopTable
+Script/scenario/p110/A00_1_02.sx#69	帰れ 帰れよ！	Go away! Get out of here!	SetTelopTable
+Script/scenario/p110/A00_1_02.sx#181	無礼者め 斬る！	I'm going to teach you a lesson.	SetTalkSelect
+Script/scenario/p110/A00_1_02.sx#182	まあ落ち着け小僧	Calm down, kid.	SetTalkSelect
+Script/scenario/p110/A00_1_02.sx#200	やれるもんなら やってみろ！	You think you can take me?	SetTelopTable
+Script/scenario/p110/A00_1_02.sx#225	いつもいつも村を荒らしやがって！	I'm not afraid of you.	SetTelopTable
+Script/scenario/p110/A00_1_02.sx#237	やめなさい 幸太！~nなにをしているの？！	Kota, stop that!~nWhat are you doing?!	SetTelopTable
+Script/scenario/p110/A00_1_02.sx#325	おいおまえ！	Hey you!	SetTelopTable
+Script/scenario/p110/A00_1_02.sx#350	おいらを言いくるめようとしたって~nそうはいかねぇぞ！	Don't talk to me!~nGet out of here!	SetTelopTable
+Script/scenario/p110/A00_1_02.sx#450	さあ 幸太 行きましょう！	Leave him alone, Kota!	SetTelopTable
+Script/scenario/p110/A00_1_02.sx#475	でも こいつが……	But, he...	SetTelopTable
+Script/scenario/p110/A00_1_02.sx#500	いいから！	That's enough!	SetTelopTable
+Script/scenario/p110/A00_1_02.sx#525	幸太の非礼はお詫びします	I'm sorry about Kota.	SetTelopTable
+Script/scenario/p110/A00_1_02.sx#577	でも この村に~n侍が不要なのは本当のこと	But he is right about our village.~nWe don't need a samurai hanging around here.	SetTelopTable
+Script/scenario/p110/A00_1_02.sx#608	村に災厄を呼びこむ前に……	Go, before you bring us danger.	SetTelopTable
+Script/scenario/p110/A00_1_02.sx#633	出ていってください	Please leave...	SetTelopTable
+Script/scenario/p110/A00_1_02.sx#645	お願いします……	Please...	SetTelopTable
+Script/scenario/p110/A00_3_00a.sx#232	なかなか手練れがそろったようだな	I see we have quite an interesting group.	SetTelopTable
+Script/scenario/p110/A00_3_00a.sx#257	では これより審査をはじめる	Now, we shall begin.	SetTelopTable
+Script/scenario/p110/A00_3_00a.sx#269	死を恐れぬ真の侍のみが	Only a true samurai, with no fear of death...	SetTelopTable
+Script/scenario/p110/A00_3_00a.sx#294	大殿とともに~n天下をつかむことができる	may rule the land with Lord Shuzen Fujimori.	SetTelopTable
+Script/scenario/p110/A00_3_00a.sx#306	その覚悟のある者は~n一歩前へでるがいい！	Let only those that have prepared~nthemselves, step forward!	SetTelopTable
+Script/scenario/p110/A00_3_00a.sx#331	お主……	You...	SetTelopTable
+Script/scenario/p110/A00_3_00a.sx#356	いいだろう~nその力 存分にふるうがいい	Very well. Show me everything you've got.	SetTelopTable
+Script/scenario/p110/A00_3_00a.sx#368	この梅宮信之助~nしかと見届けようぞ	And we will see... I will judge you~nwith my own eyes.	SetTelopTable
+Script/scenario/p110/A00_3_00a.sx#393	では 始め！	Now... Fight!	SetTelopTable
+Script/scenario/p110/A00_3_00a.sx#709	なかなかの腕だ	That's some skill you've got.	SetTelopTable
+Script/scenario/p110/A00_3_00a.sx#734	お主なら我が藤森家でも~n活躍できるだろう	Fujimori Clan, could use someone like you.	SetTelopTable
+Script/scenario/p110/A00_3_00a.sx#773	殿が天下をとれば~n立身出世は望むがままだ	Once our lord takes over Japan, you shall~nbe successful in whatever you desire.	SetTelopTable
+Script/scenario/p110/A00_3_00a.sx#798	励めよ！	Work hard!	SetTelopTable
+Script/scenario/p110/A00_3_00a.sx#1027	覚悟は認めてやろう	I accept your courage,	SetTelopTable
+Script/scenario/p110/A00_3_00a.sx#1052	だが 腕はいまいちだな	but your skills need some work.	SetTelopTable
+Script/scenario/p110/A00_3_00a.sx#1064	その程度の腕では	With that level of skill,	SetTelopTable
+Script/scenario/p110/A00_3_00a.sx#1089	我が藤森家の家臣として~n認めるわけにはいかん	I will not allow you to work for Fujimori Clan.	SetTelopTable
+Script/scenario/p110/A00_3_00a.sx#1352	何の真似だ？	What are you doing?	SetTelopTable
+Script/scenario/p110/A00_3_00a.sx#1377	この連中では不服だというのか？	These men are here to fight.~nDo you think you're better?	SetTelopTable
+Script/scenario/p110/A00_3_00a.sx#1584	その通りだ	I know I am!	SetTalkSelect
+Script/scenario/p110/A00_3_00a.sx#1585	いえ そんなことはないです	We will see.	SetTalkSelect
+Script/scenario/p110/A00_3_00a.sx#1603	面白い	Interesting...	SetTelopTable
+Script/scenario/p110/A00_3_00a.sx#1628	では 拙者みずから~n吟味役を務めてやろう！	Fine... Prepare to fight~nand, I'll test you myself.	SetTelopTable
+Script/scenario/p110/A00_3_00a.sx#1703	ならば 大人しく待て	Be patient, and put that away.	SetTelopTable
+Script/scenario/p110/A00_3_00a.sx#1728	それでは審査を始める	The examination will now start.	SetTelopTable
+Script/scenario/p110/A00_3_00a.sx#1753	各々準備は良いか？	Everyone, are you ready?	SetTelopTable
+Script/scenario/p110/A00_3_00a.sx#1929	ふむ なかなかの腕だ	Hm... That was impressive.	SetTelopTable
+Script/scenario/p110/A00_3_00a.sx#1954	これならば 十分役に立つだろう	You should prove quite useful to us.	SetTelopTable
+Script/scenario/p110/A00_3_00a.sx#1966	よし お主を取り立てることにする	Now, you shall be appointed as a vassal.	SetTelopTable
+Script/scenario/p110/A00_3_00a.sx#2443	死を恐れぬ真の侍のみが~n大殿とともに 天下をつかむことができる	Only a true samurai, with no fear of death, and~na strong desire to succeed will be victorious.	SetTelopTable
+Script/scenario/p110/A00_3_00a.sx#2493	お前……	Uh, really?	SetTelopTable
+Script/scenario/p110/A00_3_00a.sx#2530	この私が しかと見届けてやる	We will see. I'll judge you with my own eyes.	SetTelopTable
+Script/scenario/p110/A00_3_00a.sx#3087	よし では始めろ！	All right then, fight!	SetTelopTable
+Script/scenario/p110/A00_3_00a.sx#3211	10文もらった	You received 10 Yen.	InfoPlate
+Script/scenario/p110/A00_3_00a.sx#3226	200文もらった	You received 200 Yen.	InfoPlate
+Script/scenario/p110/A00_3_01a.sx#7	おや……	What's that?	SetTelopTable
+Script/scenario/p110/A00_3_01a.sx#32	なにやら臭うのぉ	I smell something...	SetTelopTable
+Script/scenario/p110/A00_3_01a.sx#57	街に不似合いな~n飢えた獣が放つような臭いが……	It smells like a beast...~nA bloodthirsty beast is out of place here.	SetTelopTable
+Script/scenario/p110/A00_3_01a.sx#69	これは 血の臭いかえ？	Is it blood I smell?	SetTelopTable
+Script/scenario/p110/A00_3_01a.sx#119	やはりそうじゃ	I thought so.	SetTelopTable
+Script/scenario/p110/A00_3_01a.sx#131	風雅とはかけ離れたこの臭気……	A smell nothing close to elegance...	SetTelopTable
+Script/scenario/p110/A00_3_01a.sx#143	これほどまでの悪臭を嗅いだは~nおぬしで二人目じゃ	You're only the second person,~nI've smelled with this stench.	SetTelopTable
+Script/scenario/p110/A00_3_01a.sx#168	そう 一人目は…… 	The other was, Lord...	SetTelopTable
+Script/scenario/p110/A00_3_01a.sx#193	藤森主膳	Shuzen Fujimori.	SetTelopTable
+Script/scenario/p110/A00_3_01a.sx#205	あれもまた 血の臭いが避けられぬ男よ	That man, cannot escape the smell of blood.	SetTelopTable
+Script/scenario/p110/A00_3_01a.sx#217	じゃが おぬしはそれ以上かもしれん	But, your smell may be stronger.	SetTelopTable
+Script/scenario/p110/A00_3_01a.sx#242	そして わらわは……	I must admit...	SetTelopTable
+Script/scenario/p110/A00_3_01a.sx#254	この臭い 嫌いではないぞえ	That smell... it's intriguing to me.	SetTelopTable
+Script/scenario/p110/A00_3_01a.sx#279	珍しいものを見たものじゃ	What a rare discovery.	SetTelopTable
+Script/scenario/p110/A00_3_01a.sx#304	たまには 町歩きもよいものじゃの	It pays to walk around the town sometimes.	SetTelopTable
+Script/scenario/p110/A00_3_01a.sx#316	おぬしとは またどこかで~n会うやもしれん	Who knows... we may see each other again.	SetTelopTable
+Script/scenario/p110/A00_3_01a.sx#341	ではな……	And now, I bid you adieu...	SetTelopTable
+Script/scenario/p110/A00_4_02a.sx#7	その荷 藤森の兵糧だな！	Are these, provisions for Fujimori forces?	SetTelopTable
+Script/scenario/p110/A00_4_02a.sx#32	こちらへ渡してもらおう！	We'll take them from here.	SetTelopTable
+Script/scenario/p110/A00_4_02a.sx#44	久しぶりの米だな~nこれで腹いっぱい食えるぞ！	This is the first rice in a long time.~nTonight, we feast like lords!	SetTelopTable
+Script/scenario/p110/A00_4_02a.sx#69	い いえ これは……	N-no, this is not the...	SetTelopTable
+Script/scenario/p110/A00_4_02a.sx#94	寄こせ！	Give them here!	SetTelopTable
+Script/scenario/p110/A00_4_02a.sx#132	逆らうなら斬る！	Refuse and you die!	SetTelopTable
+Script/scenario/p110/A00_4_02a.sx#324	ん？ なんだ おまえは……？！	Huh? Who are you?!	SetTelopTable
+Script/scenario/p110/A00_4_02a.sx#349	さっさと消えろ！	Get out of my sight!	SetTelopTable
+Script/scenario/p110/A00_4_02a.sx#374	それとも我らの邪魔をする気か？！	Or do you plan on getting in our way?!	SetTelopTable
+Script/scenario/p110/A00_4_02a.sx#481	盗賊どもめ成敗いたす！	Thieves! I shall punish you!	SetTalkSelect
+Script/scenario/p110/A00_4_02a.sx#482	盗みはよくないぞ	Stealing is bad, you know.	SetTalkSelect
+Script/scenario/p110/A00_4_02a.sx#500	違う！ 我らは盗賊ではない！	No! We're not thieves!	SetTelopTable
+Script/scenario/p110/A00_4_02a.sx#525	そうだ！ これは我々 真の侍の~n誇りをかけた戦いなのだ！	He's right! We wouldn't risk our honor as~ntrue samurai! There's a war going on!	SetTelopTable
+Script/scenario/p110/A00_4_02a.sx#594	これは断じて盗みなどではない！	This is not thievery!	SetTelopTable
+Script/scenario/p110/A00_4_02a.sx#619	藤森の兵糧を断つための戦だ！	We're trying to cut off Fujimori's supplies!	SetTelopTable
+Script/scenario/p110/A00_4_02a.sx#687	盗賊がなにを偉そうに！	You thieves have some attitude!	SetTalkSelect
+Script/scenario/p110/A00_4_02a.sx#688	どういうことだ？	What do you mean?	SetTalkSelect
+Script/scenario/p110/A00_4_02a.sx#706	何だとぉ？！	What nerve!	SetTelopTable
+Script/scenario/p110/A00_4_02a.sx#731	貴様ァ！！	Samurai!	SetTelopTable
+Script/scenario/p110/A00_4_02a.sx#756	聞き捨てならんぞ！	We are going to show you!	SetTelopTable
+Script/scenario/p110/A00_4_02a.sx#844	ま 待て！ 話をきいてくれ！	Stop! Listen to us! Wait a second!	SetTelopTable
+Script/scenario/p110/A00_4_02a.sx#869	俺たちは 盗みなどしない！	We don't steal things from the innocent!	SetTelopTable
+Script/scenario/p110/A00_4_02a.sx#1032	どうした なんの騒ぎだ……？	What's going on?~nWhat's with all the noise?	SetTelopTable
+Script/scenario/p110/A00_4_02a.sx#1057	こいつが 俺たちのことを~n盗賊だと……	This person, called us thieves...	SetTelopTable
+Script/scenario/p110/A00_4_02a.sx#1082	俺たちは 桜花党という桜井家復興の~n志を失わない真の侍集団だ！	We're not. We are Ouka Clan, a group of true~nsamurai devoted to rebuilding Sakurai Clan!	SetTelopTable
+Script/scenario/p110/A00_4_02a.sx#1107	これは敵の兵糧を断つ兵法だ	We're trying to cut off enemy supplies!	SetTelopTable
+Script/scenario/p110/A00_4_02a.sx#1132	盗賊などと一緒にするな！	So don't you call us thieves!	SetTelopTable
+Script/scenario/p110/A00_4_02a.sx#1144	お お言葉ですが この荷は~n町の米問屋が商った米でごぜぇやす	Pardon me for interrupting, sorry,~nbut these provisions were purchased~nfrom the town rice dealer.	SetTelopTable
+Script/scenario/p110/A00_4_02a.sx#1169	兵糧などと そんなご大層な~nもんではごぜぇやせんが……	This is not the food supply for Fujimori Clan.	SetTelopTable
+Script/scenario/p110/A00_4_02a.sx#1194	なに！ 俺は藤森の兵糧と聞いて……	What?! I heard that it was for Shuzen...	SetTelopTable
+Script/scenario/p110/A00_4_02a.sx#1219	行け…… お前らは先に帰ってろ！	Go! Get back to the castle!	SetTelopTable
+Script/scenario/p110/A00_4_02a.sx#1244	はっ！	Yes, sir!	SetTelopTable
+Script/scenario/p110/A00_4_02a.sx#1269	で では 私どももこれで……！	Well, we'll get back on our way.	SetTelopTable
+Script/scenario/p110/A00_4_02a.sx#1294	たしかに松崎殿は藤森の兵糧だと……	I'm sure Genjuro said it was~nprovisions for Shuzen...	SetTelopTable
+Script/scenario/p110/A00_4_02a.sx#1346	なぜ こんな手違いが……	How could this have happened?	SetTelopTable
+Script/scenario/p110/A00_4_02a.sx#1739	やや？！ 貴様 藤森の手の者か！	What?! Are you one of Fujimori's men?!	SetTelopTable
+Script/scenario/p110/A00_4_02a.sx#1764	斬れ！ 生かして返すな！	Kill him! Don't let him get away alive!	SetTelopTable
+Script/scenario/p110/B00_0_01.sx#7	ほほぉ！	Haha!	SetTelopTable
+Script/scenario/p110/B00_0_01.sx#32	こりゃ また実に興味深い……	Well, now this is~ninteresting indeed...	SetTelopTable
+Script/scenario/p110/C00_4_00.sx#7	そのぐらいにしたほうがいいな	Why are you making fools of yourselves?	SetTelopTable
+Script/scenario/p110/C00_4_00.sx#32	おまえたちの腕では 勝てない	You are not going to beat him.	SetTelopTable
+Script/scenario/p110/C00_4_00.sx#44	いつせ！	Itsuse!	SetTelopTable
+Script/scenario/p110/C00_4_00.sx#69	なんだと？！	How dare you!	SetTelopTable
+Script/scenario/p110/C00_4_00.sx#94	そいつの剣は 戦場で戦って~n生きのびてきた者の剣だ	That sword he wears, has seen many battles.	SetTelopTable
+Script/scenario/p110/C00_4_00.sx#119	口先だけのおまえたちとは違う	You guys are all bark and no bite.	SetTelopTable
+Script/scenario/p110/C00_4_00.sx#144	お おまえ？！	Watch your mouth!	SetTelopTable
+Script/scenario/p110/C00_4_00.sx#169	本当のことだが？	I'm just telling the truth.	SetTelopTable
+Script/scenario/p110/C00_4_00.sx#194	雑魚は黙っていたほうがいい……	You idiots better keep your mouth shut.	SetTelopTable
+Script/scenario/p110/C00_4_00.sx#206	おまえは どうかな？	And what about you?	SetTelopTable
+Script/scenario/p110/C00_4_00.sx#231	無様な戦いはしなさそうだが……	You don't seem like the type~nto fight without purpose.	SetTelopTable
+Script/scenario/p110/C00_4_00.sx#243	とはいえ 私の背中は預けないがな	That said, I still don't trust you.	SetTelopTable
+Script/scenario/p110/C00_4_00.sx#268	まあいい おまえも戦いが好きなら~nここに向いているかもしれん	Anyway, it's clear you like to fight,~nyou'll probably feel right at home here.	SetTelopTable
+Script/scenario/p110/C00_4_00.sx#293	仲間に加わるのなら~n頭領の松崎源十郎に挨拶するがいい	If you want to join us, then you'd best~nintroduce yourself to Genjuro Matsuzaki.	SetTelopTable

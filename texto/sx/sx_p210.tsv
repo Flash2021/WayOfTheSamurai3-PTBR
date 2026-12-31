@@ -1,0 +1,37 @@
+Script/scenario/p210/B00_3_00_fs_Before.sx#7	良いところへ来たな	You're just in time.	SetSelif
+Script/scenario/p210/B00_3_00_fs_Before.sx#28	貴様に仕事を頼みたい	I've got a job for you.	SetSelif
+Script/scenario/p210/B00_3_00_fs_Before.sx#49	高種村へ行き~n税を取り立ててくる仕事だ	I need you to go to Takatane Village~nand collect some taxes.	SetSelif
+Script/scenario/p210/B00_3_00_fs_Before.sx#70	あの村には~nほとほと 手を焼いている	That village is such a pain.	SetSelif
+Script/scenario/p210/B00_3_00_fs_Before.sx#91	うまく取り立てることができれば~n大殿の覚えも~nめでたくなるやも知れんぞ	If you're able to do this,~nperhaps Lord Shuzen might~nlook upon you more favorably.	SetSelif
+Script/scenario/p210/B00_3_00_fs_Before.sx#111	税の取り立ての仕事を受けます	Leave the tax collecting to me.	SetTalkSelect
+Script/scenario/p210/B00_3_00_fs_Before.sx#112	丁重にお断りします	I'll have to politely decline.	SetTalkSelect
+Script/scenario/p210/B00_3_00_fs_Before.sx#130	よし ならばさっそく~n高種村へ向かえ	Good, then you can make~nfor Takatane Village right away.	SetSelif
+Script/scenario/p210/B00_3_00_fs_Before.sx#151	ふん そうか	Hmmm, is that so?	SetSelif
+Script/scenario/p210/B00_3_00_fs_Before.sx#172	ならば他の者に頼むとしよう	Then I'll just have to ask someone else.	SetSelif
+Script/scenario/p210/B00_3_00_fs_Before.sx#193	貴様の代わりなどいくらでもいる	There are any number of replacements for you.	SetSelif
+Script/scenario/p210/B00_3_00_fs_Before.sx#214	なんだ やる気になったのか？	Oh, so you've changed your mind?	SetSelif
+Script/scenario/p210/B00_3_00_fs_Before.sx#234	やっぱり仕事を受けます	On second though, I'll do it.	SetTalkSelect
+Script/scenario/p210/B00_3_00_fs_Before.sx#235	お断りします	No, sorry.	SetTalkSelect
+Script/scenario/p210/B00_3_00_fs_Failure.sx#7	まったく~n何がやりたいんだ貴様は？	Damn you.~nWhat were you trying to do?!	SetSelif
+Script/scenario/p210/B00_3_00_fs_Failure.sx#28	この役立たずのゴミ虫め！	You useless piece of trash!	SetSelif
+Script/scenario/p210/B00_3_00_fs_Failure.sx#49	ふん まあいい	No matter.	SetSelif
+Script/scenario/p210/B00_3_00_fs_Failure.sx#70	これは手間賃だ	Here's something for your trouble.	SetSelif
+Script/scenario/p210/B00_3_00_fs_Failure.sx#91	ありがたくもらっとけ！	Be grateful for it.	SetSelif
+Script/scenario/p210/B00_3_00_fs_Failure.sx#110	「桐江の仕事」失敗	^Kirie's Job^ Failed	InfoPlate
+Script/scenario/p210/B00_3_00_fs_Success.sx#7	よくやったな	Good job.	SetSelif
+Script/scenario/p210/B00_3_00_fs_Success.sx#28	これで奴らも少しは~nおとなしくなるだろう	This should calm them~ndown for a while.	SetSelif
+Script/scenario/p210/B00_3_00_fs_Success.sx#49	これは褒美だ	Here's a little reward.	SetSelif
+Script/scenario/p210/B00_3_00_fs_Success.sx#70	ありがたく受け取れ！	Be grateful for it.	SetSelif
+Script/scenario/p210/B00_3_00_fs_Success.sx#89	「桐江の仕事」成功	^Kirie's Job^ Successful	InfoPlate
+Script/scenario/p210/B00_4_02.sx#7	この世のなにもかも~nすべて燃えてしまえばいい……	The whole world can burn to~nthe ground for all I care...	SetTelopTable
+Script/scenario/p210/B00_4_02.sx#32	おまえも野武士どもも	Everything can burn... you, the bandits...~nShuzen and his servants...	SetTelopTable
+Script/scenario/p210/B00_4_02.sx#57	そしてこの私さえ……	And, even me.	SetTelopTable
+Script/scenario/p210/B00_4_02.sx#69	藤森主膳	Shuzen Fujimori...	SetTelopTable
+Script/scenario/p210/B00_4_02.sx#94	あの男の首さえ取れば~nこの世になんの未練もない……	If I can take his head,~nI will have nothing to regret in life.	SetTelopTable
+Script/scenario/p210/D00_0_01.sx#7	いや なにね	Oh, I was just...	SetTelopTable
+Script/scenario/p210/D00_0_01.sx#32	木々のすき間から 村のメシの支度の~n煙が見えねえかと思いましてね	I thought I might be able to see some~nsmoke from villagers making dinner.	SetTelopTable
+Script/scenario/p210/D00_0_01.sx#57	あたしゃ メシを炊く煙が~n大好きなんですよ	I just love the smoke from making rice.	SetTelopTable
+Script/scenario/p210/D00_0_01.sx#82	戦の煙が~nすべてメシを炊く煙に変われば	If the smoke from war would just change~ninto the smoke from making rice...	SetTelopTable
+Script/scenario/p210/D00_0_01.sx#107	皆が幸せに暮らせるのにねぇ	Then, we could all live in peace.	SetTelopTable
+Script/scenario/p210/D00_0_01.sx#119	国が いくつもあるから戦が起こる	There's war because there are so many warlords.	SetTelopTable
+Script/scenario/p210/D00_0_01.sx#144	この世に国がたったひとつなら~n戦なんてもんはなくなるはずですよ	If the world were all one country,~nthen I am sure there'd be no more war.	SetTelopTable

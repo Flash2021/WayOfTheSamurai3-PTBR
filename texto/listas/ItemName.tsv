@@ -1,0 +1,165 @@
+0#0	Test	Test
+0#1	Test\nTest...	Test\nTest...
+0#2	Use Test	Use Test
+1#0	おにぎり	Rice Ball
+1#1	貴重なお米携帯食料。作ってくれた人の気持ちが伝わる。ただし、食べすぎは禁物。体力200回復。	Freshly cooked rice ball wrapped in seaweed. Restores 200 HP.
+1#2	体力%e1回復！	%e1 HP Restored!
+2#0	腐ったおにぎり	Rotten Rice Ball
+2#1	貴重なお米携帯食料。いつもと違った色と香り。おいしそう……。体力200回復。	A rotten rice ball. Eat at your own risk!
+2#2	体力%e1回復！防御力30秒間減少！	%e1 HP Restored! Defense down for 30 secs!
+3#0	干物	Dried Fish
+3#1	開いた魚を立塩漬にして干した物。保存食として重宝される一品。体力300回復。	A fresh water fish sliced open and preserved in salt. Restores 300 HP.
+3#2	体力%e1回復！	%e1 HP Restored!
+4#0	大根	Radish
+4#1	まろやかな味が特徴の大根。辛すぎず、甘すぎない、そのまま食しても大丈夫な一品。体力100回復。	A locally gown radish with a sweet and mild taste. \nRestores 100 HP.
+4#2	体力%e1回復！	%e1 HP Restored!
+5#0	ジャンボ大根	Jumbo Radish
+5#1	滅多に取れない大きな大根。その味は格別。体力600回復。	A delicious vegetable that's extremely hard to grow. Restores 600 HP.
+5#2	体力%e1回復！	%e1 HP Restored!
+6#0	しおれた大根	Old Radish
+6#1	かろうじて食べれるが、水気がなく少し硬い。体力50回復。	A hard and dry radish that's starting to grow mold. Restores 50 HP.
+6#2	体力%e1回復！	%e1 HP Restored!
+7#0	ひよこういろう	Chick Cake
+7#1	ひよこの形をしたういろう。非常に甘く、高級品。体力1000回復。	Steamed yellow cake in the shape of a baby chick. Restores 1000 HP.
+7#2	体力%e1回復！	%e1 HP Restored!
+8#0	ひよこういろう白	Chicken Cake
+8#1	白いひよこういろう。どのように作られているかわからないが、ほっぺが落ちるほどの甘さ。体力2000回復。	Steamed white cake in the shape of a chicken.\nRestores 2000 HP.
+8#2	体力%e1回復！	%e1 HP Restored!
+9#0	きのこ	Mushroom
+9#1	どこにでも生えている食用きのこ。体力100～300回復。	An edible mushroom that is common in Amana. Restores 100-300 HP.
+9#2	体力%e1回復！	%e1 HP Restored!
+10#0	毒きのこ	Poison Mushroom
+10#1	どこにでも生えているきのこ。何やら怪しい色をしている……。食べてみる？体力50～200回復。	A poisonous mushroom. Eat at your own risk!
+10#2	体力%e1回復！攻撃力30秒間減少！	%e1 HP Restored! Attack down for 30 secs!
+11#0	お酒	Omiki Sake
+11#1	まろやかな地酒。お酒が好きな人にはたまらない代物。30秒間、攻撃力が上昇するが、防御力は減少してしまう。	Locally-brewed mild sake. Perfect for sake lovers!
+11#2	攻撃力が増加！　防御力が減少！	Attack up and Defense down for 30 secs!
+12#0	高麗人参	Ginseng
+12#1	朝鮮半島より持ち込まれた多年草。とても高価。体力が0になると自動で体力500回復。	A very expensive perennial used in medicine. Automatically restores 500 HP when HP is zero.
+12#2	体力%e1回復！	%e1 HP Restored!
+13#0	秘薬	Arcane Potion
+13#1	薬師が長年の研究の末調合した薬。体力が0になると自動で体力1000回復。	A rare potion created by a renowned apothecary. Automatically restores 1000 HP when HP is zero.
+13#2	体力%e1回復！	%e1 HP Restored!
+14#0	数珠	Buddhist Beads
+14#1	穴のあいてる百八の玉に糸を通した仏具。煩悩を取り除いてくれる。　体力最大値が20増加。	A spiritual bracelet crafted with beads by a monk. Maximum HP +20.
+14#2	体力最大値が%e1増えた！	Maximum HP +%e1!
+15#0	護符	Talisman
+15#1	真言を記した木製札。加護を得られるお守り。体力最大値が50増加。	A wood talisman with a mantra written on it. Maximum HP +50.
+15#2	体力最大値が%e1増えた！	Maximum HP +%e1!
+16#0	勾玉	Ancient Amulet
+16#1	古代より伝わる装身具。天奈で採れる質のよい翡翠を使って作られた一品。体力最大値が100増加。	An accessory handed down from ancient times. \nMaximum HP +100.
+16#2	体力最大値が%e1増えた！	Maximum HP +%e1!
+17#0	技ノ書	Scroll: Basic
+17#1	剣術の先生が道場の生徒に教えるために書いた書物。初歩的な技を一つ覚える。	A scroll written by a weapon teacher for students. Teaches a basic skill.
+17#2	%stを覚えた！	Learned %st!
+18#0	奥義ノ書	Scroll: Advance
+18#1	侍が修行の末に体得した剣術。一つの技についてこと細かに書き記してある。高等な技を一つ覚える。	A scroll written by a samurai to preserve his skills.\nTeaches an advance skill.
+18#2	%stを覚えた！	Learned %st!
+19#0	秘奥義ノ書	Scroll: Special
+19#1	ある流派に伝わる封じられた書物。秘伝の技を一つ覚える。	A forbidden scroll written by an unknown master. Teaches a special skill.
+19#2	%stを覚えた！	Learned %st!
+20#0	無手極ノ書	Scroll: Bare Handed
+20#1	最大の武器は己自身。無手を極めた師があみ出した門外不出の書物。無手の技を一つ覚える。	A scroll written by a hand-to-hand combat master. Teaches a bare handed skill.
+20#2	%stを覚えた！	Learned %st!
+21#0	打ち粉	Blade Powder
+21#1	備水砥を使用した微粒の打ち粉。刀の手入れには欠かせない。刀の攻撃力+5、質+1上昇する。	Made from a rare grind stone to improve weapons. Weapon Attack +5, Quality +1.
+21#2	装備刀の攻撃力＋５！	Attack +5, Quality +1!
+22#0	刀油	Sword Oil
+22#1	丁子（ちょうじ）油による刀油。錆びにくくなる。刀の防御力+5、質+1上昇する。	Sword oil used to help protect weapons from rust. Weapon Defense +5, Quality +1
+22#2	装備刀の防御力＋５！	Defense +5, Quality +1!
+23#0	天草砥石	Amakusa Grind Stone
+23#1	非常に質の高い中砥石。刃先は鋭くなるが、守りは薄くなる。刀の攻撃力+10、質+1上昇するが防御力は-5。	High quality grind stone to sharpen weapons. Weapon Attack +10, Quality +1, Defense -5.
+23#2	装備刀の攻撃力＋１０、防御力－５！	Attack +10, Defense -5, Quality +1!
+24#0	見切ノ書	Scroll: Match
+24#1	ある技に対しての、対処法が書かれている書物。ランダムで技を一つ見切ることができる。	A scroll written on handling an opponent's skill. Teaches a skill to match.
+24#2	%stを見切った！	Matched %st!
+25#0	鬼辛子	Red Pepper
+25#1	非常に辛味が強く、これを食べると般若の形相で刀を振り回す。30秒間、攻撃力が50％上昇。	A rare and spicy pepper used to ignite the body. Attack increases 50% for 30 seconds.
+25#2	攻撃力が増加した！	Attack up 50% for 30 secs!
+26#0	形代	Katashiro
+26#1	降りかかる厄災の身代わりとなってくれる人形。30秒間、防御力が50％上昇。	A mystic doll used in ancient times for protection. Defense increases 50% for 30 seconds.
+26#2	防御力が増加した！	Defense up 50% for 30 secs!
+27#0	阿修羅きのこ	Amana Mushroom
+27#1	すべてのきのこの頂点に立つとされる究極のきのこ。しかし、効果は長続きしない。30秒間、攻撃力と防御力が50％上昇。	Mushroom once grown with the cherry blossoms.\nAttack and Defense increases 50% for 30 seconds.
+27#2	攻撃力と防御力が増加！	Attack and Defense up 50% for 30 secs!\n
+28#0	達人ノ書	Scroll: Rage
+28#1	諸国を漫遊した武士が記した書物。達人の技と知恵が詰まっている。15秒間、連殺のコマンド入力が簡単になる。	A scroll written by a outcast on the art of killing. Chain Kill chance increases for 15 seconds.
+28#2	15秒間、連殺が入力しやすくなった！	Chain Kill chance increased for 15 secs!
+29#0	心眼ノ書	Scroll: Fury
+29#1	厳しい修行の末、相手の動きが読めるようになった侍の技が書いてある書物。30秒間、連殺のコマンド入力が簡単になる。	A scroll written by a samurai on the art of killing. Chain Kill chance increases for 30 seconds.
+29#2	30秒間、連殺が入力しやすくなった！	Chain Kill chance increased for 30 secs!
+30#0	たまご	Egg
+30#1	鶏が産んだ卵。新鮮なたまごは、とてもおいしい。ありがたくいただこう。体力200回復。	A fresh chicken egg. Restores 200 HP.
+30#2	体力%e1回復！	%e1 HP Restored!
+31#0	金のたまご	Golden Egg
+31#1	鶏が一生に一度、産むか産まないかと言われる幻のたまご。食した者のあらゆる傷を癒す。体力全回復。	A rare egg. Completely restores HP.
+31#2		
+32#0	茶器	Tea Cup
+32#1	茶の湯道具。お茶をする人にとっては重要だが、一介の侍には無用の物だ。売ってしまおう。	A ceremonial tea cup. It’s useless to a samurai.
+32#2	使い道がない。売ってしまおう	Not useful. Sell it!
+33#0	花飾り	花飾り
+33#1	異国の女性が襟元につける小さな花飾り。女性への贈り物に最適。必要なければ売ってしまおう。	異国の女性が襟元につける小さな花飾り。女性への贈り物に最適。必要なければ売ってしまおう。
+33#2	%stの好感度が%e1上がった	%stの好感度が%e1上がった
+34#0	木刀	木刀
+34#1	剣術の稽古用の木の刀。剣の稽古をしたがっている人にあげよう！	剣術の稽古用の木の刀。剣の稽古をしたがっている人にあげよう！
+34#2	%stの好感度が%e1上がった	%stの好感度が%e1上がった
+35#0	兵法書	The Art of War
+35#1	孫子の兵法が書かれている書物（写し）。読み終わったら売ってしまおう。	A autobiography by Sun Tzu.
+35#2	読み終わった。売ってしまおう	Already read. Sell it!
+36#0	お金袋	Money Bag
+36#1	使うことでお金を手に入れることができる。	Use it and earn money.
+36#2	%e1文を手に入れた	Earned %e1Yen
+37#0	%d文	%d Yen
+37#1	%d文	%d Yen
+37#2	%d文	%d Yen
+38#0	二刀極ノ書	Scroll: Dual Sword
+38#1	両手に刀を持つ攻守一体の剣術、「二刀流」について書かれている書物。二刀流の技を一つ覚える。	A scroll written by a master of Dual Sword Stance. Teaches a Dual Sword skill.
+38#2	%stを覚えた	Learned %st!
+39#0	風呂敷	Furoshiki
+39#1	ちょっとしたものを入れるのにとても便利な袋。お届け物にも使われる。	A cloth used to carry around personal belongings. Used also to deliver goods.
+39#2		
+40#0	機密文書	Classified Document
+40#1	大事な文が入っている。依頼人は中身を見ないのが鉄則。	Contains important information.
+40#2		
+41#0	小箱	Small Box
+41#1	何かを運ぶ時によく使用される小さな箱。木製。	A small wooden box used to deliver goods.
+41#2		
+42#0	百両箱	Cash Box
+42#1	お金が大量に入っている箱。これさえあれば一生遊んで暮らせる？	A box full of money.
+42#2		
+43#0	部品箱	部品箱
+43#1	使用すると部品が手に入る。	使用すると部品が手に入る。
+43#2	%stを手に入れた	%stを手に入れた
+44#0	イベントアイテム１	イベントアイテム１
+44#1	イベントアイテム１	イベントアイテム１
+44#2		
+45#0	イベントアイテム２	イベントアイテム２
+45#1	イベントアイテム２	イベントアイテム２
+45#2		
+46#0	イベントアイテム３	イベントアイテム３
+46#1	イベントアイテム３	イベントアイテム３
+46#2		
+47#0	イベントアイテム４	イベントアイテム４
+47#1	イベントアイテム４	イベントアイテム４
+47#2		
+48#0	藁人形	Straw Doll
+48#1	丑の刻参りにおいて用いられる呪い道具の一種。恨みの強さが信じられない力を生む。60秒間、攻撃力が50％上昇。	An item secretly used in a midnight curse ritual. Attack increases 50% for 60 seconds.
+48#2	攻撃力が増加した！	Attack up 50% for 60 secs!\n
+49#0	日照山砥石	Nisshouzan Grind Stone
+49#1	非常に質の高い中砥石。攻撃力を犠牲にして丈夫にすることができる。刀の防御力+10、質+1上昇するが攻撃力は-5。	High quality grind stone to strengthen weapons. Weapon Defense +10, Quality +1, Attack -5.
+49#2	装備刀の攻撃力－５、防御力＋１０！	Defense +10, Attack -5, Quality +1!
+50#0	武士ノ心得	Way of the Samurai
+50#1	武士の何たるかについて書かれた入門書。すでに心得ている侍には無用の物。売ってしまおう。	The Way of the Samurai manual.
+50#2	使い道がない。売ってしまおう	Not useful. Sell it!
+51#0	櫛	Comb
+51#1	髪に挿す飾り。非常にきれいな装飾が施されている。男には無用な物、売ってしまおう。	A beautiful comb. It’s useless to a samurai.
+51#2	使い道がない。売ってしまおう	Not useful. Sell it!
+52#0	刀箪笥	Weapon Safe
+52#1	刀をしまっておける箪笥。購入すると自宅の刀箪笥が増設される。	A safe used to store weapons at your home.
+52#2		
+53#0	赤子	Baby
+53#1	かわいい赤ん坊。その笑顔は荒んだ心をも癒してくれる力がある。	A very cute baby. Don't drop it!
+53#2		
+54#0	忍者二刀ノ書	Scroll: Ninja Dual Sword
+54#1	秘伝中の秘伝といわれる「忍者二刀流」について書かれている書物。忍者二刀流の技を一つ覚える。	A scroll written on the Ninja Dual Sword Stance. Teaches a Ninja Dual Sword skill.
+54#2	%stを覚えた！	Learned %st!

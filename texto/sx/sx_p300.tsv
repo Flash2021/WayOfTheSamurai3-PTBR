@@ -1,0 +1,134 @@
+Script/scenario/p300/A00_3_02.sx#7	祇州天奈城主 藤森主膳である！	I am Shuzen Fujimori, Lord of Amana!	SetTelopTable
+Script/scenario/p300/A00_3_02.sx#19	その方 なかなかの働きぶりと聞く	I've heard, you're quite the hard worker.	SetTelopTable
+Script/scenario/p300/A00_3_02.sx#31	褒めてつかわそう！	You will be rewarded!	SetTelopTable
+Script/scenario/p300/A00_3_02.sx#143	お貞、おまえと天下を取る	...	SetTalkSelect
+Script/scenario/p300/A00_3_02.sx#144	身に余る光栄にござる	It is an honor to serve you.	SetTalkSelect
+Script/scenario/p300/A00_3_02.sx#145	主膳 覚悟！	Shuzen, prepare yourself!	SetTalkSelect
+Script/scenario/p300/A00_3_02.sx#181	その方……~n口はついておらぬのか？	What? Has the cat got your tongue?	SetTelopTable
+Script/scenario/p300/A00_3_02.sx#250	忠は大殿にあり	My loyalty lies with you, my Lord.	SetTalkSelect
+Script/scenario/p300/A00_3_02.sx#251	何をする！許さん！！	What are you doing?! You'll pay!	SetTalkSelect
+Script/scenario/p300/A00_3_02.sx#314	拙者の主は大殿ただ一人	You are my one and only master, my Lord.	SetTalkSelect
+Script/scenario/p300/A00_3_02.sx#315	調子に乗るな！	Get off your high horse!	SetTalkSelect
+Script/scenario/p300/A00_3_02.sx#378	一命を投げ打つ覚悟はできている	I'm ready to fight for you, even if it means my life.	SetTalkSelect
+Script/scenario/p300/A00_3_02.sx#379	いい加減にしろ！	Quit it already!	SetTalkSelect
+Script/scenario/p300/A00_3_02.sx#397	その方 大戯けか	Look at you. You're pathetic!	SetTelopTable
+Script/scenario/p300/A00_3_02.sx#409	あるいは~n腹に一物持つ大タヌキか……	Or maybe you're a scheming dog...	SetTelopTable
+Script/scenario/p300/A00_3_02.sx#421	だが どちらでもよい	However, it matters not.	SetTelopTable
+Script/scenario/p300/A00_3_02.sx#433	用は 戦場で役にたつかどうかだ	I only care how useful you are in battle.	SetTelopTable
+Script/scenario/p300/A00_3_02.sx#445	見よ	Behold.	SetTelopTable
+Script/scenario/p300/A00_3_02.sx#457	この祇州天奈を足がかりに~n儂は 日の本を手に入れる！	I shall use this land Amana~nto make all of Japan mine!	SetTelopTable
+Script/scenario/p300/A00_3_02.sx#469	だが それで終わりではない~n唐 天竺 南蛮をも屠ってくれよう！	But, it shall not end there. I shall also conquer~nChina, India, and the South Seas!	SetTelopTable
+Script/scenario/p300/A00_3_02.sx#481	その方 儂の天下統一のコマとして~n使ってやってもよい	And you, shall have the honor~nof playing a pawn in my plan.	SetTelopTable
+Script/scenario/p300/A00_3_02.sx#493	どうだ？！	What say you?!	SetTelopTable
+Script/scenario/p300/A00_3_02.sx#842	ありがたき幸せ	I would be honored.	SetTalkSelect
+Script/scenario/p300/A00_3_02.sx#843	お前を殺して 天下はいただく！	I will kill you, and make the world mine!	SetTalkSelect
+Script/scenario/p300/A00_3_02.sx#861	励めよ！	Work hard...	SetTelopTable
+Script/scenario/p300/A00_3_02.sx#910	十歳で初陣を飾りし後 ~n戦場で戦うこと百数十回	I have fought in scores of battles, ever~nsince my first one at 10 years old...	SetTelopTable
+Script/scenario/p300/A00_3_02.sx#922	この藤森主膳	Shuzen Fujimori...	SetTelopTable
+Script/scenario/p300/A00_3_02.sx#934	一度たりとも~n敵に後を見せたことなどない！	Has never turned his~nback, on an opponent!	SetTelopTable
+Script/scenario/p300/A00_3_02.sx#946	さあ この儂をどうしたい？	So... What would you do?	SetTelopTable
+Script/scenario/p300/A00_3_02.sx#958	儂は祇州天奈城主	But remember,	SetTelopTable
+Script/scenario/p300/A00_3_02.sx#970	藤森主膳であるぞ！	I am Shuzen Fujimori,~nLord of all Amana!	SetTelopTable
+Script/scenario/p300/A00_3_02.sx#1186	いや あの その……	Um, I mean... It's just...	SetTalkSelect
+Script/scenario/p300/A00_3_02.sx#1187	それがどうした！	So what?!	SetTalkSelect
+Script/scenario/p300/A00_3_02.sx#1205	得物を抜いたならば そこは戦場ぞ！	Draw your weapon and face me!	SetTelopTable
+Script/scenario/p300/A00_3_02.sx#1217	ならば 死に物狂いで戦え！	If you'll fight in desperation!	SetTelopTable
+Script/scenario/p300/A00_3_02.sx#1229	それができぬ者など 侍とは言えんわ！	If you do not, then you're no samurai!	SetTelopTable
+Script/scenario/p300/A00_3_02.sx#1241	だが……	However...	SetTelopTable
+Script/scenario/p300/A00_3_02.sx#1253	この儂にむかって牙をむく~nその胆力は買ってやろう	I will overlook a puppy,~nbearing its fangs at me.	SetTelopTable
+Script/scenario/p300/A00_3_02.sx#1301	その気になったら いつでもくるがいい	Come to me when you feel the same, boy.	SetTelopTable
+Script/scenario/p300/A00_3_02.sx#1313	儂の天下統一のコマとして使ってやろう	I shall allow you to be a pawn in my plan.	SetTelopTable
+Script/scenario/p300/A00_3_02.sx#1668	その意気やよし！	That's the spirit!	SetTelopTable
+Script/scenario/p300/A00_3_02.sx#1680	おもしろい奴だ~n気に入ったぞ	You're an interesting one. I like you.	SetTelopTable
+Script/scenario/p300/A00_3_02.sx#1692	隙あらば 儂の寝首を~nかこうという者でなければ	That is, as long as you're not~nplanning to kill me in my sleep.	SetTelopTable
+Script/scenario/p300/A00_3_02.sx#1704	戦の役にはたたんわ！	You'll be useless on the battle field!	SetTelopTable
+Script/scenario/p300/B00_2_01.sx#7	あなたは いつまであのようなことを~nお続けになるつもりなのですか？！	How long do you plan on~ndoing things like that?!	SetTelopTable
+Script/scenario/p300/B00_2_01.sx#19	あなただって それが正しいことだとは~n思っていないのでしょう？！	You don't really think that what~nyou're doing is right, do you?	SetTelopTable
+Script/scenario/p300/B00_2_01.sx#31	正しい 正しくないなど~nなんの関係もないこと……	Whether right or wrong,~nIt doesn't matter...	SetTelopTable
+Script/scenario/p300/B00_2_01.sx#43	拙者は ただ~nお役目を果たしているだけです	I'm just serving my purpose...	SetTelopTable
+Script/scenario/p300/B00_2_01.sx#55	罪のない人々を苦しめることが~nあなたのお役目だというのですか？！	Your purpose is to cause suffering to~npeople who have committed no crime?!	SetTelopTable
+Script/scenario/p300/B00_2_01.sx#67	物事は 大所高所から見なければ~n判断できぬことがある	Some things, have to be taken~nwith a broader perspective.	SetTelopTable
+Script/scenario/p300/B00_2_01.sx#79	拙者にいえるのはそれだけです	That's all, I can say.	SetTelopTable
+Script/scenario/p300/B00_2_01.sx#91	どうして……？	Why?	SetTelopTable
+Script/scenario/p300/B00_2_01.sx#103	昔のあなたは~nそんな人ではなかったのに……	You weren't, anything like this before...	SetTelopTable
+Script/scenario/p300/B00_2_01.sx#115	だが 人は同じままではいられない	No, but people do change.	SetTelopTable
+Script/scenario/p300/B00_2_01.sx#127	それは あなたにも当てはまること	You have changed too.	SetTelopTable
+Script/scenario/p300/B00_2_01.sx#139	家を捨て 民を捨て ただ生きる	Your family, your people, everyone...	SetTelopTable
+Script/scenario/p300/B00_2_01.sx#151	それでいいのですか 静…	You left them behind, Your Highness...	SetTelopTable
+Script/scenario/p300/B00_2_01.sx#163	やめてください！	Stop it!	SetTelopTable
+Script/scenario/p300/B00_2_01.sx#175	その名は捨てました	That's not my name anymore...	SetTelopTable
+Script/scenario/p300/B00_2_01.sx#187	私は ただの村娘です……	I'm just a villager now.	SetTelopTable
+Script/scenario/p300/B00_2_01.sx#199	失礼しました……	My apologies...	SetTelopTable
+Script/scenario/p300/B00_2_01.sx#211	ならば 今後は拙者に~n声をかけたりなさらぬように	Then, I ask you not to~nspeak to me anymore...	SetTelopTable
+Script/scenario/p300/B00_2_01.sx#223	人の目につきます	It will only attract attention.	SetTelopTable
+Script/scenario/p300/B00_2_01.sx#235	では ごめん	Farewell.	SetTelopTable
+Script/scenario/p300/B00_2_01.sx#247	信之助様……	Shinnosuke...	SetTelopTable
+Script/scenario/p300/B00_2_02_fs.sx#7	桜井家が滅びるやいなや~n途端に敵方に尻尾をふる……	House Sakurai has just fallen,~nand you're already mucking about in enemy territory...	SetSelif
+Script/scenario/p300/B00_2_02_fs.sx#28	そんな節操のない貴様が~n大殿の意に反して~n高種村の肩を持つとは……	And now you, without any~nprinciples, go agains the wishes of your~nLord and want to help the village...?	SetSelif
+Script/scenario/p300/B00_2_02_fs.sx#49	なにか 魂胆があっての~nことではないのか？	Are you sure you're~nnot up to something sneaky?	SetSelif
+Script/scenario/p300/B00_2_02_fs.sx#70	ああん？	Huh?	SetSelif
+Script/scenario/p300/B00_2_02_fs.sx#91	国が荒れては天下など~n夢のまた夢	With the country in chaos, ruling it~nis just a dream within a dream.	SetSelif
+Script/scenario/p300/B00_2_02_fs.sx#112	拙者 すべては~n大殿のために動いている	Everything I do is~nfor my Lord.	SetSelif
+Script/scenario/p300/B00_2_02_fs.sx#133	ふん 口の達者な男だな	Hmph, you're a quick talker.	SetSelif
+Script/scenario/p300/B00_2_02_fs.sx#154	まあいい	Its all right,	SetSelif
+Script/scenario/p300/B00_2_02_fs.sx#175	いつかその尻尾 つかんでやるぞ！	I'll catch you sooner or later!	SetSelif
+Script/scenario/p300/B00_3_03_fs.sx#7	信玄 謙信 信長 秀吉 義満……	Shingen, Kenshin, Nobunaga, Hideyoshi, Yoshimitsu...	SetSelif
+Script/scenario/p300/B00_3_03_fs.sx#28	彼奴らが主膳より天下に近いなら~nいつでも輿入れしてやる	If any of them is closer to ruling the land than Shuzen,~nI can always marry one of them.	SetSelif
+Script/scenario/p300/B00_3_03_fs.sx#49	わらわは~n天下を取る覇者の子を~nはらみたいのでな	I'm set on having the~nbaby of the victor who would claim~nruler of all, you see.	SetSelif
+Script/scenario/p300/B00_3_03_fs.sx#70	おなごにはな~nそんな天下取りもできるのじゃ！	That's how a woman~nis able to rule over the land!	SetSelif
+Script/scenario/p300/B00_3_03_fs.sx#91	ほほほほ……	Hohohoho...	SetSelif
+Script/scenario/p300/B00_4_00a.sx#86	大漁 大漁！	What a score!	SetTelopTable
+Script/scenario/p300/B00_4_00a.sx#117	あの行商人め けっこうなお宝を~n隠し持ってたじゃねえか	I knew that peddler fella was~nhiding some valuable treasure!	SetTelopTable
+Script/scenario/p300/B00_4_00a.sx#142	よ～し 酒だ~nたんまり酒を用意しろ！	Bring on the booze!~nKeep it flowing all night long!	SetTelopTable
+Script/scenario/p300/B00_4_00a.sx#167	野郎ども 今夜は あびるほど飲むぞ！	Let's celebrate!~nWe are going to get so damn drunk boys!	SetTelopTable
+Script/scenario/p300/B00_4_00a.sx#621	おお 祐馬~nおまえもこっちに来い！	Oh, Yuma! Get over here!	SetTelopTable
+Script/scenario/p300/B00_4_00a.sx#646	いや そんな気にはなれんので……	Sorry, I'm not in the mood...	SetTelopTable
+Script/scenario/p300/B00_4_00a.sx#671	なんだと？~n俺の酒が飲めねえってのか？	What is it?~nIs my sake not good enough for you?	SetTelopTable
+Script/scenario/p300/B00_4_00a.sx#696	それは 商人から奪った酒だ	That sake... you stole it from the peddler,	SetTelopTable
+Script/scenario/p300/B00_4_00a.sx#721	追いはぎのような真似をして……	acting like petty thief!	SetTelopTable
+Script/scenario/p300/B00_4_00a.sx#733	そんな酒~nとても飲む気にはなれん！	I won't. I won't drink it with you.	SetTelopTable
+Script/scenario/p300/B00_4_00a.sx#758	気持ちはわかるがな	I see where you're coming from, but... 	SetTelopTable
+Script/scenario/p300/B00_4_00a.sx#783	これは大事の前の小事ってやつよ！	this is just the calm before the storm starts up!	SetTelopTable
+Script/scenario/p300/B00_4_00a.sx#1043	神経を疑う	I can't believe what I'm hearing.	SetTelopTable
+Script/scenario/p300/B00_4_00a.sx#1068	おまえたちがやっていることは~n野盗とおなじだ	You are no better than highway bandits.	SetTelopTable
+Script/scenario/p300/B00_4_00a.sx#1080	言ってくれるじゃねえか	Easy for you to say.	SetTelopTable
+Script/scenario/p300/B00_4_00a.sx#1105	おまえは 何もわかっちゃいねえ	But, what do you know about it?!	SetTelopTable
+Script/scenario/p300/B00_4_00a.sx#1144	いいか 力を得るためには 手段が~nどうのなんていってられねぇんだよ！	Good thing I'm in charge here.~nYou have no say in how I choose to gain power.	SetTelopTable
+Script/scenario/p300/B00_4_00a.sx#1169	おまえの言葉は~n私の心には響かない	You have a long way to go~nbefore you earn my respect.	SetTelopTable
+Script/scenario/p300/B00_4_00a.sx#1194	ったく 遠慮のねえ女だな	Learn how to hold your tongue, woman!	SetTelopTable
+Script/scenario/p300/B00_4_00a.sx#1478	俺たちゃ 桜井家再興のために~n命をかけて戦ってんだ！	We risk our lives fighting Fujimori~nto restore Sakurai Clan's power!	SetTelopTable
+Script/scenario/p300/B00_4_00a.sx#1503	明日は 路傍の骸かもしれんのなら~n生きているうちは精一杯 楽しむ！	For all we know, we could be dead on the roadside~ntomorrow, so let's have our fun while we're still alive!	SetTelopTable
+Script/scenario/p300/B00_4_00a.sx#1528	そうでなきゃ 士気なんかあがらねぇよ	What else do you expect us~nto do to boost our morale?	SetTelopTable
+Script/scenario/p300/B00_4_00a.sx#1553	そういうことをちゃんと考えてやるのが~n頭ってもんだぜ	You don't realize your leader is thinking about~nthese kind of things, you know nothing!	SetTelopTable
+Script/scenario/p300/C00_1_01.sx#7	相も変わらず~nつまらんものをぶら下げておるな	You're still carrying around that old thing?	SetTelopTable
+Script/scenario/p300/C00_1_01.sx#32	そんなものより~nクワを持ったらどうだ？	Why don't you try using~nsomething, like a hoe?	SetTelopTable
+Script/scenario/p300/C00_1_01.sx#44	人を殺める道具と	Something to kill people, 	SetTelopTable
+Script/scenario/p300/C00_1_01.sx#69	人を生かすための~n食い物を作る道具 	or something capable of helping people?	SetTelopTable
+Script/scenario/p300/C00_1_01.sx#81	どちらが尊い？	Which is more important?	SetTelopTable
+Script/scenario/p300/C00_1_01.sx#93	侍なんぞ止めて~nおぬしも土と一緒に生きてみんか？	Why don't you quit being a~nsamurai, and live as a farmer?	SetTelopTable
+Script/scenario/p300/C00_1_01.sx#256	貴様 愚弄するか！	Are you harassing me?!	SetTalkSelect
+Script/scenario/p300/C00_1_01.sx#257	考えておく	I'll think about it.	SetTalkSelect
+Script/scenario/p300/C00_1_01.sx#258	興味がないな	No, thanks.	SetTalkSelect
+Script/scenario/p300/C00_1_01.sx#276	それを愚弄されたと感じるならば 	If you think that is harassment,	SetTelopTable
+Script/scenario/p300/C00_1_01.sx#301	おぬしもそこまでの人間ということだ	you truly have a lot to learn.	SetTelopTable
+Script/scenario/p300/C00_1_01.sx#357	ほう これは意外だな	Well, I did not expect to hear an	SetTelopTable
+Script/scenario/p300/C00_1_01.sx#382	そのような返事が聞けるとは	answer like that, from a samurai.	SetTelopTable
+Script/scenario/p300/C00_1_01.sx#452	やはり おぬしにはわからんか……	I knew you would say that.	SetTelopTable
+Script/scenario/p300/C00_1_01.sx#477	まあ そんな気はしとったわい	You just don't understand...	SetTelopTable
+Script/scenario/p300/C00_1_01.sx#533	農民はいい	Being a farmer,	SetTelopTable
+Script/scenario/p300/C00_1_01.sx#558	生きる喜びを実感できる	has made me feel the joy of life.	SetTelopTable
+Script/scenario/p300/C00_1_01.sx#570	それが わしの息子たちにも ~n伝わればいいのだが……	That is what I am hoping to pass ~non to my children, at least...	SetTelopTable
+Script/scenario/p300/C00_1_01.sx#657	伝える努力をするべきだ	Then make sure you do.	SetTalkSelect
+Script/scenario/p300/C00_1_01.sx#658	それは無理だろう	I don't think they will get it.	SetTalkSelect
+Script/scenario/p300/C00_1_01.sx#659	いつかきっと 伝わりますよ！	They'll understand someday!	SetTalkSelect
+Script/scenario/p300/C00_1_01.sx#677	そうかも知れん	You're probably right.	SetTelopTable
+Script/scenario/p300/C00_1_01.sx#702	だが他になにができる？	But, what else can I do?	SetTelopTable
+Script/scenario/p300/C00_1_01.sx#714	刀を捨てクワを持つ父親の姿を~nただ見せること以外にな……	I had no choice, but to lay down my sword...~nand pick up a hoe.	SetTelopTable
+Script/scenario/p300/C00_1_01.sx#821	そうかも知れんな	That may be so.	SetTelopTable
+Script/scenario/p300/C00_1_01.sx#846	特に若い頃は~n血気にはやりがちだ	Young men are particularly hot-blooded.	SetTelopTable
+Script/scenario/p300/C00_1_01.sx#902	ふむ そうかな……	Hmm... I have my doubts...	SetTelopTable
+Script/scenario/p300/C00_1_01.sx#927	そうであってくれるといいのだが……	But all I can do is hope, I suppose...	SetTelopTable
+Script/scenario/p300/C00_1_01.sx#997	余計なことを口走ってしまった	Well, I have talked too much.	SetTelopTable
+Script/scenario/p300/C00_1_01.sx#1022	まあ 気にするな	Don't mind me.	SetTelopTable
+Script/scenario/p300/C00_1_01.sx#1034	おぬしも 気が向けば~nまた来るがいい	Visit again whenever you feel like it.	SetTelopTable
+Script/scenario/p300/C00_1_01.sx#1059	畑仕事のイロハを教えてやろう	I will show you the ways of farming.	SetTelopTable

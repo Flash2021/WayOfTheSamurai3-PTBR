@@ -1,0 +1,174 @@
+Script/scenario/p600/F00_1_01a.sx#7	何か言い残すことはあるか？	Do you have any final words?	SetTelopTable
+Script/scenario/p600/F00_1_01a.sx#43	命ばかりは お助けを！	Please, spare my life!	SetTalkSelect
+Script/scenario/p600/F00_1_01a.sx#44	俺は桜井の遺児じゃないんだ！	I'm not the Sakurai heir!	SetTalkSelect
+Script/scenario/p600/F00_1_01a.sx#45	是非に及ばず	Do what must be done.	SetTalkSelect
+Script/scenario/p600/F00_1_01a.sx#63	ええい 見苦しいわ！	How pathetic!	SetTelopTable
+Script/scenario/p600/F00_1_01a.sx#75	やれい！	Do it!	SetTelopTable
+Script/scenario/p600/F00_1_01a.sx#87	はっ！	Huah!	SetTelopTable
+Script/scenario/p600/F00_1_01a.sx#199	そうか……	I see...	SetTelopTable
+Script/scenario/p600/F00_1_01a.sx#211	だがおぬしには あくまで~n桜井の嫡子として死んでもらう	However, it matters not, you will~nstill die as the Sakurai heir.	SetTelopTable
+Script/scenario/p600/F00_1_01a.sx#223	本物か偽物かは どうでもよい	Whether you really are or aren't matters not.	SetTelopTable
+Script/scenario/p600/F00_1_01a.sx#235	儂に逆らうものたちに希望を与えておる~n桜井の血を継ぐ者が絶えた……	Ending the Sakurai bloodline and taking~naway hope, from those that would defy me...	SetTelopTable
+Script/scenario/p600/F00_1_01a.sx#247	それを知らしめることが大事なのだ	That is all that matters to me.	SetTelopTable
+Script/scenario/p600/F00_1_01a.sx#492	よい覚悟だ	You've made your peace.	SetTelopTable
+Script/scenario/p600/F00_1_01a.sx#504	おぬしのような者を ~n腹心として使ってみたかったが……	I would have liked to have~nhad a samurai like you...	SetTelopTable
+Script/scenario/p600/F00_1_01a.sx#528	いうても詮無いことか	I suppose it doesn't matter.	SetTelopTable
+Script/scenario/p600/F00_1_01a.sx#721	くそ！	Damn!	SetTelopTable
+Script/scenario/p600/F00_1_01a.sx#733	何とかして救ってやりたいが~n俺一人では どうにもならん……！！	I'd give anything to save him,~nbut I can't do it alone!	SetTelopTable
+Script/scenario/p600/F00_1_01a.sx#745	この力を……~nふるえる場所は……時は……？	When will the time come~nto unleash... this power?!	SetTelopTable
+Script/scenario/p600/F00_1_01a.sx#971	処刑の日	Execution day...	SetTelopTable
+Script/scenario/p600/F00_1_02a.sx#98	待てッ！	Wait!	SetTelopTable
+Script/scenario/p600/F00_1_02a.sx#110	信之助！ 貴様 何用だ？！	Shinnosuke?! What do you want?!	SetTelopTable
+Script/scenario/p600/F00_1_02a.sx#122	何をする！	What are you doing?!	SetTelopTable
+Script/scenario/p600/F00_1_02a.sx#134	貴様 やはり~n獅子身中の虫であったか！	I knew it!~nYou treacherous snake!	SetTelopTable
+Script/scenario/p600/F00_1_02a.sx#146	よい	Leave it.	SetTelopTable
+Script/scenario/p600/F00_1_02a.sx#158	は？	Huh?	SetTelopTable
+Script/scenario/p600/F00_1_02a.sx#170	そやつの忠誠が儂ではなく	I knew that his loyalty lay not with me.	SetTelopTable
+Script/scenario/p600/F00_1_02a.sx#182	桜井に向いておること~nわかっておったわ	But rather with Sakurai Clan.	SetTelopTable
+Script/scenario/p600/F00_1_02a.sx#194	信之助 今日まで~nよく役にたってくれた	Shinnosuke, you've~nbeen of great use.	SetTelopTable
+Script/scenario/p600/F00_1_02a.sx#206	礼を言うぞ	For that I thank you	SetTelopTable
+Script/scenario/p600/F00_1_02a.sx#218	武士の情けだ	So I'll make this quick.	SetTelopTable
+Script/scenario/p600/F00_1_02a.sx#230	おまえは ここで……	In other words...	SetTelopTable
+Script/scenario/p600/F00_1_02a.sx#242	討ち取ってくれよう	you die right here.	SetTelopTable
+Script/scenario/p600/F00_1_02a.sx#254	やれぃ！	Do it!	SetTelopTable
+Script/scenario/p600/F00_1_02a.sx#266	皆の者 斬れ！ 斬れ！	Kill him! Kill him! Kill him now!	SetTelopTable
+Script/scenario/p600/F00_1_02a.sx#278	桜井の犬を斬り刻め！	Slice up the dog! Slice up the Sakurai dog!	SetTelopTable
+Script/scenario/p600/F00_1_02a.sx#1396	信之助殿！ 何事かッ！	Shinnosuke?! What is it?!	SetTelopTable
+Script/scenario/p600/F00_1_02a.sx#1408	信之助！	What are you doing?!	SetTelopTable
+Script/scenario/p600/F00_1_02a.sx#1420	いったい何のつもりだ！~n裏切るつもりか！	I knew it!~nYou treacherous snake!	SetTelopTable
+Script/scenario/p600/F00_1_02a.sx#2642	後に残るは 織田信長のみ！	Now only Nobunaga... stands in my way!	SetTelopTable
+Script/scenario/p600/F00_1_02a.sx#2739	信之助殿 助太刀いたす！	Shinnosuke, I lend you my sword in battle!	SetTalkSelect
+Script/scenario/p600/F00_1_02a.sx#2740	拙者が出る必要はない	Why should I go out?	SetTalkSelect
+Script/scenario/p600/F00_1_02a.sx#2741	お侍さん がんばってー！	Good luck, mister samurai!	SetTalkSelect
+Script/scenario/p600/F00_1_02a.sx#2759	なんと…… この場に~n真の侍がいるとは思わなかった	Well... I certainly didn't expect to~nfind a true samurai here.	SetTelopTable
+Script/scenario/p600/F00_1_02a.sx#2771	だが今 お主の言葉の真偽を~n確かめている余裕はない	However, I don't have time to find~nout what your true intentions are.	SetTelopTable
+Script/scenario/p600/F00_1_02a.sx#2783	拙者は 静流様を守るために戦う！	I will fight to protect Princess Shizuru.	SetTelopTable
+Script/scenario/p600/F00_1_02a.sx#2795	お主の面倒までは見られんぞ！	You had better watch out for yourself!	SetTelopTable
+Script/scenario/p600/F00_1_02a.sx#2807	この死地においても~nなお儂に逆らうか	You still wish to defy me~nand risk your own life?	SetTelopTable
+Script/scenario/p600/F00_1_02a.sx#2819	うつけよのぉ……	You're just a fool...	SetTelopTable
+Script/scenario/p600/F00_1_02a.sx#2831	面白い	Very well.	SetTelopTable
+Script/scenario/p600/F00_1_02a.sx#2843	貴様のような者こそ~n我が片腕にふさわしいのだが……	I could kill the likes of you~nwith my bare hands.	SetTelopTable
+Script/scenario/p600/F00_1_02a.sx#2855	まあ よい	Why bother...	SetTelopTable
+Script/scenario/p600/F00_1_02a.sx#2867	しばらくすれば~n気が変わるやもしれぬ	I have vassals to do it for me. 	SetTelopTable
+Script/scenario/p600/F00_1_02a.sx#2879	やれ！	Kill him!	SetTelopTable
+Script/scenario/p600/F00_1_02a.sx#3257	こう 敵が多くては……！	There's too many of them...!	SetTelopTable
+Script/scenario/p600/F00_1_02a.sx#3269	やはり その力惜しいな	It's such a waste to kill you here.	SetTelopTable
+Script/scenario/p600/F00_1_02a.sx#3281	どうだ 今のことは水に流す	If you give up now I'll forget this.	SetTelopTable
+Script/scenario/p600/F00_1_02a.sx#3293	儂の家臣とならぬか？	What say you? Will you serve me?	SetTelopTable
+Script/scenario/p600/F00_1_02a.sx#3305	大殿！ しかし……！	But my Lord...!	SetTelopTable
+Script/scenario/p600/F00_1_02a.sx#3317	よい こやつの力~n信長との戦いで必ず役に立つ	His power will prove useful~nin my battle with Nobunaga.	SetTelopTable
+Script/scenario/p600/F00_1_02a.sx#3329	もし反旗を翻すならば~nその時は 殺せばよい	And if he defies me again,~nKill him and be done with it.	SetTelopTable
+Script/scenario/p600/F00_1_02a.sx#3341	さあ どうだ~nここで犬死など つまらんぞ？	So, what will it be?~nIt'd be a pity to die here like a dog.	SetTelopTable
+Script/scenario/p600/F00_1_02a.sx#4198	ぜひ家臣にしてください	Please, make me your vassal!	SetTalkSelect
+Script/scenario/p600/F00_1_02a.sx#4199	ふざけるな！ 断る！	In your dreams!	SetTalkSelect
+Script/scenario/p600/F00_1_02a.sx#4217	それでよい！	Good!	SetTelopTable
+Script/scenario/p600/F00_1_02a.sx#4229	では 最初の命を下す	Then here's your first order.	SetTelopTable
+Script/scenario/p600/F00_1_02a.sx#4241	その男 梅宮信之助を殺せ	Kill that man Shinnosuke Umemiya.	SetTelopTable
+Script/scenario/p600/F00_1_02a.sx#4253	静流様を救い……	I may have failed...	SetTelopTable
+Script/scenario/p600/F00_1_02a.sx#4265	桜井家を再興することが~n叶わなかったのは 無念だ……	To rescue Princess Shizuru and~nrebuild Sakurai Clan...	SetTelopTable
+Script/scenario/p600/F00_1_02a.sx#4277	だが お主は拙者と同じ……	but you and I are one and the same,	SetTelopTable
+Script/scenario/p600/F00_1_02a.sx#4289	最悪の裏切り者だ	betrayers of the worst kind.	SetTelopTable
+Script/scenario/p600/F00_1_02a.sx#4301	裏切り者の末路は同じ……	Betrayers face the same fate.	SetTelopTable
+Script/scenario/p600/F00_1_02a.sx#4313	先に地獄で待っているぞ	I'll be waiting for you in hell.	SetTelopTable
+Script/scenario/p600/F00_1_02a.sx#4337	これで よい！	Now only Nobunaga stands in my way!	SetTelopTable
+Script/scenario/p600/F00_1_02a.sx#4920	だが 儂の敵ではないわ！	Your skill could prove useful~nin my battle with Nobunaga, but...	SetTelopTable
+Script/scenario/p600/F00_1_02a.sx#4932	その腕 信長との戦で~n役に立ちそうだが……	Why bother?	SetTelopTable
+Script/scenario/p600/F00_1_02a.sx#5077	藤森軍を倒すべし	There were samurai that lived with	SetTelopTable
+Script/scenario/p600/F00_1_02a.sx#5090	信義に生き 信念に死んだ侍がいた。	loyalty and died with conviction.	SetTelopTable
+Script/scenario/p600/F00_1_02a.sx#5103	志半ばにして儚くも散っていった	Their lives were short, and they died in vain.	SetTelopTable
+Script/scenario/p600/F00_1_02a.sx#5116	彼らの無念さ故か	It may be because of their worldly regrets,	SetTelopTable
+Script/scenario/p600/F00_1_02a.sx#5129	その後 この地に	but it is said that in this land,	SetTelopTable
+Script/scenario/p600/F00_1_02a.sx#5142	桜の花が咲くことはなくなったという……	cherry blossoms never bloomed again.	SetTelopTable
+Script/scenario/p600/F00_2_00a.sx#19	やるなら ひと思いにやれ	Kill me and get it over with.	SetTelopTable
+Script/scenario/p600/F00_2_00a.sx#31	拙者が死んでも 桜は散らん	No cherry blossoms shall~nfall because of my death.	SetTelopTable
+Script/scenario/p600/F00_2_00a.sx#43	我が弟と静流姫が……	My brother Yuma, Princess Shizuru,	SetTelopTable
+Script/scenario/p600/F00_2_00a.sx#55	拙者の見こんだあの者が~n必ずや貴様を滅ぼすだろう	and our samurai are prepared to fight~nyou to the end. They will destroy you!	SetTelopTable
+Script/scenario/p600/F00_2_00a.sx#67	殿！ 信之助の仲間が！！	My Lord! Shinnosuke's ally is here!	SetTelopTable
+Script/scenario/p600/F00_2_00a.sx#79	なに？！	What?!	SetTelopTable
+Script/scenario/p600/F00_2_00a.sx#91	友を救いに来たか……	So he's come.	SetTelopTable
+Script/scenario/p600/F00_2_00a.sx#103	見上げた奴よ	How honorable.	SetTelopTable
+Script/scenario/p600/F00_2_00a.sx#115	だが たった一人で~nなにができるというのだ	But what could he possibly accomplish all alone?	SetTelopTable
+Script/scenario/p600/F00_2_00a.sx#127	一人ではありません！	He's not alone!	SetTelopTable
+Script/scenario/p600/F00_2_00a.sx#139	来おったか	Well, well.	SetTelopTable
+Script/scenario/p600/F00_2_00a.sx#151	私は桜井家の正統なる世嗣	I'm the true heir to Sakurai Clan!	SetTelopTable
+Script/scenario/p600/F00_2_00a.sx#163	桜井静流！	I am Shizuru Sakurai!	SetTelopTable
+Script/scenario/p600/F00_2_00a.sx#175	姫！ 来てはなりません！	No, Your Highness! 	SetTelopTable
+Script/scenario/p600/F00_2_00a.sx#187	これは 罠です！！	It's a trap!	SetTelopTable
+Script/scenario/p600/F00_2_00a.sx#199	そなたは~n桜井家再興のために必要な人	You're the one we need to~nrebuild Sakurai Clan.	SetTelopTable
+Script/scenario/p600/F00_2_00a.sx#211	主膳などには 殺させません！	I won't let Shuzen, kill you!	SetTelopTable
+Script/scenario/p600/F00_2_00a.sx#223	姫……！！	Your Highness...	SetTelopTable
+Script/scenario/p600/F00_2_00a.sx#235	大義は俺たちにこそある！	Justice is on our side!	SetTelopTable
+Script/scenario/p600/F00_2_00a.sx#247	不忠なる主膳を倒し……	We shall defeat Shuzen...	SetTelopTable
+Script/scenario/p600/F00_2_00a.sx#259	桜井家を再興するのだ！	and rebuild Sakurai Clan!	SetTelopTable
+Script/scenario/p600/F00_2_00a.sx#271	行けぇ！	Get him!	SetTelopTable
+Script/scenario/p600/F00_2_00a.sx#1887	信之助を救出すべし	Rescue Shinnosuke!	InfoPlate
+Script/scenario/p600/F00_2_01.sx#7	兄者っ……	Brother...	SetTelopTable
+Script/scenario/p600/F00_2_01.sx#32	祐馬……	Yuma...	SetTelopTable
+Script/scenario/p600/F00_2_01.sx#57	辛い思いをさせて~nすまなかったな……	I'm sorry for putting you through so much...	SetTelopTable
+Script/scenario/p600/F00_2_01.sx#69	何をいう！ 辛い思いをしていたのは~n兄者の方ではないか！！	What are you saying! You have had~nto endure much more than I have!	SetTelopTable
+Script/scenario/p600/F00_2_01.sx#119	つもる話は 後だ	We can talk about this later.	SetTelopTable
+Script/scenario/p600/F00_2_01.sx#144	まだ我々の戦いは終わっていない	Our battle isn't over yet.	SetTelopTable
+Script/scenario/p600/F00_2_01.sx#156	お おうっ…！！	Okay, brother!	SetTelopTable
+Script/scenario/p600/F00_2_01.sx#181	桜井復興の狼煙をあげましょう！	We'll show them Sakurai Clan has returned!	SetTelopTable
+Script/scenario/p600/F00_2_01.sx#206	祇州天奈を~n我らの手に取りもどすのです！	We shall take Amana back...~nBack into our own hands!	SetTelopTable
+Script/scenario/p600/G00_1_00a.sx#802	あれは まさか……野武士どもか？！	It can't be... Is that Ouka Clan?	SetTelopTable
+Script/scenario/p600/G00_1_00a.sx#833	血迷って 巣穴から這い出てきたか	They've gone mad and emerged from their hole.	SetTelopTable
+Script/scenario/p600/G00_1_00a.sx#845	蟻が群れて 虎に勝てると思うたか！	Do they think an army of ants can kill a tiger?	SetTelopTable
+Script/scenario/p600/G00_1_00a.sx#857	お待ち下さい！~n野武士だけではありません！	Wait! It's not only Ouka Clan!	SetTelopTable
+Script/scenario/p600/G00_1_00a.sx#869	梅宮宗近の姿も見えます！	I can see Munechika Umemiya!	SetTelopTable
+Script/scenario/p600/G00_1_00a.sx#881	高種村の者どもも加わっている模様！	It looks like some Takatane villagers~nare with them!	SetTelopTable
+Script/scenario/p600/G00_1_00a.sx#909	こ これは一体……？！	What's going on?! What are they doing?	SetTelopTable
+Script/scenario/p600/G00_1_00a.sx#1224	やめろ！来てはいけない！	Stop! Stay back!	SetTalkSelect
+Script/scenario/p600/G00_1_00a.sx#1225	頼む！ ここで死なせてくれ！	Please! Let me die here!	SetTalkSelect
+Script/scenario/p600/G00_1_00a.sx#1226	助けてー 殺されるー！	Help! They'll kill me!	SetTalkSelect
+Script/scenario/p600/G00_1_00a.sx#1244	あんちゃん！	No!	SetTelopTable
+Script/scenario/p600/G00_1_00a.sx#1256	こんな所で死んじゃダメだ！	You can't die! Not like this!	SetTelopTable
+Script/scenario/p600/G00_1_00a.sx#1268	黙れ 小僧！	Silence, brat!	SetTelopTable
+Script/scenario/p600/G00_1_00a.sx#1280	あなたの姿 あなたの行いが~n私たちに教えてくれました……	Your courage, your actions,~nwe've learned so much from them.	SetTelopTable
+Script/scenario/p600/G00_1_00a.sx#1292	本当に守らなければならないもの~nそれは……	I now know what it is we really~nneed to protect... It's...	SetTelopTable
+Script/scenario/p600/G00_1_00a.sx#1304	すべての人々の平和な暮らしだと……	the peaceful lives of all people...	SetTelopTable
+Script/scenario/p600/G00_1_00a.sx#1316	その中には あなただって~n含まれているはず……	And that includes your life as well...	SetTelopTable
+Script/scenario/p600/G00_1_00a.sx#1328	だから……	So...	SetTelopTable
+Script/scenario/p600/G00_1_00a.sx#1340	死なないで！	You can't die!	SetTelopTable
+Script/scenario/p600/G00_1_00a.sx#1352	おのれ たかが村娘風情が知った口を！	You and your pathetic peasant-girl words!	SetTelopTable
+Script/scenario/p600/G00_1_00a.sx#1364	貴様も処刑してくれるわ！	You, too, shall face execution!	SetTelopTable
+Script/scenario/p600/G00_1_00a.sx#1376	おひかえなさい！	That's enough!	SetTelopTable
+Script/scenario/p600/G00_1_00a.sx#1388	な なんだと？！	What? What did you say?!	SetTelopTable
+Script/scenario/p600/G00_1_00a.sx#1400	私こそ 真の桜井の嫡子	It's me! I'm the true Sakurai heir!	SetTelopTable
+Script/scenario/p600/G00_1_00a.sx#1412	桜井静流です！	I am Shizuru Sakurai!	SetTelopTable
+Script/scenario/p600/G00_1_00a.sx#1451	な なに？！	What?!	SetTelopTable
+Script/scenario/p600/G00_1_00a.sx#1482	それがどうした？	So what?	SetTelopTable
+Script/scenario/p600/G00_1_00a.sx#1494	ならば おまえも斬り捨てるまで	Then I'll just kill you, too...	SetTelopTable
+Script/scenario/p600/G00_1_00a.sx#1506	今度こそ 桜井の血を絶つ！	and end the Sakurai bloodline!	SetTelopTable
+Script/scenario/p600/G00_1_00a.sx#1518	そうはさせん！	I won't let you!	SetTelopTable
+Script/scenario/p600/G00_1_00a.sx#1530	あいや 実は儂こそが桜井家の嫡男だ	Actually, I am the son of Sakurai Clan.	SetTelopTable
+Script/scenario/p600/G00_1_00a.sx#1542	まあ 無理があるかもしれんが~nこれは本当なのだ	I know it may be hard to believe,~nbut it is the truth.	SetTelopTable
+Script/scenario/p600/G00_1_00a.sx#1554	祐馬……父上……	Yuma... Father...	SetTelopTable
+Script/scenario/p600/G00_1_00a.sx#1582	いや いや おらが桜井の世継ぎじゃ！	No, no. I'm the heir to Sakurai Clan.~nI'm the prince!	SetTelopTable
+Script/scenario/p600/G00_1_00a.sx#1594	違う！ 俺が 桜井の跡取り息子だ！~nすっかり忘れていたけどよ	I'm the son of Sakurai Clan!~nI'd just completely forgotten, that's all.	SetTelopTable
+Script/scenario/p600/G00_1_00a.sx#1606	なにいうのよ！~nあたしが 桜井の姫よ！	What are you talking about?!~nI am the Sakurai Princess!	SetTelopTable
+Script/scenario/p600/G00_1_00a.sx#1618	ええい黙れ！ 黙らんか！	Silence! All of you!	SetTelopTable
+Script/scenario/p600/G00_1_00a.sx#1630	おいらだって桜井のイジだぞ！	Hey, I'm the Sakurai heir, too!	SetTelopTable
+Script/scenario/p600/G00_1_00a.sx#1642	斬れるもんなら斬ってみろ！	Kill me, if you can!	SetTelopTable
+Script/scenario/p600/G00_1_00a.sx#1654	ならば拙者も~n桜井の継嗣であると宣言しよう！	Then I, too, shall declare, that~nI am the Sakurai heir!	SetTelopTable
+Script/scenario/p600/G00_1_00a.sx#1666	信之助様……！	Shinnosuke!	SetTelopTable
+Script/scenario/p600/G00_1_00a.sx#2700	信之助殿……みんな……	Shinnosuke... Everyone...	SetTalkSelect
+Script/scenario/p600/G00_1_00a.sx#2702	そろそろ助けてくれませんか？	Could someone just help me already?	SetTalkSelect
+Script/scenario/p600/G00_1_00a.sx#2720	信之助 おのれは……！	Shinnosuke, how dare you!	SetTelopTable
+Script/scenario/p600/G00_1_00a.sx#2732	どうする 主膳？	So, what will it be, Shuzen?	SetTelopTable
+Script/scenario/p600/G00_1_00a.sx#2744	ここにいる皆が~n桜井の嫡子だと言っているぞ	Everyone here claims to be~nthe successor to Sakurai Clan.	SetTelopTable
+Script/scenario/p600/G00_1_00a.sx#2756	だが みなを斬れば~nこの国には人がいなくなる	If you kill them all, there will~nbe no one left to rule over.	SetTelopTable
+Script/scenario/p600/G00_1_00a.sx#2768	困ったな？	Tough decision.	SetTelopTable
+Script/scenario/p600/G00_1_00a.sx#2807	それで儂が躊躇すると思うたか？！	Did you think that would cause me hesitation?	SetTelopTable
+Script/scenario/p600/G00_1_00a.sx#2838	新しき世は 無数の屍の上に築かれる	A new world, will be built upon your graves.	SetTelopTable
+Script/scenario/p600/G00_1_00a.sx#2850	すべてが遺児だというのならば……	If you all claim to be heirs...	SetTelopTable
+Script/scenario/p600/G00_1_00a.sx#2862	根こそぎ斬り殺し 髑髏を積み上げ……	Then I shall kill you all, and pile your skulls,	SetTelopTable
+Script/scenario/p600/G00_1_00a.sx#2874	天下一統の足場としてくれようぞ！	to make my throne and rule this land!	SetTelopTable
+Script/scenario/p600/G00_1_00a.sx#2886	よ よし 構わぬ！ き 斬れ！	Yes sir! Kill them!	SetTelopTable
+Script/scenario/p600/G00_1_00a.sx#2898	ひとり残らず 斬ってしまえ！！	Leave no one alive!	SetTelopTable
+Script/scenario/p600/G00_1_00a.sx#2910	ひるむな！ 蹴散らせぇぇぇ！	Don't be afraid! Get them!	SetTelopTable
+Script/scenario/p600/G00_1_00a.sx#2922	ささ ここは兵どもにまかせて~n我々は高みの見物としゃれこみましょう	Well, shall we leave this to the soldiers,~nand watch this glorious battle from above?	SetTelopTable
+Script/scenario/p600/G00_1_00a.sx#3334	これを受け取れ！	Take this!	SetTelopTable
+Script/scenario/p600/G00_1_00a.sx#3346	皆が生きるために戦うぞ！	We fight for the lives of everyone!	SetTelopTable
+Script/scenario/p600/G00_1_00a.sx#3358	お主もふくめてな！	Including your own!	SetTelopTable
+Script/scenario/p600/G00_1_00a.sx#3370	今こそ 藤森主膳の恐ろしい支配から~nこの国を取りもどすときです！	It's time, to end the terrible reign of Shuzen~nFujimori, over this land once and for all!	SetTelopTable

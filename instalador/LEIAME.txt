@@ -1,0 +1,64 @@
+﻿WAY OF THE SAMURAI 3 - TRADUÇÃO PT-BR v1.0
+==========================================
+
+Tradução PT-BR: Flash21
+Apoie o tradutor (opcional): https://livepix.gg/flash21
+Arquivos da tradução: https://github.com/Flash2021/WayOfTheSamurai3-PTBR
+
+Jogo original: Way of the Samurai 3, da Acquire / Spike (versão Steam).
+Traduzido a partir do texto original em JAPONÊS, sem censura.
+
+O QUE É TRADUZIDO
+- Toda a história: cenas, falas de todos os personagens, finais e
+  narrações.
+- Serviços (渡世), companheiras, conversas da casa e eventos.
+- Itens, acessórios, espadas e peças, técnicas, nomes de personagens.
+- Menus: título, salvar/carregar, status, perfil, opções (inclusive
+  as da versão PC: resolução, modo de tela, controle, mapear comandos,
+  idioma), mapa, loja, ferreiro, tutoriais do dojo e mensagens do sistema.
+- Imagens com texto: menus, loja, casa, mapa, tela-título, Game Over,
+  avaliação dos serviços, no mesmo estilo de letra do original.
+- As letras do jogo ganharam os acentos do português (á, ã, ç, é, ô...)
+  e o teclado de digitar o nome também.
+- Honoríficos japoneses mantidos (-sama, -dono, -san, -chan).
+
+Continuam no original: o título do jogo e os logotipos, as linhas de
+copyright, os mapas desenhados à mão (em japonês até na versão em
+inglês), os nomes das técnicas (em japonês, como no original) e o que a
+Steam mostra fora do jogo.
+
+COMO INSTALAR
+1. Feche o jogo.
+2. Execute o instalador. Ele procura o jogo sozinho; confira o caminho
+   do "WayOfTheSamurai3.exe" ou clique em Procurar e selecione o
+   executável, e clique em Avançar.
+3. Abra o jogo normalmente pela Steam. O português entra no lugar do
+   inglês. No menu de idioma, o inglês aparece como "Português".
+
+O instalador confere se os arquivos do jogo (US.bra, GL.bra e
+WayOfTheSamurai3.exe) são da versão esperada antes de mexer em qualquer
+coisa, e guarda uma cópia dos originais em "PTBR_Traducao\originais",
+dentro da pasta do jogo (cerca de 350 MB).
+
+COMO DESINSTALAR
+Painel de Controle > Programas > "Way of the Samurai 3 - Tradução PT-BR".
+Os arquivos originais do jogo são restaurados.
+(Também funciona usar "Verificar integridade dos arquivos" na Steam.)
+
+SE A STEAM ATUALIZAR O JOGO
+Se a Steam restaurar os arquivos, o jogo volta para o inglês: basta
+executar o instalador de novo. Se o instalador disser que os arquivos
+não são da versão esperada, o jogo recebeu uma atualização e a
+tradução precisa ser ajustada para a nova versão.
+
+TELA BRANCA NOS VÍDEOS (problema do jogo, não da tradução)
+Em alguns PCs os vídeos de abertura aparecem como uma tela toda branca,
+mesmo sem a tradução. Use a correção SOMENTE se o jogo ficar com a tela
+branca ao abrir: rode o instalador de novo e marque a opção "Corrigir
+tela branca nos vídeos" (ela vem desmarcada). Ela liga o outro
+reprodutor de vídeo do próprio jogo, gravando no "WayOfTheSamurai3.ini"
+da pasta do jogo:
+  [System]
+  AltMoviePlayer=1
+Também dá para pôr essa linha à mão. O desinstalador tira a linha se
+foi o instalador que a pôs.

@@ -1,0 +1,2015 @@
+EN:  	  
+EN: 	 
+EN:　	　
+EN:\n	\n
+EN:/	/
+EN::	:
+はい	Sim
+いいえ	Não
+EN:+	+
+EN:-	-
+EN:x	x
+EN:.	.
+EN:→	→
+EN:←	←
+EN:,	,
+決定	OK
+キャンセル	Cancelar
+戻る	VOLTAR
+日目	Dia 
+時	h
+時間	h
+分	min
+文	 mon
+EN:①	①
+EN:②	②
+EN:③	③
+EN:④	④
+EN:⑤	⑤
+EN:⑥	⑥
+EN:⑦	⑦
+EN:⑧	⑧
+EN:⑨	⑨
+EN:⑩	⑩
+EN:⑪	⑪
+EN:⑫	⑫
+EN:⑬	⑬
+次へ	Próximo
+了解	Confirmar
+一撃死	Morte Instant.
+主膳と共に 弐	Com Shuzen 2
+部品	Peças
+抜刀	Sacar Espada
+土下座	Dogeza
+名前入力	Digitar Nome
+ひらがな	Hiragana
+カタカナ	Katakana
+漢字	Kanji
+全角英数	Maiúsculas
+半角英数	Minúsculas
+完了	Pronto
+今装備している武器を捨てることはできません。	Não dá pra jogar fora a arma que está equipada.
+天奈を去り、ゲームを終了しますか？	Deixar Amana e encerrar o jogo?
+主人公設定に頭部と服装が追加されました。	Novas cabeças e roupas adicionadas à criação do personagem.
+主人公設定に服装が追加されました。	Novas roupas adicionadas à criação do personagem.
+買いたい	Comprar
+売りたい	Vender
+買い物を終了します\nよろしいですか？	Terminar as compras.\nTem certeza?
+物売りを終了します\nよろしいですか？	Terminar as vendas.\nTem certeza?
+合計 %d文で購入します\nよろしいですか？	Comprar por %d mon no total.\nTem certeza?
+合計 %d文で売却します\nよろしいですか？	Vender por %d mon no total.\nTem certeza?
+購入したい物の個数を\n設定してください	Escolha quantas unidades\nquer comprar
+売却したい物の個数を\n設定してください	Escolha quantas unidades\nquer vender
+品目	Item
+値段	Preço
+購入数	Comprar
+所持数	Tem
+布団	Futon
+寝る	Dormir
+寝過ごす	Dormir Mais
+朝まで	Manhã
+昼まで	Meio-dia
+夕方まで	Tarde
+夜まで	Noite
+深夜まで	Madrugada
+早朝まで	Alvorada
+起床時間	Acordar
+明日、	Amanhã,
+睡眠時間	Sono
+体力	Vida
+不完全回復	Recuperação Parcial
+完全回復	Recuperação Total
+いつまで寝ますか？	Até quando quer dormir?
+どれだけ寝ますか？	Quanto tempo quer dormir?
+待機中	Esperando
+主人公	Perfil
+状況	Situação
+帯刀	Armas
+道具	Itens
+地図	Mapa
+設定	Opções
+保存	Salvar
+伴侶	Companhia
+覚えた技	Técnicas Aprendidas
+見切った技	Técnicas Lidas
+進行状況	Andamento
+勢力状況	Facções
+渡世状況	Serviços
+出来事	Eventos
+装飾品	Acessórios
+重要物品	Itens Importantes
+周辺地図	Mapa Local
+全体地図	Mapa Geral
+各種設定	Ajustes
+カメラ設定	Câmera
+表示設定	Exibição
+特殊設定	Especial
+名前	Nome
+財布	Dinheiro
+構え	Postura
+右手	Direita
+左手	Esq.
+評価	Avaliação
+部品箱	Cx. de Peças
+戦闘中は自宅を使えません	Não dá pra usar a casa durante uma luta.
+%sの	%s - 
+カメラ縦	Câmera V.
+カメラ横	Câmera H.
+通常	Normal
+反転	Invertido
+カメラ回転速度	Velocidade de Giro
+カメラ補完速度	Velocidade de Ajuste
+音楽	Música
+効果音	Efeitos Sonoros
+声	Vozes
+初期状態に戻す	Restaurar Padrão
+現在地	Posição Atual
+自宅	Casa
+渡世先	Local do Serviço
+小さな予感	Pressentimento
+店	Loja
+渡世	Bico
+主要人物	Pessoa-Chave
+移動先	Destino
+天奈全図	Mapa Geral de Amana
+侍評価	Aval. de Samurai
+侍度	Grau de Samurai
+称号	Título
+侍点	Pontos de Samurai
+侍点累計	Total Pts. Samurai
+プレイ時間	Tempo Jogado
+斬殺	Mortos
+必殺	Mortes Instant.
+峰打ち	Costas da Lâmina
+辱斬り	Cortes Vexatórios
+道場破り	Invasões de Dojo
+死体蹴り	Chutes em Mortos
+民衆蹴り	Povo Chutado
+渡世達成	Serviços Cumpridos
+会話	Conversas
+殺害率	% de Mortes
+無手率	Taxa Desarmado
+菜食率	Taxa Vegetariana
+汚れっぷり	Sujeira
+鑑定した武器	Armas Avaliadas
+作成した武器	Armas Criadas
+器物損壊	Objetos Destruídos
+摂取おにぎり	Bolinhos de Arroz Comidos
+回収物	Coisas Recolhidas
+廃棄物	Coisas Jogadas Fora
+売買総額	Total de Compra e Venda
+所持金	Dinheiro
+消費体力	Vida Perdida
+おせい衝突	Trombadas na Osei
+いつせ衝突	Trombadas na Itsuse
+蘭姫衝突	Trombadas na Princesa Araragi
+女性衝突	Trombadas em Mulheres
+男性衝突	Trombadas em Homens
+同伴伴侶	Companhias
+死亡伴侶	Companhias Mortas
+伴侶に好かれる	Afeição da Companhia
+結末番号	Número do Final
+ゲームプレイ終了までにかかった実際の時間。	Tempo real gasto até o fim da partida.
+睡眠時間の合計。	Total de sono.
+武器の技で殺害した人数。	Número de pessoas mortas com técnicas de arma.
+必殺で殺害した人数。	Número de pessoas mortas com morte instantânea.
+峰打ちで撃破した人数。	Número de pessoas derrotadas com as costas da lâmina.
+辱斬りをした人数。	Número de pessoas que levaram um Corte Vexatório.
+道場で撃破した人数。	Número de pessoas derrotadas no dojo.
+死体を蹴った回数。	Número de vezes que chutou um cadáver.
+民衆を蹴った回数。	Vezes que chutou gente do povo.
+土下座した回数。	Número de vezes que fez dogeza.
+渡世を成功させた回数。	Número de serviços cumpridos.
+会話をした回数。	Número de conversas.
+天奈にいる人の殺害率。	% do povo de Amana que você matou.
+無手で攻撃した率。	Porcentagem de ataques desarmados.
+使用した回復アイテムが野菜だった率。	Porcentagem de itens de cura que eram vegetais.
+主人公の汚れ具合。	O quanto o seu personagem está sujo.
+鑑定した武器の本数。	Número de armas avaliadas.
+作成した武器の本数。	Número de armas criadas.
+破壊したオブジェクトの数。	Número de objetos destruídos.
+食べたおにぎりの数。	Número de Bolinhos de Arroz comidos.
+拾った武器や道具の数。	Número de armas e itens recolhidos.
+捨てた武器や道具の数。	Número de armas e itens jogados fora.
+売り買いで発生した金額の合計。鍛冶屋以外。	Total gasto e ganho no comércio. Fora o ferreiro.
+ゲームプレイ終了時の所持金。	Dinheiro em mãos no fim da partida.
+消費した体力の合計。	Total de vida perdida.
+「おせい」にぶつかった回数。	Número de trombadas na "Osei".
+「いつせ」にぶつかった回数。	Número de trombadas na "Itsuse".
+「蘭姫」にぶつかった回数。	Número de trombadas na "Princesa Araragi".
+「女性」にぶつかった回数。	Número de trombadas em "mulheres".
+「男性」にぶつかった回数。	Número de trombadas em "homens".
+伴侶にした人数。	Número de companhias que você teve.
+死亡した伴侶の数。	Número de companhias que morreram.
+どれだけ伴侶に好かれているか。	O quanto a companhia gosta de você.
+エンディングの番号。	Número do final.
+⑨ゲーム再開	⑨ Continuar
+途中放棄\n\n「もちつき」を終了しますか？	Desistir\n\nEncerrar o "Mochitsuki"?
+途中放棄\n\n「白刃取り」を終了しますか？	Desistir\n\nEncerrar o "Shirahadori"?
+もっこ棒を届けろ	Entregue o bastão
+「もちつき」\n\n左スティックと①、④、③、②を使用します。\n\n画面下の表示に合わせて、タイミング良く\n正しい入力をして下さい。\n\n制限時間内に３０回、“もちをつく”と成功です。	"Mochitsuki"\n\nUse o direcional esquerdo e ①, ④, ③, ②.\n\nSiga o que aparece embaixo na tela e aperte\no comando certo na hora certa.\n\nSoque o mochi 30 vezes dentro do tempo e você vence.
+回	 vezes
+使う	Usar
+並び替え	Ordenar
+やめる	Cancelar
+[%s]を捨てます。	Jogar fora [%s]?
+[%s]を捨てるわけにはいかない。	Não dá pra jogar fora [%s].
+捨てる	Descartar
+渡す	Dar
+装備	Equipar
+▼決定	▼ OK
+▲戻る	▲ Voltar
+▲やめる	▲ Cancelar
+▲閉じる	▲ Fechar
+③データ編集	③ Editar Dados
+⑨ゲーム開始	⑨ Começar
+②声	② Vozes
+③一覧	③ Lista
+⑧/⑦文字種類切替	⑧/⑦ Trocar Tipo de Letra
+▼入力	▼ Digitar
+③消去	③ Apagar
+①変換	① Converter
+⑥刀詳細	⑥ Detalhes da Arma
+⑧捨てる	⑧ Jogar Fora
+②装備	② Equipar
+③技表	③ Técnicas
+③渡す	③ Dar
+▼選択	▼ Escolher
+③予感	③ Intuição
+②渡世	② Serviço
+①現在地	① Posição Atual
+▼目的地へ急ぐ	▼ Ir ao Destino
+③血色編集	③ Editar Cor do Sangue
+②血色確認	② Ver Cor do Sangue
+⑥無作為	⑥ Aleatório
+⑧全無作為	⑧ Tudo Aleatório
+⑩ヘルプ	⑩ Ajuda
+②分類	② Categoria
+③詳細時間	③ Horário
+②完全回復	② Recuperação Total
+②整理	② Organizar
+③全部	③ Tudo
+③満額	③ Valor Total
+③編集	③ Editar
+▼装備	▼ Equipar
+▲破棄	▲ Descartar
+▼購入	▼ Comprar
+▼売却	▼ Vender
+▼精錬開始	▼ Começar a Refinar
+③再精錬（500文）	③ Refundição (500 mon)
+②総合結果	② Resultado
+▼支払い	▼ Pagar
+▼次へ	▼ Próximo
+▼セーブ画面へ	▼ Ir Pra Tela de Salvar
+▼結末画像	▼ Imagem do Final
+⑪設定変更	⑪ Mudar Opções
+⑪血色編集	⑪ Editar Cor do Sangue
+⑥/⑤切り替え	⑥/⑤ Trocar
+⑪選択	⑪ Escolher
+⑪編集	⑪ Editar
+売却数	Vender
+売り買いを終了します\nよろしいですか？	Sair da loja.\nTem certeza?
+終了します\nよろしいですか？	Vai sair.\nTem certeza?
+鑑定出来る刀が\nありません	Você não tem espada\npara avaliar
+武器パーツを\n所持してません	Você não tem\npeças de arma
+精錬する刀を\n選んでください	Escolha a espada\nque quer refinar
+鑑定する刀を\n選んでください	Escolha a espada\nque quer avaliar
+%sで\nよろしいですか？	[%s]\nTem certeza?
+この刀は、まだ鑑定する条件を\n満たしていません	Esta espada ainda não cumpre\nos requisitos para avaliação
+合計 %d文を支払います\nよろしいですか？	Pagar %d mon no total.\nTem certeza?
+精錬したい項目の回数を\n設定してください	Escolha o atributo e quantas\nvezes quer refinar
+精錬を中止します\nよろしいですか？	Cancelar o refino.\nTem certeza?
+質の限界を超えて精錬する場合\n通常よりも精錬代金が高くなります	Refinar além do limite de qualidade\ncusta mais caro que o normal
+精錬を完了します\nよろしいですか？	Concluir o refino.\nTem certeza?
+５００文を支払い精錬をやり直します\nよろしいですか？	Pagar 500 mon e refazer o refino.\nTem certeza?
+%sを受けます\nよろしいですか？	Aceitar [%s]?\nTem certeza?
+所持金が\n足りません	Você não tem\ndinheiro suficiente
+鑑定を中止します\nよろしいですか？	Cancelar a avaliação.\nTem certeza?
+刀を精錬したい	Refinar a espada
+刀を鑑定してもらいたい	Avaliar a espada
+オリジナル武器を作成したい	Criar uma arma
+攻撃力を上げる	Aumentar o ataque
+防御力を上げる	Aumentar a defesa
+適当に頼む	Tanto faz
+丈夫にする	Deixar mais resistente
+単位	Unid.
+金庫	Cofre
+合計	Total 
+総合結果	Resultado
+精錬	Refino: 
+回目	ª vez
+堂島	Dojima:
+上段	Postura Alta
+中段	Postura Média
+下段	Postura Baixa
+脇	Postura Lateral
+居合	Postura Iai
+片手	Postura Uma Mão
+忍者	Postura Ninja
+槍	Postura de Lança
+二刀	Duas Espadas
+忍者二刀	Duas Espadas Ninja
+記録	Registros
+活動記録	Atividades
+刀	Espadas
+結末	Finais
+総合達成率	Conclusão Total
+最高侍度	Maior Grau de Samurai
+最高連殺数	Maior Abate em Cadeia
+クリア回数	Vezes Zerado
+最短クリア時間	Zerou Mais Rápido
+最長経過日数	Mais Dias Passados
+総移動距離	Distância Total Percorrida
+総斬殺数	Total de Mortos
+総必殺数	Total de Mortes Instant.
+総峰打ち数	Total c/ Costas da Lâmina
+土下座回数	Total de Dogeza
+好きな道具	Item Favorito
+好きな装飾品	Acessório Favorito
+愛刀	Espada Favorita
+不倶戴天の敵	Inimigo Mortal
+お気に入り伴侶	Companhia Favorita
+？？？	???
+称号王	Rei dos Títulos
+裏技使い	Trapaceiro
+侍フォーエバー	Samurai Pra Sempre
+せっかち	Apressado
+拳闘家	Pugilista
+今、一番抱かれたい侍	O Samurai Mais Comível
+人斬りフォーエバー	Matador Pra Sempre
+殺さずの侍	Samurai Que Não Mata
+剣聖	Santo da Espada
+一匹狼	Lobo Solitário
+死に神	Ceifador
+ご主人様	Cafetão
+達人の境地	Nível de Mestre
+必殺剣	Espada Fatal
+千人斬り	Matador de Mil
+商人	Mercador
+辻斬り侍	Assassino de Rua
+武士の情け	Misericórdia de Guerreiro
+すけべ侍	Samurai Tarado
+こだわり侍	Samurai Exigente
+菜食侍	Samurai Vegetariano
+さよ	Sayo
+人見知り	Tímido
+眠らずの侍	Samurai Insone
+鬼畜王	Rei dos Canalhas
+刀匠	Mestre Ferreiro
+ポイ捨て侍	Samurai Porcalhão
+刀オタク	Viciado em Espadas
+働き者	Trabalhador
+土下侍	Samurai do Dogeza
+傷だらけの侍	Samurai Todo Ferido
+泥だらけの侍	Samurai Enlameado
+迷惑王	Rei do Incômodo
+コレクター	Colecionador
+壊し屋	Destruidor
+よくしゃべる侍	Samurai Tagarela
+おせい大好き	Fã da Osei
+いつせ大好き	Fã da Itsuse
+姫さま大好き	Fã da Princesa
+女好き	Mulherengo
+男好き	Gosta de Homem
+金持ち侍	Samurai Rico
+侍大王	Grande Rei Samurai
+真の侍	Samurai de Verdade
+偉大な侍	Grande Samurai
+侍師匠	Mestre Samurai
+素敵な侍	Samurai Bacana
+侍修行中	Samurai em Treino
+脇役	Coadjuvante
+尻が青い	Cabaço
+ろくでなし	Imprestável
+馬の骨	Zé-Ninguém
+赤ん坊	Bebê
+この称号以外の他すべての称号を取得すること。\nすっごい難しいのによく取得してくれた！\nありがとうでござるよ！	Conseguir todos os outros títulos além deste.\nEra difícil pra caramba e você conseguiu!\nMuito obrigado, vossa mercê!
+裏技コマンド入力	Usou um código de trapaça
+【侍度】が120%を越えること。	[Grau de Samurai] passar de 120%.
+ゲームクリアまでの時間が１時間以内になること。	Zerar o jogo em menos de uma hora.
+無手での攻撃率が１００％になること。	Taxa de ataques desarmados chegar a 100%.
+たくさんの伴侶に好かれること。	Ser amado por muitas companhias.
+天奈にいる人を全て亡き者にして殺害率を１００％にすること。	Matar todo mundo em Amana: taxa de mortes chegar a 100%.
+ゲームをクリアする前に誰も殺めないこと。	Zerar o jogo sem matar ninguém.
+ゲームクリアまで消費した体力を１００以下にすること。	Zerar o jogo perdendo no máximo 100 de vida.
+ゲームクリアまでただの一人も伴侶にしないこと。	Zerar o jogo sem nenhuma companhia.
+伴侶が死んでしまった人数。	Número de companhias que morreram.
+伴侶にした人数が１０人を超えること。	Ter mais de 10 companhias.
+ゲームクリアまで消費した体力を１０００以下にすること。	Zerar o jogo perdendo no máximo 1000 de vida.
+一撃必殺した回数が１００を超えること。	Passar de 100 mortes instantâneas com um golpe.
+斬り殺した回数が１０００を超えること。	Passar de 1000 mortos a golpe de espada.
+取引（売買）総額が１００００文を超えること。	Passar de 10.000 mon em compras e vendas.
+斬り殺した回数が３００を超えること。	Passar de 300 mortos a golpe de espada.
+峰打ちで倒した回数が３０を超えること。	Passar de 30 derrotados com as costas da lâmina.
+辱斬りの回数が１００を超えること。	Passar de 100 Cortes Vexatórios.
+必殺の回数が１００を超えること。	Passar de 100 mortes instantâneas.
+体力の回復を野菜系の道具のみにして、菜食率を１００％にすること。	Curar a vida só com vegetais: taxa vegetariana chegar a 100%.
+おにぎりを食べた回数が５０を超えること。	Passar de 50 Bolinhos de Arroz comidos.
+ゲームクリアまで全く眠らずに過ごし、睡眠時間を０にすること。	Zerar o jogo sem dormir nunca: tempo de sono 0.
+ゲームクリアまで会話した回数が５以下になること。	Zerar o jogo com no máximo 5 conversas.
+死体を蹴った回数が1５０を超えること。	Passar de 150 chutes em cadáveres.
+武器を作った回数が２０を超えること。	Passar de 20 armas criadas.
+武器や道具を捨てた回数が５０を超えること。	Passar de 50 armas e itens jogados fora.
+武器を鑑定した回数が１５を超えること。	Passar de 15 armas avaliadas.
+渡世達成した回数が２０を超えること。	Passar de 20 serviços cumpridos.
+土下座をした回数が１００を超えること。	Passar de 100 dogezas.
+道場にいる人間を全員撃破すること。	Derrotar todo mundo do dojo.
+部位やられ	Partes atingidas
+主人公の汚れ率	Taxa de sujeira do personagem
+人を蹴った回数が１００を超えること。	Passar de 100 chutes em pessoas.
+武器や道具を拾った回数が１００を超えること。	Passar de 100 armas e itens recolhidos.
+モノを破壊した回数が２００を超えること。	Passar de 200 objetos destruídos.
+会話をした回数が２５０を超えること。	Passar de 250 conversas.
+おせいにぶつかった回数が５０を超えること。	Passar de 50 trombadas na Osei.
+いつせにぶつかった回数が５０を超えること。	Passar de 50 trombadas na Itsuse.
+蘭姫にぶつかった回数が５０を超えること。	Passar de 50 trombadas na Princesa Araragi.
+女性にぶつかった回数が５０を超えること。	Passar de 50 trombadas em mulheres.
+男性にぶつかった回数が５０を超えること。	Passar de 50 trombadas em homens.
+ゲームプレイ終了時の所持金が１００００文を超えること。	Terminar a partida com mais de 10.000 mon.
+【侍度】が100%を越えること。	[Grau de Samurai] passar de 100%.
+【侍度】が90%を越えること。	[Grau de Samurai] passar de 90%.
+【侍度】が80%を越えること。	[Grau de Samurai] passar de 80%.
+【侍度】が70%を越えること。	[Grau de Samurai] passar de 70%.
+【侍度】が60%を越えること。	[Grau de Samurai] passar de 60%.
+【侍度】が50%を越えること。	[Grau de Samurai] passar de 50%.
+【侍度】が40%を越えること。	[Grau de Samurai] passar de 40%.
+【侍度】が30%を越えること。	[Grau de Samurai] passar de 30%.
+【侍度】が20%を越えること。	[Grau de Samurai] passar de 20%.
+【侍度】が10%を越えること。	[Grau de Samurai] passar de 10%.
+【侍度】が1%を越えること。	[Grau de Samurai] passar de 1%.
+大団円	Final Feliz
+おせいと共に	Com a Osei
+仏になった侍	O Samurai Que Virou Buda
+乱世に散った花	A Flor Que Caiu na Guerra
+桜井家再興成る	O Clã Sakurai Renasce
+敗北の詩	Poema da Derrota
+無念の信之助	A Frustração de Shinnosuke
+簒奪の玉座	O Trono Usurpado
+主膳墜つ 壱	A Queda de Shuzen 1
+主膳墜つ 弐	A Queda de Shuzen 2
+主膳墜つ 参	A Queda de Shuzen 3
+主膳と共に 壱	Com Shuzen 1
+主膳と共に 参	Com Shuzen 3
+魔性の絡繰 壱	A Engrenagem Diabólica 1
+魔性の絡繰 弐	A Engrenagem Diabólica 2
+野武士として死す	Morrer como Nobushi
+松崎と共に	Com Matsuzaki
+いつせと共に	Com a Itsuse
+空気が読めない人	Quem Não Lê o Clima
+侍は暗躍する	Samurai nas Sombras
+鬼の伝説	A Lenda do Ogro
+汎用エンド	Final Comum
+今は渡せない。	Agora não dá pra entregar.
+保存に失敗しました。	Falha ao salvar.
+読み込みに失敗しました。	Falha ao carregar.
+削除に失敗しました。	Falha ao apagar.
+データが壊れています。削除してください。	Os dados estão corrompidos. Apague-os.
+サインインしているユーザーと、セーブデータを\n作ったユーザーが違うため、データをロードする\nことができません。	Os dados não podem ser carregados porque\no usuário conectado não é o mesmo\nque criou os dados salvos.
+本当に削除しますか？	Quer mesmo apagar?
+本当に上書きしますか？	Quer mesmo sobrescrever?
+侍道３のデータが見つかりませんでした。	Nenhum dado de Way of the Samurai 3 encontrado.
+選択したデバイスが読み込めないため、保存できません。\n別のデバイスを選択しますか？	Não dá pra salvar porque o dispositivo escolhido não pode ser lido.\nQuer escolher outro dispositivo?
+選択したデバイスに書き込めないため、\nデータの保存ができませんでした。	Não foi possível salvar os dados\nporque o dispositivo escolhido não aceita gravação.
+選択したデバイスが読み込めないため、\nデータの読み込みができませんでした。	Não foi possível carregar os dados\nporque o dispositivo escolhido não pode ser lido.
+選択したデバイスが読み込めません。\nデータの消去が、正しく終わっていない\n可能性があります。	O dispositivo escolhido não pode ser lido.\nTalvez os dados não tenham sido\napagados direito.
+選択したデバイスの空き容量が足りません。	Não há espaço livre suficiente no dispositivo escolhido.
+EN:Achievements have been disabled.	As conquistas foram desativadas.
+EN:Achievement have been enabled.	As conquistas foram ativadas.
+今武器を装備することはできません。	Agora não dá pra equipar armas.
+今武器を投げることはできません。	Agora não dá pra arremessar a arma.
+10人撃破！	10 derrotados!
+20人撃破！	20 derrotados!
+30人撃破！	30 derrotados!
+40人撃破！	40 derrotados!
+人	
+％	%
+点	
+神刀	Divina 
+名刀	Famosa 
+妖刀	Maldita 
+文を支払い、鑑定結果	Pagar %d mon e aceitar a avaliação?
+座標	Coordenadas
+角度	Ângulo
+そ、そんな…	Não pode ser...
+成功！　１２０文獲得	Sucesso! Ganhou 120 mon
+一途な侍	Samurai Fiel
+ゲームクリアまでたった一人の伴侶のみとすること。	Zerar o jogo com uma única companhia.
+速度上昇！	Mais veloz!
+残り時間　１分	Falta 1 minuto
+挑戦　１回目	1ª tentativa
+挑戦　２回目	2ª tentativa
+挑戦　３回目	3ª tentativa
+挑戦　４回目	4ª tentativa
+挑戦　５回目	5ª tentativa
+伴侶の能力	Habilidades
+部品箱へ	Guardar
+%sを入手した	Conseguiu [%s]
+%d文を手に入れた！	Ganhou %d mon!
+%sを手に入れた！	Ganhou [%s]!
+EN:⑳	⑳
+　重さ：%d　　　硬度　　：%d\n攻撃力：%d　　　質　　　：%d\n防御力：%d　　技ポイント：%d	Peso: %d         Dureza: %d\nAtaque: %d         Qualid.: %d\nDefesa: %d        Pts. Téc.: %d
+部品箱にこれ以上入りません。	A Caixa de Peças está cheia.
+剛剣	Poderosa 
+秘剣	Secreta 
+刃	Lâmina
+鍔	Guarda
+柄	Cabo
+頭	Pomo
+刀を作成したい	Criar uma espada
+槍を作成したい	Criar uma lança
+武器作成を中止します\nよろしいですか？	Cancelar a criação da arma.\nTem certeza?
+武器パーツ選択を完了します\nよろしいですか？	Concluir a escolha das peças.\nTem certeza?
+武器パーツが\n一つも選択されていません	Nenhuma peça\nde arma escolhida
+部品選択へ戻ります\nよろしいですか？	Voltar à escolha das peças.\nTem certeza?
+構え選択へ戻ります\nよろしいですか？	Voltar à escolha da postura.\nTem certeza?
+技設定を完了します\nよろしいですか？	Concluir as técnicas.\nTem certeza?
+初段の技のコマンドが\n別の技で設定されています	O comando da primeira técnica\njá é usado por outra técnica
+技ポイントが足りません	Pontos de técnica insuficientes
+技設定へ戻ります\nよろしいですか？	Voltar à escolha das técnicas.\nTem certeza?
+名前設定を完了します\nよろしいですか？	Concluir o nome.\nTem certeza?
+名前設定へ戻ります\nよろしいですか？	Voltar ao nome.\nTem certeza?
+この設定で武器を作成します\nよろしいですか？	Criar a arma com estas escolhas.\nTem certeza?
+頭部	Cabeça
+腹部	Barriga
+腰部	Cintura
+右腕	Braço D.
+左腕	Braço E.
+右足	Pé D.
+左足	Pé E.
+習得技数	Técnicas Aprendidas
+合計技ポイント	Total de Pts. de Técnica
+%dポイント	%d pontos
+無銘刀	Espada Sem Nome
+名前を入力してください	Digite o nome
+最終保存日時	Último Salvamento
+総プレイ時間	Tempo de Jogo
+難易度	Dificuldade
+経過日数	Dias
+物語進行	Andamento
+保存場所	Local
+主人公名	Nome
+易しい	Fácil
+普通	Normal
+難しい	Difícil
+「生きながらえて」	"Sobreviver"
+「嘆息」	"Suspiro"
+「蘭姫」	"Princesa Araragi"
+⑩スキップ	⑩ Pular
+▼精錬完了	▼ Concluir Refino
+②精錬詳細	② Detalhes do Refino
+③武器パーツ解除	③ Tirar Peças da Arma
+②作成中止	② Cancelar Criação
+⑩技表確認	⑩ Ver Técnicas
+③技設定解除	③ Tirar Técnicas
+⑤技個別設定	⑤ Técnicas Individuais
+武器パーツ「刃」を\n所持していません	Você não tem a peça\n"Lâmina"
+武器パーツ「鍔」を\n所持していません	Você não tem a peça\n"Guarda"
+武器パーツ「柄」を\n所持していません	Você não tem a peça\n"Cabo"
+武器パーツ「頭」を\n所持していません	Você não tem a peça\n"Pomo"
+侍道３	Way of the Samurai 3
+システムデータ	Dados do Sistema
+おてんば	Moleca
+おふくろ	Mãe
+おばば	Vovó
+姉御	Mana
+天然	Avoada
+未亡人	Viúva
+妹	Irmãzinha
+遊女	Prostituta
+侍	Samurai
+召し使い	Criada
+かばう	Proteger
+しがみつく	Agarrar
+相討ち	Morrer Junto
+身代わり	Sacrifício
+佐村一刀流	Estilo Samura Itto
+樹羅忍流逆手	Estilo Ninja Kira Invertido
+にわか剣術「トノサマ」	Esgrima Improvisada "Tonosama"
+六方風月流	Estilo Roppo Fugetsu
+死んだ夫の槍	Lança do Marido Morto
+救助	Resgate
+タメ	Carga
+Ｊ	J
+無手	Desarmado
+▲終了	▲ Sair
+ジャンプ（Ｊｕｍｐ）	Pulo (Jump)
+ボタンを押し続ける	Segure o botão
+浮かせ（上）、浮かせ（斜め上）	Levantar (cima), Levantar (diagonal)
+ふっ飛ばし	Lançar Longe
+打撃	Golpe
+投げ、打撃投げ	Arremesso
+当て身	Contragolpe
+ステップ(Ｓｔｅｐ)	Passo (Step)
+多段ヒット	Vários Acertos
+防御崩し	Quebra-Guarda
+刀を帯刀していません。	Você não está com espada.
+二刀流	Duas Espadas
+上へ	Cima
+下へ	Baixo
+技表	Técnicas
+刀詳細	Detalhes da Espada
+攻撃力	Ataque
+防御力	Defesa
+硬度	Dureza
+本質	Qualidade
+質	Qualid. Máx.
+重さ	Peso
+EN:Level 	NV.
+経験値	Experiência
+斬殺数	Mortos
+刀名	Espada
+命銘	Título
+必要経験値	Próximo Nível
+技修得率	Técnicas Dominadas
+今は使用する必要は無い	Agora não precisa usar isso
+使用しても効果はなさそうだ	Usar isso parece que não vai adiantar
+刀を装備してください	Equipe uma espada
+二刀流では使用できない	Não dá pra usar com duas espadas
+これ以上、技を習得できない	Não dá pra aprender mais técnicas
+これ以上、技を見切ることはできない	Não dá pra ler mais técnicas
+現在使用することはできない	Agora não dá pra usar
+どんなに酷使しても折れない事を目指し、作られた刀。長い戦いの傷が、その刃には刻まれている。	Espada feita pra nunca quebrar, por mais que seja maltratada. As cicatrizes de longas batalhas estão gravadas na lâmina.
+空に浮かぶ雲は決して落ちる事は無い。平凡なこの刀も昔は名刀と謳われた事への皮肉が込められている。	As nuvens no céu nunca caem. Carrega a ironia de que esta espada comum já foi cantada como lendária um dia.
+派手な刀を好む侍が、揚句の果てに鞘までも装飾したのを見て、周囲は舌を巻いたという逸話からこの名前がついた。	O nome vem da história de um samurai que adorava espadas chamativas e acabou enfeitando até a bainha, deixando todo mundo de queixo caído.
+石の多い草木が生え難い土地に生えた松を材料として使用している。生命力の象徴として、実戦よりも縁起物としての価値が高い。	Feita com um pinheiro que cresceu numa terra cheia de pedras, onde quase nada nasce. Símbolo de vitalidade, vale mais como amuleto de sorte do que em combate.
+その柄の模様が、鬼の眼の様に見える事からこの名で呼ばれる。「夜な夜な眼が瞬きする」という、可愛いいわく付き。	Chamada assim porque o desenho do cabo lembra os olhos de um ogro. Tem uma lenda fofa: "os olhos piscam toda noite".
+蛇の妖怪が作った刀、という話で知られる刀だが、本当はあまりの駄作っぷりにこの名前が付けられただけである。	Famosa por ter sido forjada por um demônio-serpente, mas na verdade ganhou esse nome só por ser porcaria demais.
+まるで獅子の如き印象を与える事から、この名で呼ばれる。事実、刀匠も獅子を模してこの刀を作成した。	Chamada assim por dar a impressão de um leão. De fato, o ferreiro a forjou imitando um leão.
+ただの鍬。一揆や農作業にどうぞ。	Uma enxada comum. Serve pra revolta camponesa ou pra trabalhar na roça.
+龍を呼び、天を絶つと言われる刀。その凄まじい威厳と覇気により、並みの者では持つだけで気をやられてしまうという。	Espada que dizem chamar o dragão e partir o céu. Sua majestade e fúria são tão terríveis que gente comum desmaia só de segurá-la.
+鍛冶屋堂島に伝わる、由緒正しき鎚。その使い込まれた姿からも想像出来るように、凄まじい頑丈さを誇る。	Martelo tradicional passado na família do ferreiro Dojima. Como dá pra imaginar pelo tanto que foi usado, é de uma resistência tremenda.
+強大な鮫に傷を負わされた刀匠が鍛えた刀。鍛え終わった後、刀匠はその強大な鮫をこの刀で仕留めたという。	Espada forjada por um ferreiro ferido por um tubarão enorme. Dizem que, depois de pronta, o ferreiro matou o tal tubarão com ela.
+黒鉄を多く含むことで、独特の鈍く黒い輝きを放つ刀。秘伝の奥義と共に、この刀は代々受け継がれていくという。	Por ter muito ferro negro, solta um brilho preto e fosco único. Dizem que é passada de geração em geração junto com a técnica secreta.
+強くも無く、弱くも無く、その名の通り中流の刀。この刀を鍛えた刀匠は、侍の真の力を試すため敢えてこのように鍛えたという。	Nem forte nem fraca: como diz o nome, uma espada mediana. Dizem que o ferreiro a forjou assim de propósito, pra testar a força real do samurai.
+秋雨降る戦場の前線に立ち、勇敢に戦った侍が所持していた刀。戦が終わった後も、この刀は戦場で雨に打たれ続けていたという。	Espada de um samurai que lutou bravamente na linha de frente sob a chuva de outono. Dizem que, mesmo depois da guerra, ela continuou largada no campo de batalha tomando chuva.
+侘び、寂びの美しさを追求した刀匠が作り上げた刀。その刀身は、静寂の中の荒々しさを表現している。	Espada forjada por um ferreiro em busca da beleza do wabi-sabi. A lâmina expressa a fúria escondida dentro do silêncio.
+その川に流れる水を飲めば不老長寿になると言われる川の水で水打ちした名品。	Obra-prima temperada na água de um rio que, dizem, dá vida longa e juventude eterna a quem bebe.
+「方違えど、君死ぬ事は無し」。不吉な方角へ出かける主君の身を案じた家来が拵えた刀と伝えられている。	"Mesmo que o rumo mude, você não morrerá." Dizem que foi feita por um vassalo preocupado com o senhor, que ia viajar numa direção de mau agouro.
+刀匠の「鬼をも斬る」という心意気が込められた刀。実際に鬼を斬ったことは無いが、刀匠は斬れると信じて疑わない。	Espada feita com o espírito do ferreiro de "cortar até ogros". Nunca cortou um ogro de verdade, mas o ferreiro não tem dúvida de que corta.
+ある異国の者が、見様見真似で自作した日本刀。だが、そんじょそこらの刀匠が鍛えた刀より、出来が良い。	Espada japonesa que um estrangeiro fez sozinho, copiando o que via. Mas ficou melhor que as de qualquer ferreiro por aí.
+別に役に立たないわけでは無い。ただ扱いづらいだけである。	Não é que seja inútil. Só é difícil de usar.
+名も無き鍛冶屋が作り上げた脇差。稀に忍者刀と勘違いして帯刀している者もいるようである。	Wakizashi feita por um ferreiro sem nome. De vez em quando alguém a carrega achando que é espada ninja.
+非常に数が少なく、それを所持する者は幸運であるという意味が刀の名に込められている…とは、刀匠の弁。	O nome diz que ela é raríssima e que quem a tem é sortudo... segundo o próprio ferreiro.
+神々が眠る洞窟と言われる場所の岩を削り作成された刀。鉄を打ち鍛えた刀では無いが、まるで鉄か、それ以上の輝きを放っている。	Espada talhada na rocha de uma caverna onde dizem que os deuses dormem. Não é de ferro batido, mas brilha como ferro, ou mais.
+ある不幸な刀匠が、己の人生を賭けて鍛えた刀。おぼろ月が見える夜、この刀の完成を見届けた刀匠は静かに息を引き取ったという。	Espada que um ferreiro azarado forjou apostando a vida. Dizem que, numa noite de lua enevoada, depois de ver a espada pronta, ele morreu em silêncio.
+ある風来の者が所持していた刀。そのあまりに高い能力から、今まで完璧に使いこなせたのはその風来の者だけだったと言う。	Espada de um andarilho. É tão poderosa que dizem que só esse andarilho conseguiu dominá-la por completo.
+ある土地に伝わる伝説の精錬方法で生み出された刀。とある風来の者はこの刀を自在に操り、伝説の洞窟を完全に踏破したという。	Espada nascida de um método lendário de refino de uma certa terra. Dizem que um andarilho a usava à vontade e atravessou a caverna lendária inteirinha.
+役に立って欲しい時は全く役に立たず、大して期待していない時に限って役に立つというひねくれ具合から、この名が付いた。	O nome vem do jeito do contra dela: nunca ajuda quando você precisa e só ajuda quando você não espera nada.
+鞘を縛るように描かれているその白い模様は、過ぎ去りし思い出をこの刀に込めるという鍛冶屋の想いから来ている。	O desenho branco que parece amarrar a bainha vem da vontade do ferreiro de guardar nela as lembranças que se foram.
+その刃の形状からこの名が付いた。斬るのでは無く削ぐようなこの刀を忌み嫌い、気味の悪い名前を付けたと言う説もある。	O nome vem do formato da lâmina. Há quem diga que, por odiarem uma espada que mais raspa do que corta, deram a ela um nome sinistro.
+地獄に落ちる人間の舌を切り落とす為の道具だと噂される呪いの一品。最近まで神社に奉られていた。	Objeto amaldiçoado que dizem ser a ferramenta pra cortar a língua de quem cai no inferno. Até pouco tempo ficava guardado num santuário.
+昔、天奈の地で「海老天音頭」なる歌が流行した。\nが、その歌とこの刀は何の関係も無い。	Antigamente, em Amana, fez sucesso uma música chamada "Ebiten Ondo".\nMas essa música não tem nada a ver com esta espada.
+八月朔日が誕生日である主君に献上された刀。性能よりも観賞用として作られたが、何故か見た目がひどく地味。	Espada oferecida a um senhor que fazia aniversário no primeiro dia do oitavo mês. Feita mais pra admirar do que pra usar, mas sabe-se lá por quê é sem graça demais.
+借金の形に取られ、全国を転々とした刀。\n一定の持ち主の手に落ち着かない、いわく付き。	Tomada como garantia de dívida, rodou o país inteiro.\nTem a fama de nunca parar nas mãos de um dono só.
+ある名軍師が、所持する事を許された高貴な刀。だが、その持ち主は争いを好まず、この刀が実戦で使用されたことも少ないという。	Espada nobre que só um certo estrategista famoso tinha permissão de carregar. Mas o dono não gostava de briga, e dizem que ela quase nunca foi usada em combate.
+元々は高貴な長刀だったのだが、悪趣味な武士が自分好みの装飾を施した結果、このような外見になってしまった。	Era uma nobre espada longa, mas um guerreiro de mau gosto a enfeitou do jeito dele e ela ficou com essa cara.
+虎を呼び、地を割ると言われる刀。作者は不明だが、相当に高名な刀匠が鍛えた事は確かである。	Espada que dizem chamar o tigre e rachar a terra. O autor é desconhecido, mas com certeza foi um ferreiro muito famoso.
+「百発より一発に全てを賭ける」という実に男らしい刀。だが、その緊張感のせいかこの刀を所持した者は例外無く禿げるという。	Espada bem de macho: "aposte tudo num golpe só em vez de cem". Mas, talvez pela tensão, todo mundo que a carrega fica careca, sem exceção.
+その刀身が、まるで鷹の目のように景色を映し出すことからこの名が付いた。その美しさは何年経っても朽ちることを知らない。	O nome vem da lâmina, que reflete a paisagem como o olho de um falcão. Sua beleza não se desgasta por mais anos que passem.
+この刀は時代と共に姿を変え、何百年も朽ちずに在り続けている。そして、雪の降る春を静かに待っているという。	Esta espada muda de forma com as eras e segue existindo há centenas de anos sem apodrecer. E dizem que espera em silêncio por uma primavera com neve.
+重森重三と言う名の刀匠が鍛えた刀。正に自分の分身と強く自信を持っていたが、性能はさほど良くなく、中々買い手が付かなかった。	Espada forjada por um ferreiro chamado Shigemori Juzo. Ele tinha certeza de que era a sua alma em forma de espada, mas o desempenho não era grande coisa e quase ninguém quis comprar.
+何の変哲も無い刀だが、作ったのが九歳の刀鍛冶の為、大きな話題になった。だが、もてはやされ驕った刀匠はその後廃れていったという。	Espada sem nada de especial, mas virou assunto porque quem a fez foi um ferreiro de nove anos. Só que, de tanto ser paparicado, ele ficou metido e depois caiu no esquecimento.
+長い間、案山子の代わりにと、畑に突き立て使用されていた。結果、風雨にさらされ、錆び朽ちてしまった。	Ficou muito tempo cravada numa plantação, no lugar de um espantalho. Resultado: exposta ao vento e à chuva, enferrujou e apodreceu.
+相手を斬るのか、削るのか刀匠の迷いがそのまま出てしまった刀。その苦悩する姿を見た妻が皮肉を込めてこの名を付けた。	Espada em que a dúvida do ferreiro, entre cortar ou raspar o inimigo, saiu do jeito que estava. A esposa, vendo o sofrimento dele, deu esse nome com ironia.
+春に咲き乱れる桜の色に染め上げたこの刀は、人を切るたびに赤く染まっていると言う。	Tingida com a cor das cerejeiras que florescem na primavera, dizem que fica mais vermelha a cada pessoa que corta.
+煩悩を振り払う為の儀式用にと作成された刀。内部の部品に得体のしれない骨が使われている割に、何故か少し重い。	Espada feita para rituais de afastar os desejos mundanos. Usa uns ossos misteriosos nas peças internas e, sabe-se lá por quê, é um pouco pesada.
+将来を悲観した男が自害する際に使用した刀。その話をかき消す為に、当り障りの無い名がつけられている。	Espada usada por um homem que se matou sem esperança no futuro. Pra abafar a história, deram a ela um nome inofensivo.
+元々は献上用として雪の降る夜に生まれた刀。だが、刀匠が誤って雪の中に落としてしまい、見つけるのに必死になって探したという。	Nasceu numa noite de neve para ser dada de presente. Mas o ferreiro a deixou cair na neve sem querer e procurou desesperado até achar.
+その凡庸な見た目からは想像が付かないほど、多くの者を斬り捨ててきた刀。少なくとも千人を斬ったこの刀は今だ衰える事を知らない。	Por mais comum que pareça, já cortou muito mais gente do que se imagina. Já cortou pelo menos mil e ainda não perdeu o fio.
+人の影を喰らう化け物を退治する為に、高名な僧が拵えた刀と言われている。その化け物の名前は「影坊主」と呼ばれたとか。	Dizem que foi feita por um monge famoso para exterminar um monstro que devorava a sombra das pessoas. Dizem que o monstro se chamava "Kagebozu".
+昔は神が宿っていたと言われる刀。時が過ぎ、いつしかその神がこの刀から去ったとき急激に錆び衰えたという。	Dizem que um deus morava nela. Com o tempo, quando o deus a deixou, ela enferrujou e se acabou de repente.
+誠を貫く、という名を付けられたこの刀は、人を殺す為では無く、活かす為に作られたという。	Esta espada, com o nome de "atravessar com sinceridade", dizem que foi feita não pra matar, mas pra dar vida.
+誰の鍬かは分からないが、柄に「俺の」と書かれている。	Não se sabe de quem é a enxada, mas no cabo está escrito "minha".
+一国の主が自分の娘の貞操を守る為に、名高い刀工に作らせた一品。貞操が守られたかどうかは定かではない。	Feita por um famoso ferreiro a pedido de um senhor de um país, para proteger a virgindade da filha. Se a virgindade foi protegida, ninguém sabe.
+海の神として崇められた白い鯨の髭を鞘に飾りつけた名刀。神聖な宝物として崇められていたが、盗賊に盗まれ市場に出回った。	Espada famosa com a bainha enfeitada com bigodes da baleia branca adorada como deusa do mar. Era venerada como tesouro sagrado, mas foi roubada por ladrões e foi parar no mercado.
+この刀を手にした侍たちが「僅かな間さえ与えずに、相手を切り捨てる事が出来る」、そう言わしめた程にこの刀は軽い。	É tão leve que os samurais que a empunharam diziam: "dá pra cortar o inimigo sem dar a ele nem um instante".
+個性的な鞘の模様は雷を受けた際に浮び上がったとされている。それ以来、微弱な電気を帯びているとの事だがあくまで噂の域を出ない。	Dizem que o desenho único da bainha surgiu quando ela levou um raio. Desde então carrega uma eletricidade fraquinha, mas não passa de boato.
+抜刀の際、まるで鈴虫が鳴くような音を発した事からこの名が付いた。が、今は錆びて音が出ない。	O nome vem do som que fazia ao ser sacada, parecido com o canto do grilo. Mas agora está enferrujada e não faz som nenhum.
+数え切れない程の命を奪った呪いの刀。この刀に斬られるのは、夕立の如く、突然の避けがたい不運として恐れられている。	Espada amaldiçoada que tirou vidas sem conta. Ser cortado por ela é temido como um azar repentino e inevitável, feito um aguaceiro de verão.
+名前のような明るさは微塵も無いが、性能もそれに準じている。名前だけでも明るい物にしてやろうという刀工の優しさが垣間見れる。	Não tem um pingo da alegria do nome, e o desempenho acompanha. Dá pra ver a bondade do ferreiro, que quis que pelo menos o nome fosse alegre.
+天奈に住まう妖怪たちの手で作られた刀と言われている。ただ、この地の妖怪たちは貧弱な為、刀も貧弱なものとなったとの事。	Dizem que foi feita pelos youkai que vivem em Amana. Só que os youkai daqui são fracotes, então a espada também saiu fracote.
+かつて名工と呼ばれた年老いた刀匠達が集い、一同で鍛えた刀。鍛え終えた刀身に覇気は無く、刀匠達は皮肉を込めてこの名前を付けた。	Espada forjada em grupo por velhos ferreiros que um dia foram chamados de mestres. A lâmina pronta não tinha vigor nenhum, e eles deram esse nome com ironia.
+月明かりに照らされる、その刀の刃は、怪しく鋭い。月明かりを吸収し、力を蓄える妖刀と言われている。	Iluminada pela lua, a lâmina fica sinistra e afiada. Dizem que é uma espada maldita que absorve o luar e acumula poder.
+とある国の姫が自決する際に用いた刀。その姫は、ある一人の鬼を愛し、鬼が死んだ日に自らの命も絶ったという。	Espada usada por uma princesa de certo país para se matar. Ela amava um ogro e, no dia em que ele morreu, tirou a própria vida.
+かつて、鬼と呼ばれ鬼として死んでいった男が所持していた刀。男が最後に、この刀で自害した事からこの名が付いた。	Espada de um homem que foi chamado de ogro e morreu como ogro. O nome vem de ele ter se matado com ela no fim.
+何故、作製されたのかすら分からない刀。全く役には立たないが、それに見合わない切れ味を備えている。	Ninguém sabe nem por que foi feita. Não serve pra nada, mas tem um fio que não combina com isso.
+鞘を染めるのに薄紫色の牡丹を使用した。戦いの中で返り血を浴びて、その色は赤くなったという。	A bainha foi tingida com peônias lilás. Dizem que, banhada pelo sangue dos inimigos nas batalhas, a cor ficou vermelha.
+昔、野菜売りをしていた男が持っていた刀。その男は野菜を買って貰う為、勝負事にわざと負けるなどして相手の機嫌を取っていたという。	Espada de um homem que vendia verduras. Dizem que, pra que comprassem dele, ele agradava os outros até perdendo de propósito nas apostas.
+その刃は竹を切るのに向いており、竹から生まれ、天に帰って行ったお姫様を、竹から取り出すときに使用された刀だと伝承されている。	A lâmina é boa pra cortar bambu, e a lenda diz que foi usada pra tirar do bambu a princesa que nasceu dele e voltou para o céu.
+その名を表すような風体はしておらず、鞘から刀を取り出した際にそれを見る人間の心根が表れるとされている。	Não tem a aparência que o nome sugere. Dizem que, ao ser tirada da bainha, mostra o caráter de quem olha.
+この刀は人や動物、それら生き物に関わらず万物に死を与えると云われており、その持ち主ですら、心を喰われてしまうという。	Dizem que esta espada dá a morte a todas as coisas, gente, bicho ou o que for, e que até o dono tem o coração devorado.
+流れるような剣技を繰り出すその姿から、この名がつけられた。持つ者の身体を、流れる水のように軽やかにする。	O nome vem da figura de quem solta golpes que parecem fluir. Deixa o corpo de quem a carrega leve feito água corrente.
+かつて、この小さな島国の外へ飛び出した刀匠が居た。三年後、帰ってきた刀匠は全身棘だらけの姿で、この刀を鍛え上げたという。	Houve um ferreiro que saiu desta pequena ilha. Três anos depois voltou com o corpo todo coberto de espinhos e forjou esta espada.
+この刀は非常に軽く、相対した者は、見た目に反するその軽快な太刀筋の前に散るという。その奇妙な感覚から、白雨と名づけられた。	Leve demais, quem a enfrenta cai diante dos golpes ágeis, que não combinam com a aparência. Por essa sensação esquisita, ganhou o nome de Hakuu.
+鍛冶屋堂島で代々受け継がれてきた「野鎚」に、独自の改良を加え誕生したのが、この「野鎚・新式」である。伝統とは無縁の一振り。	O "Nozuchi" passado na família do ferreiro Dojima ganhou melhorias próprias e virou este "Nozuchi Novo". Uma arma que não tem nada a ver com tradição.
+元々は名も無き大刀。豪傑の手を渡り歩く内、いつしかこのような名が付いた。ちなみに「ばついち」と読む。	Era uma espada grande sem nome. Passando de mão em mão entre valentões, acabou ganhando este nome. Aliás, se lê "batsu-ichi" (divorciado).
+その装飾、そして軽さから代々この刀を持つ者には女性が多く、女性が剣を持つその姿を形容して微熱という名前が付いた。	Pelos enfeites e pela leveza, quase sempre quem a carrega é mulher, e o nome Binetsu (febrinha) veio pra descrever uma mulher de espada na mão.
+人を斬った際に付く血が、どういう刀身なら最も美しく映えるのかを突詰めた刀。それは斬られた者すら魅入る美しさだという。	Espada feita pensando em que tipo de lâmina deixaria o sangue de quem é cortado mais bonito. Dizem que é tão linda que até quem é cortado fica encantado.
+ネギ。色んな料理に合う。	Cebolinha. Combina com vários pratos.
+刀を振る者には、しとしと、と引きつるような鳴き声が聞こえてくるらしい。その音は、まるで夜に降り出す小雨のようだという。	Quem a brande ouve um som baixinho, como um soluço. Dizem que é igual a uma garoa que começa à noite.
+この刀でつけられた傷は、鬼の爪で抉られたように、深く癒える事が無い物になると言われる。	Dizem que as feridas feitas por esta espada nunca saram, fundas como se fossem rasgadas por garras de ogro.
+非常に切れ味が悪く、爪のささくれ程の傷しか与えられないという皮肉が、名前に込められている。	O nome carrega a ironia de que, de tão cega, ela só faz ferida do tamanho de uma lasca de unha.
+ある夏の日に刀匠がふとこの刀を見ると、蝉の抜け殻がとまっていた。その様子に風情を感じ、この名前を付けたという。	Num dia de verão, o ferreiro olhou para a espada e viu uma casca de cigarra pousada nela. Achou a cena poética e deu esse nome.
+鬼が乗り移り言葉を発したと伝えられる刀。「言葉」、「ことのは」、が訛りこの名前になったと言う説が有力。	Dizem que um ogro se apossou desta espada e falou por ela. A teoria mais aceita é que "kotoba" (palavra), virando "kotonoha", deu origem ao nome.
+夢の中で妖艶な姉妹の精霊に啓示を受けた刀匠が鍛えた刀。その刀工はホラ吹きとして有名。	Espada forjada por um ferreiro que, num sonho, recebeu uma revelação de duas irmãs espíritas sedutoras. Esse ferreiro é famoso por ser mentiroso.
+夜の烏は闇に紛れ、その姿を隠している。夜鴉という名はこの刀の切れ味の恐ろしさをよく表している。	O corvo da noite se mistura à escuridão e esconde o corpo. O nome Yagarasu mostra bem como o fio desta espada é assustador.
+その刀身が初めて人を斬った時、丁度辺りは夕暮れ時だった。その時に映していた夕日が、刀身に刻まれたのだという。	Quando a lâmina cortou alguém pela primeira vez, era bem a hora do pôr do sol. Dizem que o sol refletido naquele momento ficou gravado nela.
+昔は蜻蛉小太刀と呼ばれていたのだが、羽の取れた蜻蛉を模したこの刀は忌み嫌われ、この名前で呼ばれるようになった。	Antes se chamava Kodachi Libélula, mas como imita uma libélula sem asas, passaram a detestá-la e chamá-la por este nome.
+月明かりの残る時分に血を求める、と恐れられている刀。だが、今までこの刀を見て生き残った者は居ない為、真偽の程は確かでは無い。	Temida por buscar sangue enquanto ainda resta luar. Mas ninguém que a viu até hoje sobreviveu, então não se sabe se é verdade.
+浮雲の名の通り、軽さに特化して造られた小太刀。また、滅多に目に掛かれない事からこの名が付いたとの説もある。	Como diz o nome, "nuvem que flutua", é uma kodachi feita pra ser leve. Também dizem que o nome vem de quase nunca se ver uma.
+飛鳥の里と呼ばれる地を拠点とする忍びの衆に伝わる、門外不出の忍者刀。代々頭領となった者がこの刀を受け継ぐ事になっている。	Espada ninja guardada a sete chaves pelo bando de ninjas da terra chamada aldeia Asuka. É passada a cada um que se torna o chefe.
+「鬼火を見ると死ぬ」、そう伝わる民間伝承はこの槍から来ている。何故そのような伝承が伝えられるのか、それを知るものはもう居ない。	A lenda do povo que diz "quem vê fogo-fátuo morre" vem desta lança. Por que essa lenda existe, ninguém mais sabe.
+とある異国の地に住む者たちによってもたらされた材料が使われている槍。正井というのはその異国の者達の通り名らしい。	Lança feita com materiais trazidos por um povo de uma terra estrangeira. Masai parece ser o apelido desse povo estrangeiro.
+捕らえられた忍びが自害した。その周りには美しい山茶花が咲き乱れていたという。この槍は、その墓に供えられていた。	Um ninja capturado se matou. Dizem que em volta dele floresciam lindas camélias. Esta lança foi deixada como oferenda no túmulo dele.
+ある女刀匠の怨念が込められていると言われる槍。目出たそうな名前とは裏腹に、非常に優れた殺傷能力を有する。	Dizem que carrega o rancor de uma ferreira. Ao contrário do nome alegre, tem um poder de matar excelente.
+三日月の夜に血を求め妖しい光を放つ為この名が付いたという噂があるが実際は形が三日月に似ているという単純な理由で名が付いた。	Dizem que ganhou o nome por buscar sangue em noite de lua crescente soltando uma luz sinistra, mas na verdade é só porque o formato lembra uma lua crescente.
+千匹の蛇を焼き、その火で鍛えた槍。その為「蛇香」と呼ばれていたが、時が経ちこの銘として扱われるようになった。	Lança forjada no fogo de mil serpentes queimadas. Por isso era chamada de "Perfume de Serpente", mas com o tempo passou a ser chamada por este nome.
+「ああ、苦なる者、我が元へ集え、今この時、あの地へ赴かん」。槍の鞘にはこう記されているが、意味は不明。この槍の出所も一切謎。	"Ó sofredores, venham a mim; agora partiremos para aquela terra." Está escrito na bainha, mas ninguém sabe o que quer dizer. A origem da lança também é um mistério.
+その昔、羅刹鬼という槍を叩き割ったのがこの槍。何時の世も、最後に勝つのは女だという事を世に知らしめた一振り。	Antigamente esta lança partiu ao meio uma lança chamada Rasetsuki. Uma arma que mostrou ao mundo que, em qualquer época, no fim quem vence é a mulher.
+竹を削って作った槍。ほどほどに危ない。	Lança feita de bambu talhado. Razoavelmente perigosa.
+ネギが育った。	A cebolinha cresceu.
+最後の一本を捨てることは出来ません。	Não dá pra jogar fora a última arma.
+唯一の持ち主の為に生まれた刀。その能力は計り知れない。	Espada nascida para um único dono. O poder dela é imensurável.
+データがありません	Sem dados
+▼セーブ	▼ Salvar
+解除	Remover
+⑪選択変更	⑪ Mudar Escolha
+刀箪笥へ	Pra Espadas
+道具箱へ	Guardar Item
+刀箪笥	Armário de Espadas
+道具箱	Caixa de Itens
+総額	Total
+③時間帯	③ Período
+装備中	E
+な し	Nada
+・	・
+？	?
+この先「	Ir para "
+」　▼移動	" ▼ Ir
+容姿	Aparência
+服装	Roupa
+字幕	Legendas
+表示	Sim
+非表示	Não
+出血	Sangue
+無	Nenhum
+少	Pouco
+有	Normal
+多	Muito
+血色	Cor do Sangue
+モノクローム	Monocromático
+有効	Sim
+無効	Não
+フィルムノイズ	Ruído de Filme
+登場人物	Personagens
+配　役	Papéis
+梅宮 祐馬	Umemiya Yuma
+松崎 源十郎	Matsuzaki Genjuro
+梅宮 宗近	Umemiya Munechika
+梅宮 信之助	Umemiya Shinnosuke
+藤森 主膳	Fujimori Shuzen
+幸太	Kota
+桐江 正継	Kirie Masatsugu
+雪園	Setsuen
+おせい	Osei
+静流	Shizuru
+蘭姫	Princesa Araragi
+竜胆 いつせ	Rindo Itsuse
+ザジ	Zaji
+野伏A	Bandoleiro A
+野伏B	Bandoleiro B
+巨漢	Grandalhão
+村人A	Aldeão A
+村人B	Aldeão B
+村人C	Aldeão C
+村人D	Aldeão D
+村娘A	Aldeã A
+村娘B	Aldeã B
+藤森兵A	Soldado Fujimori A
+藤森兵B	Soldado Fujimori B
+藤森兵C	Soldado Fujimori C
+藤森兵D	Soldado Fujimori D
+町人A	Morador A
+町人B	Morador B
+町娘A	Moça da Cidade A
+町娘B	Moça da Cidade B
+女中A	Criada A
+女中B	Criada B
+男児A	Menino A
+男児B	Menino B
+女児	Menina
+琵琶法師	Monge do Biwa
+浪人	Ronin
+老婆	Velha
+堂島 兄	Dojima (Mais Velho)
+堂島 弟	Dojima (Mais Novo)
+先生	Sensei
+主人公 青年A	Herói - Rapaz A
+主人公 青年B	Herói - Rapaz B
+主人公 青年C	Herói - Rapaz C
+主人公 中年	Herói - Meia-Idade
+主人公 若年	Herói - Jovem
+主人公 落ち武者	Herói - Foragido
+主人公 おまけA	Herói - Extra A
+主人公 おまけB	Herói - Extra B
+主人公 おまけC	Herói - Extra C
+人物変更	Personagem
+所持品	Pertences
+EN:(	(
+EN:)	)
+②はずす	② Remover
+はずす	Remover
+この道具は、これ以上道具箱に入りません。	Este item não cabe mais na Caixa de Itens.
+凡庸な刀鍛冶が鍛えた刀身。\n鞘が黒色に塗り染められている。	Lâmina forjada por um ferreiro medíocre.\nA bainha foi pintada de preto.
+凡庸な刀鍛冶が鍛えた刀身。\n鞘が茶色に塗り染められている。	Lâmina forjada por um ferreiro medíocre.\nA bainha foi pintada de marrom.
+凡庸な刀鍛冶が鍛えた刀身。\n鞘が緑色に塗り染められている。	Lâmina forjada por um ferreiro medíocre.\nA bainha foi pintada de verde.
+凡庸な刀鍛冶が鍛えた刀身。\n鞘が朱色に塗り染められている。	Lâmina forjada por um ferreiro medíocre.\nA bainha foi pintada de vermelhão.
+特殊な技法により刃に波紋が浮いている。\n作成した刀匠は、それを緋紋と呼び門外不出の技法とした。	Uma técnica especial deixa ondas na lâmina.\nO ferreiro chamou isso de "brasão rubro" e guardou o segredo.
+刃の根の部分に龍の彫刻が施された刀身。\n地を這うように描かれたその様から、この名で呼ばれる。	Lâmina com um dragão entalhado na base.\nO nome vem do desenho, que parece rastejar pela terra.
+神を裁くために鍛えられたという刃。\nそれを封じる為の鞘には、幾重もの封印が施されている。	Lâmina que dizem ter sido forjada para julgar os deuses.\nA bainha que a prende tem selos e mais selos.
+その刃の峰に異様なほどの傷が付いている刀身。\n反面、刃の部分には全く傷が付いていない珍しい中古品。	Lâmina com o dorso cheio de marcas estranhas.\nJá o fio não tem um arranhão: uma peça usada rara.
+通常より多い量の鉄を圧縮した、やや重めに出来ている刀身。その重さを軽減するため、刃の腹の部分を少量削ってある。	Lâmina meio pesada, feita com mais ferro comprimido que o normal. Pra aliviar o peso, rasparam um pouco a lateral.
+凡庸な刀身の刃をのこぎり状に加工したもの。\n鞘が茶色に塗り染められている。	Lâmina comum com o fio trabalhado em forma de serra.\nA bainha foi pintada de marrom.
+凡庸な刀身の刃をのこぎり状に加工したもの。\n鞘が緑色に塗り染められている。	Lâmina comum com o fio trabalhado em forma de serra.\nA bainha foi pintada de verde.
+凡庸な刀身の刃をのこぎり状に加工したもの。\n鞘が朱色に塗り染められている。	Lâmina comum com o fio trabalhado em forma de serra.\nA bainha foi pintada de vermelhão.
+戦場で朽ち果てた刃を勝手に持ってきたもの。\n鞘は茶色に塗り染めたものを、新調した。	Lâmina apodrecida no campo de batalha, trazida sem pedir.\nGanhou uma bainha nova pintada de marrom.
+戦場で朽ち果てた刃を勝手に持ってきたもの。\n鞘は緑色に塗り染めたものを、新調した。	Lâmina apodrecida no campo de batalha, trazida sem pedir.\nGanhou uma bainha nova pintada de verde.
+戦場で朽ち果てた刃を勝手に持ってきたもの。\n鞘は朱色に塗り染めたものを、新調した。	Lâmina apodrecida no campo de batalha, trazida sem pedir.\nGanhou uma bainha nova pintada de vermelhão.
+金色の地に、鮮やかな紅が入った鞘を持つ刀身。\n性能よりも、見た目にこだわった一品だが、別に性能も悪くない。	Lâmina com bainha dourada e um vermelho vivo.\nPensada mais na aparência que no desempenho, mas não é ruim.
+派手な模様を持つ鞘とは裏腹に、\nその刃はのこぎり状になっており、殺傷能力に優れる。	Ao contrário da bainha cheia de enfeites,\no fio é em forma de serra e mata muito bem.
+派手な模様を持つ鞘とは対照的に、\nその刃は錆び、朽ち衰えている。	Ao contrário da bainha cheia de enfeites,\no fio está enferrujado e acabado.
+その美しく、気品漂う姿からこの名で呼ばれる刀身。\n観賞用の高級品としても扱われ、一時は模造品が大量に出回った。	O nome vem da aparência bela e elegante.\nTambém é peça de luxo pra exibição; houve uma época de cópias aos montes.
+美しい鞘の見た目に反し、刃はのこぎり状になっている。\nその刃の荒々しさが鞘の白さに映える。	Ao contrário da bela bainha, o fio é em forma de serra.\nA brutalidade do fio se destaca no branco da bainha.
+美しい鞘の見た目に反し、刃は錆びてしまっている。\nただ、この鞘に納める事で惨めさがやや緩和されている。	Ao contrário da bela bainha, o fio está enferrujado.\nMas, guardado nela, fica um pouco menos deplorável.
+紅い鞘に、雲のような模様が描かれている刀身。\n神社に奉られていたこの刃だが、盗難にあって今に至る。	Lâmina com nuvens desenhadas na bainha vermelha.\nFicava guardada num santuário até ser roubada.
+紅い鞘とそこに浮かぶ黒い模様が不気味さを匂わせる刀身。刃はのこぎり状になっており、その不気味さを一層引き立てる。	A bainha vermelha com o desenho preto dá um ar sinistro. O fio em forma de serra deixa tudo ainda mais sinistro.
+紅い鞘に、雲のような模様が描かれている刀身\n錆びた刃が時代を物語っている。	Lâmina com nuvens desenhadas na bainha vermelha.\nO fio enferrujado conta a sua história.
+見た目は非常に地味だが、しっかりとした造りの刀身。\n刃、鞘ともに細部まで丁寧に作りこまれている。	Bem sem graça de olhar, mas a lâmina é bem-feita.\nLâmina e bainha caprichadas até os detalhes.
+非常に丁寧に作られた、のこぎり状の刃を持つ刀身。\nただ、その丁寧過ぎる仕事が、何だか癪に障る一品。	Lâmina com fio em serra, feita com todo o capricho.\nSó que tanto capricho chega a irritar.
+錆びても丈夫である事を目指して作られた刀身。\n結果この刃は、錆びるほどに丈夫になっていったという。	Lâmina feita pra continuar forte mesmo enferrujada.\nDizem que, no fim, quanto mais enferruja mais forte fica.
+刃の背の部分に、独特の傷のような模様が施されている刀身。この模様は、他には無い頑強さを生む為の特殊な技法だという。	O dorso da lâmina tem um desenho único, como cicatrizes. Dizem que é uma técnica especial que dá uma resistência sem igual.
+荒々しい、のこぎり状の刃を持つ刀身。\nその凶暴な刃を隠すように、気品のある鞘があてがわれている。	Lâmina com fio em serra, brutal.\nPra esconder esse fio violento, deram a ela uma bainha elegante.
+気品ある鞘には似つかぬ、錆びた刃を持つ刀身。\nこの刃は一度も実戦に用いられること無く錆びてしまったらしい。	Lâmina com o fio enferrujado, que não combina com a bainha elegante.\nParece que enferrujou sem nunca ter sido usada em combate.
+それなりの刀鍛冶が鍛えた刀身。\n攻撃の力に重点を置いて鍛えたとの事。	Lâmina forjada por um ferreiro razoável.\nDizem que foi forjada pensando no ataque.
+ほどほどの刀鍛冶が鍛えた刀身。\n防御の力に重点を置いて鍛えたとの事。	Lâmina forjada por um ferreiro mais ou menos.\nDizem que foi forjada pensando na defesa.
+そこそこの刀鍛冶が鍛えた刀身。\n技の力に重点を置いて鍛えたとの事。	Lâmina forjada por um ferreiro passável.\nDizem que foi forjada pensando nas técnicas.
+まあまあの刀鍛冶が鍛えた刀身。\n可能性に重点を置いて鍛えたとの事。	Lâmina forjada por um ferreiro meia-boca.\nDizem que foi forjada pensando no potencial.
+それなりの刀身の刃をのこぎり状に加工したもの。\n攻撃に特化した造りになっている。	Lâmina razoável com o fio trabalhado em serra.\nFeita especialmente pro ataque.
+ほどほどの刀身の刃をのこぎり状に加工したもの。\n防御に特化した造りになっている。	Lâmina mais ou menos com o fio trabalhado em serra.\nFeita especialmente pra defesa.
+そこそこの刀身の刃をのこぎり状に加工したもの。\n技に特化した造りになっている。	Lâmina passável com o fio trabalhado em serra.\nFeita especialmente pras técnicas.
+まあまあの刀身の刃をのこぎり状に加工したもの。\n可能性に特化した造りになっている。	Lâmina meia-boca com o fio trabalhado em serra.\nFeita especialmente pro potencial.
+50年前に鍛えられた、年代物の錆びた刃を持つ刀身。昔はそれなりに使える代物だったらしい。	Lâmina antiga de fio enferrujado, forjada há 50 anos. Dizem que antes era razoavelmente útil.
+50年前に鍛えられた、年代物の錆びた刃を持つ刀身。昔はほどほどに使える代物だったらしい。	Lâmina antiga de fio enferrujado, forjada há 50 anos. Dizem que antes era mais ou menos útil.
+50年前に鍛えられた、年代物の錆びた刃を持つ刀身。昔はそこそこ使える代物だったらしい。	Lâmina antiga de fio enferrujado, forjada há 50 anos. Dizem que antes era passavelmente útil.
+50年前に鍛えられた、年代物の錆びた刃を持つ刀身。昔はまあまあ使える代物だったらしい。	Lâmina antiga de fio enferrujado, forjada há 50 anos. Dizem que antes dava pro gasto.
+白銀の龍が鞘に刻まれている刀身。\nその刃自体にも、白銀による特殊な加工が施されている。	Lâmina com um dragão de prata gravado na bainha.\nO próprio fio recebeu um trabalho especial em prata.
+黄金の虎が鞘に刻まれている刀身。\nその刃自体にも、黄金による特殊な加工が施されている。	Lâmina com um tigre de ouro gravado na bainha.\nO próprio fio recebeu um trabalho especial em ouro.
+鷹の眼のような鋭さを、その身に宿している。\nその美しい刃は、寸隙すら見せることは無い。	Carrega a agudeza do olho de um falcão.\nA bela lâmina não deixa nenhuma brecha.
+決して無駄無く、また驕り無く鍛えられた刀身。\n派手な装飾などが無い、玄人好みの一品。	Lâmina forjada sem nenhum desperdício e sem vaidade.\nSem enfeites chamativos: peça pra entendidos.
+刃、鞘共に非常に地味な造りをしている刀身。\nにも関わらず、ひしひしと熱い気合を感じる所に匠の技を感じる。	Lâmina e bainha bem sem graça.\nMesmo assim, dá pra sentir uma garra ardente, a marca de um mestre.
+白木の鞘に納められ、刃には独特の模様が刻まれている刀身。人を斬らないという心から、このように無駄とも言える装飾が施されている。	Lâmina numa bainha de madeira crua, com um desenho único no fio. Nasceu da vontade de não cortar gente, por isso os enfeites quase inúteis.
+刃が独特の引っ掛かりを持っており、\nそれは相手の肉を引き裂くための最高の形を目指して造られた。	O fio tem um gancho peculiar,\nfeito no formato ideal pra rasgar a carne do inimigo.
+鮫のような形状をしている刃を持つ刀身。\nその鞘も、どこか鮫を思わせる独特の模様が描かれている。	Lâmina com o fio em forma de tubarão.\nA bainha também tem um desenho que lembra um tubarão.
+黒く濁った色の刃を持つ、黒色の刀身。\n明らかに通常のそれとは違う刀身は、相手に威圧感すら与える。	Lâmina preta de fio escuro e turvo.\nClaramente diferente das comuns, chega a intimidar o inimigo.
+墨染めの鞘を持つ小刀身。\nその造りには、どこか落ち着きを感じる。	Lâmina curta com bainha cor de nanquim.\nO trabalho passa uma certa calma.
+緋染めの鞘を持つ小刀身。\nその造りには、どこか艶やかさを感じる。	Lâmina curta com bainha tingida de rubro.\nO trabalho passa uma certa sensualidade.
+翠染めの鞘を持つ小刀身。\nその造りには、どこか儚さを感じる。	Lâmina curta com bainha tingida de verde-esmeralda.\nO trabalho passa uma certa fragilidade.
+鳶染めの鞘を持つ小刀身。\nその造りには、どこか哀愁を感じる。	Lâmina curta com bainha cor de castanha.\nO trabalho passa uma certa melancolia.
+この小刀身は、削った古木の中から現れたと伝えられており、神社などに奉られる事が多かった。	Dizem que esta lâmina curta apareceu de dentro de uma árvore velha talhada; muitas vezes ficava guardada em santuários.
+一切の飾り気を絶っている小刀身。\nその分、刃、鞘どちらも丁寧な造りになっている。	Lâmina curta sem nenhum enfeite.\nEm compensação, lâmina e bainha são caprichadas.
+鞘に雲の模様が描かれている小刀身。\nその模様が表しているのは刀身の軽さそのものである。	Lâmina curta com nuvens desenhadas na bainha.\nO desenho representa a própria leveza da lâmina.
+曇ったような鞘と透き通るような刃を併せ持つ小刀身。\nその曖昧さが夢心地のような感覚をもたらす事からこの名で呼ばれる。	Lâmina curta com bainha turva e fio transparente.\nO nome vem dessa ambiguidade, que dá uma sensação de sonho.
+どこぞの下忍が造ったという忍者刀の刀身。\nこれといった特徴が無い。	Lâmina de espada ninja que dizem ter sido feita por um ninja qualquer de baixo escalão.\nNada de especial.
+特殊な技法により、色素をそのまま内に封じ込めている忍者刀の刀身。その赤黒い色は、血の色とも暁の日の色とも言われている。	Lâmina de espada ninja com o pigmento preso dentro por uma técnica especial. Dizem que o vermelho-escuro é a cor do sangue, ou do sol da aurora.
+如何に相手に治りにくい傷が付くかを計算した刃を持つ忍者刀の刀身。この刃で傷を付けられると、治す術は無いとも言われている。	Lâmina de espada ninja com fio calculado pra deixar feridas que demoram a sarar. Dizem que as feridas dela não têm cura.
+鞘に多少の装飾が施された、普通の造りの忍者刀の刀身。どこか内に秘めた可能性を感じさせるが、特にそんな特徴は無い。	Lâmina de espada ninja comum, com uns enfeites na bainha. Parece guardar um certo potencial, mas não tem nada de especial.
+飛鳥の里に伝わる、秘伝の忍者刀の刀身。\nこれを失くすと、里では相当な問題として扱われ、ひどく叱られるらしい。	Lâmina da espada ninja secreta da aldeia Asuka.\nDizem que perdê-la é um problemão na aldeia e rende uma bronca daquelas.
+雲の神が宿るとされ、神社で奉る長刀身。\n一年に一度天奈で行われる春の雲神祭りで奉納される。	Lâmina longa onde dizem morar o deus das nuvens, guardada num santuário.\nÉ ofertada uma vez por ano no festival da primavera do Deus das Nuvens, em Amana.
+火の神が宿るとされ、神社で奉る長刀身。\n一年に一度天奈で行われる夏の火神祭りで奉納される。	Lâmina longa onde dizem morar o deus do fogo, guardada num santuário.\nÉ ofertada uma vez por ano no festival de verão do Deus do Fogo, em Amana.
+森の神が宿るとされ、神社で奉る長刀身。\n一年に一度天奈で行われる秋の森神祭りで奉納される。	Lâmina longa onde dizem morar o deus da mata, guardada num santuário.\nÉ ofertada uma vez por ano no festival de outono do Deus da Mata, em Amana.
+土の神が宿るとされ、神社で奉る長刀身。\n一年に一度天奈で行われる冬の土神祭りで奉納される。	Lâmina longa onde dizem morar o deus da terra, guardada num santuário.\nÉ ofertada uma vez por ano no festival de inverno do Deus da Terra, em Amana.
+茶系色の、覇気を感じさせる鞘を持つ長刀身。\nその佇まいがまるで獅子のように感じられる事からこの名で呼ばれる。	Lâmina longa com bainha marrom cheia de vigor.\nO nome vem da postura, que lembra um leão.
+錆び、朽ちた刃と、それに適当な鞘があてがわれている。その昔、数々の悪霊を滅したと言われるこの刃だが、今は見る影も無い。	Fio enferrujado e podre, com uma bainha qualquer. Dizem que antigamente destruiu muitos espíritos malignos, mas hoje não é nem sombra disso.
+独特の素材から鍛えられた刃を持つ長刀身。\nその素材は遥か桃源郷から持ち出された代物だという。	Lâmina longa de fio forjado num material único.\nDizem que o material foi trazido lá do Paraíso.
+鞘に悪趣味な紫色の布が巻かれている長刀身。\n元々は布など巻かれていなかったが、趣味の悪い侍が巻いたとの事。	Lâmina longa com um pano roxo de mau gosto enrolado na bainha.\nNo começo não tinha pano; foi um samurai de mau gosto que enrolou.
+岩から削りだしたという鞘が独特の見た目を持つ長刀身。実は鞘だけで無く、刃も岩から削りだされた物である。	Lâmina longa com uma bainha talhada na rocha, de aparência única. Na verdade, não só a bainha: o fio também foi talhado na rocha.
+広く出回っている、初心者向けの槍刀身。\n鞘が黒色に染められている。	Ponta de lança para iniciantes, muito comum.\nBainha tingida de preto.
+広く出回っている、初心者向けの槍刀身。\n鞘が茶色に染められている。	Ponta de lança para iniciantes, muito comum.\nBainha tingida de marrom.
+広く出回っている、初心者向けの槍刀身。\n鞘が緑色に染められている。	Ponta de lança para iniciantes, muito comum.\nBainha tingida de verde.
+広く出回っている、初心者向けの槍刀身。\n鞘が赤色に染められている。	Ponta de lança para iniciantes, muito comum.\nBainha tingida de vermelho.
+真っ直ぐに伸びる刃とは別に、三日月状に刃が付いている槍刀身。相手を突き損ねても、残りの刃で首を切り裂く事を目的にしている。	Além do fio reto, tem um fio em forma de lua crescente. Mesmo se errar a estocada, o outro fio serve pra cortar o pescoço do inimigo.
+昔は、八つの刃を持っていた事からこの名で呼ばれる。\n実戦で使われる事が多かった為、七つは砕けこの形に落ち着いた。	O nome vem de ter tido oito fios antigamente.\nComo foi muito usada em combate, sete quebraram e ficou assim.
+刃がまるで棘が生え出るように鍛えられている槍刀身。\n複雑な造形が芸術品としての価値も高めている。	Ponta de lança forjada com o fio parecendo espinhos brotando.\nO formato complexo também lhe dá valor como obra de arte.
+その昔に存在した羅刹鬼と呼ばれる槍刀身の模造品。本物は叩き割られて粉々に砕け散ったという。	Cópia da ponta de lança chamada Rasetsuki, que existiu antigamente. Dizem que a original foi partida e virou pó.
+派手な装飾などは無い、正統的な鍔。\n基本を忠実に守って作られている。	Guarda tradicional, sem enfeites chamativos.\nFeita seguindo o básico à risca.
+四角の中に十字が入った形のため、この名が付けられた。その色味が、程よい高級感を演出している。	O nome vem da forma: uma cruz dentro de um quadrado. A cor dá um ar de luxo na medida.
+見た目に違わぬずっしりとした鍔。\n三枚の鉄を張り合わせて作られているため、頑丈でやや重い。	Guarda pesada, como parece.\nFeita com três chapas de ferro juntas, é resistente e meio pesada.
+流れるような、非常に高度な装飾が施された鍔。\n相当に熟練した腕で無ければ、この装飾を施す事は難しい。	Guarda com enfeites muito elaborados, que parecem fluir.\nSó um artesão muito experiente consegue fazer isso.
+表面に花の模様が散りばめられている鍔。\n刀匠の乙女心が感じられる一品。	Guarda com flores espalhadas pela superfície.\nDá pra sentir o coração de donzela do ferreiro.
+一見荒い傷がついているようにも見える鍔。\nしかし、実はそれは全て計算された模様である、と刀匠は主張する。	À primeira vista parece cheia de arranhões feios.\nMas, segundo o ferreiro, é tudo um desenho calculado.
+その昔、一人の侍が無謀な討ち入りを決行した。\nその際に用いられた刀に、この鍔は付けられていたという。	Antigamente, um samurai fez um ataque suicida insensato.\nDizem que a espada usada nele tinha esta guarda.
+やや縦に長い、全体が鈍い銀色に輝く鍔。\nそこに刻まれた模様は、まるで空を行く雷龍のようにも見える。	Guarda um pouco alongada, com brilho prateado fosco.\nO desenho gravado parece um dragão do trovão cruzando o céu.
+やや縦に長い、全体が鈍い金色に輝く鍔。\nそこに刻まれた模様は、まるで地を行く風虎のようにも見える。	Guarda um pouco alongada, com brilho dourado fosco.\nO desenho gravado parece um tigre do vento cruzando a terra.
+非常に簡素な造りをしている鍔。\nしかし、それゆえに美しい刀身にこそ最も映える鍔である。	Guarda bem simples.\nPor isso mesmo, é a que mais combina com uma lâmina bonita.
+膨らんだ十字形と中央の模様が特徴的な鍔。\n攻撃的な形のようにも、守りのような形にも見える不思議さがある。	Guarda com uma cruz estufada e um desenho no meio.\nTem algo estranho: parece forma de ataque e de defesa ao mesmo tempo.
+非常に規則正しい見た目をしている鍔。\n一説によれば、先進的な技術が凝縮されているとの事である。	Guarda de aparência muito regular.\nDizem que concentra uma técnica avançada.
+最低限の要素のみで、その他を全て排除してある鍔。\n元々闘うための刀に付けられるわけでは無かったのでこの形をしている。	Guarda com o mínimo, sem mais nada.\nTem esta forma porque não foi feita pra uma espada de luta.
+四角く、ただの板のようにも見える鍔。\nしかし、この鍔は触れるだけで身を斬るように計算され造られている。	Guarda quadrada que parece uma tábua qualquer.\nMas foi calculada pra cortar só de encostar.
+どこか不気味さを感じさせる模様が描かれた黒い鍔。\n鮫の顎を模して造られたといわれている。	Guarda preta com um desenho meio sinistro.\nDizem que foi feita imitando a queixada de um tubarão.
+通常の鍔とは全く異なる形を持つ鍔。\nだが、意外にも非常に均等の取られた形で完成している。	Guarda com forma totalmente diferente das comuns.\nMas, por incrível que pareça, ficou muito equilibrada.
+小太刀用に作成された鍔。\n可も無く不可も無く、誰にでも扱いやすいように造られている。	Guarda feita para kodachi.\nNem boa nem ruim, feita pra qualquer um usar fácil.
+強度を増す為に様々な金属を混ぜ作成された小太刀用の鍔。結果、硬度を増すことに成功している。	Guarda de kodachi feita misturando vários metais pra ficar mais forte. Deu certo: ficou mais dura.
+元々は脇差に付けられていた鍔。\n派手な飾り気などは無い代わりに、非常に丁寧な造りになっている。	Guarda que antes ficava numa wakizashi.\nSem enfeites chamativos, mas com um trabalho caprichado.
+鉄から造られているにも関わらず、金属としての輝きが全く無い鍔。その為、隠密が用いる小太刀に付けられる事が多い。	Mesmo feita de ferro, não tem brilho nenhum de metal. Por isso é muito usada nas kodachi dos espiões.
+縁に装飾が施されている小太刀用の鍔。\n元々は観賞用の短刀などに取り付けられていた。	Guarda de kodachi com enfeites na borda.\nAntes ficava em adagas de exibição.
+どこぞの下忍が造ったという忍者刀用の鍔。\nこれといった特徴が無い。	Guarda de espada ninja que dizem ter sido feita por um ninja qualquer de baixo escalão.\nNada de especial.
+まるで、眼球のような模様が描かれている鍔。\n別名、欺眼の鍔とも呼ばれている。	Guarda com um desenho que parece um olho.\nTambém é chamada de "guarda do olho enganador".
+端の穴に鉄の輪が取り付けられている鍔。\n元々はその輪の先に蜻蛉の瞳を模した宝玉が付いていたらしい。	Guarda com um anel de ferro preso no furo da ponta.\nDizem que antes tinha uma pedra preciosa imitando o olho da libélula na ponta do anel.
+非常に綺麗な形と模様を持った鍔。\n装飾を控えめにする事で、鍔としての性能に特化し造られている。	Guarda de forma e desenho muito bonitos.\nCom pouco enfeite, foi feita pra render o máximo como guarda.
+飛鳥の里に伝わる、秘伝の忍者刀の鍔。\nこれを失くすと、里では相当な問題として扱われ、ひどく叱られるらしい。	Guarda da espada ninja secreta da aldeia Asuka.\nDizem que perdê-la é um problemão na aldeia e rende uma bronca daquelas.
+鈍い黒色をした、長刀に付けられていた鍔。\n装飾は控えめだが、花などの模様が彫られている。	Guarda preta fosca que ficava numa espada longa.\nTem pouco enfeite, mas flores e outros desenhos entalhados.
+外縁が金色の金属で出来ている鍔。\n金に困った侍の借金のかたに引き取られてきたという。	Guarda com a borda feita de metal dourado.\nDizem que veio como garantia da dívida de um samurai sem dinheiro.
+布で出来た、非常に特殊な鍔。\n布の裏地には、不気味な血文字が連ねられている。	Guarda muito especial, feita de pano.\nPor dentro do pano tem uma fileira de letras sinistras escritas com sangue.
+銀色を鈍く輝かせている鍔。\n鉄と銀を合わせて鋳造する事で、このような色になるという。	Guarda com brilho prateado fosco.\nDizem que ferro e prata fundidos juntos dão essa cor.
+落ち着いた黒い色をし、四角い形を持つ鍔。\nその模様は、薊を模しているとのこと。	Guarda quadrada de preto discreto.\nDizem que o desenho imita um cardo.
+丸く、また中にも丸い模様が彫られている鍔。\n金属では無く、岩から削り造られた。	Guarda redonda com desenhos redondos entalhados por dentro.\nNão é de metal: foi talhada na rocha.
+最も基礎的な方法で造られた槍用の鍔。\nこれといった特長は無いが、不便さも無い。	Guarda de lança feita do jeito mais básico.\nNada de especial, mas também nada de ruim.
+仏が宿っていると言われている槍用の鍔。\n真偽の程は定かでは無いが、そう言われると神々しいようにも見えなくも無い。	Guarda de lança onde dizem morar um buda.\nNinguém sabe se é verdade, mas falando assim até parece divina.
+黒く艶の無い色をした槍用の鍔。\n元々は蛇を操る為の笛の一部だったらしい。	Guarda de lança preta e sem brilho.\nDizem que antes era parte da flauta de um encantador de serpentes.
+悪霊を封じる為に作られたという槍用の鍔。\n鍔のみが作成されたという特殊な奉納品。	Guarda de lança que dizem ter sido feita pra selar espíritos malignos.\nOferenda especial: só a guarda foi feita.
+その昔に存在した羅刹鬼と呼ばれる槍に付けられていた鍔。槍自体は叩き割られて粉々に砕け散ってしまったとのこと。	Guarda que ficava na lança chamada Rasetsuki, que existiu antigamente. Dizem que a lança foi partida e virou pó.
+非常に質素な造りの、黒色の柄。\n握り心地も悪くなく、多くの侍が好んで使用している。	Cabo preto, de feitio bem simples.\nÉ gostoso de segurar e muitos samurais preferem.
+非常に質素な造りの、茶色の柄。\n触り心地も悪くなく、多くの侍が好んで使用している。	Cabo marrom, de feitio bem simples.\nÉ gostoso de tocar e muitos samurais preferem.
+非常に質素な造りの、緑色の柄。\n刺し心地も悪くなく、多くの侍が好んで使用している。	Cabo verde, de feitio bem simples.\nÉ gostoso de estocar e muitos samurais preferem.
+非常に質素な造りの、朱色の柄。\n斬り心地も悪くなく、多くの侍が好んで使用している。	Cabo vermelhão, de feitio bem simples.\nÉ gostoso de cortar e muitos samurais preferem.
+この柄は非常に古く、何度も修理が施された痕が残っている。元の持ち主が、物を大事にする侍だったという事が見て取れる。	Cabo muito antigo, com marcas de vários consertos. Dá pra ver que o antigo dono era um samurai cuidadoso com as coisas.
+使い込まれ、その色が真っ黒になっている柄。\nその昔、大層な苦労人だった侍が使っていたらしい。	Cabo tão usado que ficou todo preto.\nDizem que era de um samurai que sofreu muito na vida.
+真っ白の見た目から、この名で呼ばれている。\nその製法も一品一品、非常に丁寧に作りこまれている。	O nome vem da aparência toda branca.\nCada um é feito com muito capricho.
+蒼い色をしており、ごつごつとした表面の柄。\n詳しい事は分からないが、南蛮から来た素材で出来ているらしい。	Cabo azul de superfície áspera.\nNão se sabe direito, mas parece que é feito de material vindo dos bárbaros do sul.
+表面が非常に柔軟な素材で包まれた柄。\nそれゆえ、良く手に馴染むと評判。	Cabo revestido de um material muito macio.\nPor isso tem fama de se ajustar bem à mão.
+その名の通り、茶色の柄に金の装飾が施された柄。\n装飾の技術は逸品であり、高級感に溢れている。	Como diz o nome, cabo marrom com enfeites de ouro.\nO trabalho é primoroso e cheio de luxo.
+暗い銀色の装飾が特徴の柄。\n非常に細かく繊細な装飾が所々に施されている。	Cabo com enfeites de prata escura.\nTem enfeites finíssimos e delicados aqui e ali.
+暗い金色の装飾が施されている柄。\n非常に細かく繊細な装飾が所々に施されている。	Cabo com enfeites de ouro escuro.\nTem enfeites finíssimos e delicados aqui e ali.
+やや丸みを帯びた、特徴的な形をしている柄。\nどのような素材から作られたのは不明だという。	Cabo de formato peculiar, meio arredondado.\nDizem que não se sabe de que material foi feito.
+明るくも暗くも無い、中途半端な色をしている柄。\n長年使われてきた物だが、まだ駄目になる様子は無い。	Cabo de cor indecisa, nem clara nem escura.\nFoi usado por muitos anos, mas não dá sinal de que vá estragar.
+柄の様々な箇所に鉄の塊が埋め込まれている。\nその為、、他に比べ重めになっている。	Cabo com blocos de ferro cravados em vários pontos.\nPor isso é mais pesado que os outros.
+白木で造られている、特殊な柄。\n武器としてよりも、儀式的に用いられる事を目的としている。	Cabo especial, feito de madeira crua.\nFeito mais pra rituais do que pra arma.
+ぶっきらぼうに布が巻かれている。\n布の下の柄本体は、得体の知れない骨で構成されている。	Tem um pano enrolado de qualquer jeito.\nPor baixo do pano, o cabo é feito de uns ossos misteriosos.
+鮫の眼を模した模様の装飾が施された柄。\n表面は滑らかとは言い難く、非常に持ちにくい造りになっている。	Cabo com enfeites que imitam o olho de um tubarão.\nA superfície nada lisa o deixa muito difícil de segurar.
+見た目からしてその造りが明らかに他の柄とは異なる一品。全て鉄で出来ている為、異様に重い。	Já pela aparência dá pra ver que é diferente dos outros cabos. É todo de ferro, então é pesado demais.
+鞘が墨色をした、小太刀用に造られた柄。\n持っていると気持ちが落ち着く。	Cabo de kodachi, com bainha cor de nanquim.\nSegurando, a pessoa se acalma.
+鞘が緋色をした、小太刀用に造られた柄。\n持っていると艶やかな気分になってくる。	Cabo de kodachi, com bainha cor rubra.\nSegurando, a pessoa se sente sensual.
+鞘が翠色をした、小太刀用に造られた柄。\n持っているとどこか儚さが心を埋め尽くす。	Cabo de kodachi, com bainha cor de esmeralda.\nSegurando, uma certa fragilidade toma conta do coração.
+鞘が鳶色をした、小太刀用に造られた柄。\n持っていると哀愁にも似た感情が込み上がってくる。	Cabo de kodachi, com bainha cor de castanha.\nSegurando, sobe um sentimento parecido com melancolia.
+木を彫りだして作られた、小太刀用の柄。\n元々は神社のご神木だったらしい。	Cabo de kodachi talhado na madeira.\nDizem que antes era a árvore sagrada de um santuário.
+見た目に派手さは無く、どこか落ち着きを感じる小太刀用の柄。その静けさを形容してこの名で呼ばれるようになった。	Cabo de kodachi sem nada chamativo, que passa uma certa calma. O nome veio pra descrever esse silêncio.
+雲のような模様が施された、小太刀用の柄。\nさらにその色合いがまるで影を表しているかのようにも見える。	Cabo de kodachi com desenho de nuvens.\nE as cores parecem até representar uma sombra.
+胡蝶の舞う様子を表現した模様が施された、小太刀用の柄。元々は懐剣用に作られた柄。	Cabo de kodachi com um desenho de borboletas dançando. Antes era cabo de punhal.
+忍者刀の為に作られた柄。\n下忍が修行を兼ねて作ったため、性能はさほど良くない。	Cabo feito para espada ninja.\nFoi feito por um ninja de baixo escalão como treino, então não é grande coisa.
+真っ黒な見た目をした柄。\n刀匠は暁の色をそのまま装飾として再現した。	Cabo todo preto.\nO ferreiro reproduziu a cor da aurora como enfeite.
+蜻蛉の眼のような装飾が施された柄。\nなぜ蜻蛉の眼を模したのかは、残念ながら分からない。	Cabo com um enfeite que parece o olho de uma libélula.\nPor que imitar o olho de uma libélula, infelizmente ninguém sabe.
+一見なんの変哲も無い、黒い見た目をした柄。\nだが、元々は幾人もの人間を切り殺した刀の柄である。	Cabo preto que, à primeira vista, não tem nada de especial.\nMas é o cabo de uma espada que matou muita gente.
+飛鳥の里に伝わる、秘伝の忍者刀の柄。\nこれを失くすと、里では相当な問題として扱われ、ひどく叱られるらしい。	Cabo da espada ninja secreta da aldeia Asuka.\nDizem que perdê-lo é um problemão na aldeia e rende uma bronca daquelas.
+雲の神が宿るといわれる、長刀用の柄。\nただ、実際は祭りで奉納する為の量産品に過ぎない。	Cabo de espada longa onde dizem morar o deus das nuvens.\nMas na verdade é só um produto em série pra oferendas do festival.
+火の神が宿るといわれる、長刀用の柄。\nただ、実際は祭りで奉納する為の量産品に過ぎない。	Cabo de espada longa onde dizem morar o deus do fogo.\nMas na verdade é só um produto em série pra oferendas do festival.
+森の神が宿るといわれる、長刀用の柄。\nただ、実際は祭りで奉納する為の量産品に過ぎない。	Cabo de espada longa onde dizem morar o deus da mata.\nMas na verdade é só um produto em série pra oferendas do festival.
+土の神が宿るといわれる、長刀用の柄。\nただ、実際は祭りで奉納する為の量産品に過ぎない。	Cabo de espada longa onde dizem morar o deus da terra.\nMas na verdade é só um produto em série pra oferendas do festival.
+元々は罪人の首を刎ねる為にあった長刀の柄。\n仕留め損ないの無いように、しっかりと持ちやすい造りになっている。	Cabo de espada longa que antes servia pra decapitar criminosos.\nFeito pra ser bem firme na mão, pra não errar o golpe.
+布がぶっきらぼうに巻かれた、長刀用の柄。\nその布の裏地には、赤い文字でお経が列記されている。	Cabo de espada longa com um pano enrolado de qualquer jeito.\nPor dentro do pano há sutras escritos em letras vermelhas.
+白、紫と、とても奇妙な装飾が施された長刀用の柄。\n不気味というか、悪趣味というか。	Cabo de espada longa com enfeites esquisitíssimos, brancos e roxos.\nSinistro, ou de mau gosto, sei lá.
+良く見ると、紫の装飾が施されている長刀用の柄。\n地獄に咲くという鬼の桜の花びらを模した色だと言われている。	Olhando bem, o cabo de espada longa tem enfeites roxos.\nDizem que a cor imita as pétalas da cerejeira do ogro, que floresce no inferno.
+表面に鉄の糸が巻かれている、長刀用の柄。\n既に錆びてはいるが、丈夫さには定評がある。	Cabo de espada longa enrolado em fio de ferro.\nJá está enferrujado, mas é famoso pela resistência.
+量産されている、槍専用の柄。\n全体が黒に染められている。	Cabo próprio pra lança, feito em série.\nTodo tingido de preto.
+量産されている、槍専用の柄。\n全体が茶色に染められている。	Cabo próprio pra lança, feito em série.\nTodo tingido de marrom.
+量産されている、槍専用の柄。\n全体が緑に染められている。	Cabo próprio pra lança, feito em série.\nTodo tingido de verde.
+量産されている、槍専用の柄。\n全体が赤に染められている。	Cabo próprio pra lança, feito em série.\nTodo tingido de vermelho.
+得体の知れない緑色の皮を巻いた槍専用の柄。\n元々は献上品として作成された一品。	Cabo de lança enrolado num couro verde misterioso.\nFoi feito pra ser dado de presente a um senhor.
+両端が紫色に染められた、槍専用の柄。\nその不気味な色合いの為、中々買い手が付かなかった。	Cabo de lança com as pontas tingidas de roxo.\nPor causa da cor sinistra, quase ninguém quis comprar.
+濁りのある赤色をした、槍専用の柄。\nどこか邪悪な艶やかさを感じる為、この名が付いた。	Cabo de lança vermelho-turvo.\nO nome vem de uma certa sensualidade maligna que ele passa.
+その昔に存在した羅刹鬼と呼ばれる槍に付けられていた柄。槍自体は叩き割られて粉々に砕け散ってしまったとのこと。	Cabo que ficava na lança chamada Rasetsuki, que existiu antigamente. Dizem que a lança foi partida e virou pó.
+特にこれといった特徴が無い、普通の柄頭。\n性能も、低くも無ければ高くも無い。	Pomo comum, sem nada de especial.\nO desempenho também não é nem baixo nem alto.
+先端に赤い装飾が施された柄頭。\nこの装飾が尻尾のように見える事が、名前の由来。	Pomo com um enfeite vermelho na ponta.\nO nome vem do enfeite, que parece uma cauda.
+全体が銀色をしている柄頭。\n模しているわけでは無いが、その装飾が雲のようにも見える。	Pomo todo prateado.\nNão foi a intenção, mas o enfeite parece uma nuvem.
+鉄の輪が括り付けられている、柄頭。\n何故だか、最近まで刀匠の家の門に取り付けられていた。	Pomo com um anel de ferro amarrado.\nSabe-se lá por quê, até pouco tempo ficava preso no portão da casa do ferreiro.
+何の変哲も無い柄頭。\n元々は花の装飾が施されていたのだが、時間と共に消えてしまった。	Pomo sem nada de especial.\nAntes tinha um enfeite de flor, mas sumiu com o tempo.
+非常に軽い作りになっている柄頭。\n素材が鉄では無く、木だという事がその主な理由である。	Pomo muito leve.\nO motivo principal é ser de madeira, não de ferro.
+全体の金色と、その細やかな装飾が目を引く逸品。\n素材自体は金では無いが、その輝きは金に勝るとも劣らない。	Peça que chama a atenção pelo dourado e pelos enfeites delicados.\nNão é de ouro, mas o brilho não perde pro ouro.
+全体が銀色をした特殊な合金「白銀」で作られた柄頭。刀匠秘伝のこの合金は、軽く、それでいて丈夫なのが特徴。	Pomo feito de "prata branca", uma liga especial toda prateada. Essa liga secreta do ferreiro é leve e, ao mesmo tempo, resistente.
+金で作られているが、それ以外は非常に簡素な柄頭。\nただしその素材ゆえ、市場では高値で取引されている。	Feito de ouro, mas fora isso muito simples.\nSó que, pelo material, vale caro no mercado.
+鷹の巣があった木を削って作られた柄頭。\n木を主な材料としている為、非常に軽い。	Pomo talhado da árvore onde ficava um ninho de falcão.\nComo é quase todo de madeira, é levíssimo.
+暗いような、明るいような不思議な色をしている柄頭。\nその様が、まるで夜の月のように見えるのでこの名が付いた。	Pomo de uma cor estranha, meio escura, meio clara.\nO nome vem de parecer a lua de noite.
+先端に「一発」と書かれた柄頭。\n何が一発なのか良く分からないが、心意気だけは伝わる。	Pomo com "Um Tiro Só" escrito na ponta.\nNão dá pra entender o que é esse tiro, mas a garra a gente sente.
+全て白木で造られている柄頭。\nその元々の木からして、皮から葉まで全て真っ白だったという。	Pomo todo de madeira crua.\nDizem que a árvore de onde veio era toda branca, da casca às folhas.
+尖った先端に、丸い穴という珍しい形状の柄頭。\n素材が骨というのもまた珍しい特徴である。	Pomo de formato raro: ponta afiada com um furo redondo.\nSer feito de osso também é bem raro.
+その先端が二つに分かれている柄頭。\n鮫の尻尾を模した事は言うまでも無い。	Pomo com a ponta dividida em duas.\nNem precisa dizer que imita a cauda de um tubarão.
+全体が丸みを帯びた、非常に珍しい形をした柄頭。\n中は空洞になっており、その製法が未だに謎である。	Pomo todo arredondado, de formato raríssimo.\nÉ oco por dentro, e como foi feito ainda é um mistério.
+小太刀用に作成された、真っ黒い柄頭。\n特にこれといった特徴が無いのが特徴。	Pomo todo preto, feito para kodachi.\nA característica dele é não ter característica nenhuma.
+黒い下地に、金の細工が施された柄頭。\n元々は由緒正しい懐剣の部品だった事が見て取れる。	Pomo com trabalho dourado sobre fundo preto.\nDá pra ver que antes era peça de um punhal de família nobre.
+見た目に何の特徴も無いように見える柄頭。\n昔は見事な不動明王が彫ってあったが、時と共に削れてしまった。	Pomo que não parece ter nada de especial.\nAntes tinha um belo Fudo Myoo entalhado, mas se apagou com o tempo.
+黒く、それ以外にはこれといった特徴も無い柄頭。\n性能もこれといった特徴は無く、中途半端な代物。	Pomo preto e sem mais nada de especial.\nO desempenho também não tem nada de especial: coisa meio-termo.
+鈍い鉄の輝きを持つ柄頭。\n光を当てると、光を拡散し幻のように見えるので、この名で呼ばれる。	Pomo com brilho fosco de ferro.\nQuando bate luz, ela se espalha e parece uma ilusão; daí o nome.
+下っ端の下忍が、一所懸命に造った柄頭。\nその甲斐空しく、どうにも中途半端な出来になってしまった。	Pomo que um ninja de baixo escalão fez com todo o empenho.\nNão adiantou: ficou meio-termo de qualquer jeito.
+黒く、その先端が微妙な山形になっている柄頭。\nこの微妙な曲線によって、絶妙な使い心地を実現している。	Pomo preto com a ponta numa leve forma de montanha.\nEssa curva sutil dá uma pegada perfeita.
+表面に気味の悪い装飾が施された、気味の悪い柄頭。特に特徴は無いが、気味が悪い。	Pomo sinistro, com enfeites sinistros na superfície. Não tem nada de especial, mas é sinistro.
+全体的に暗い色をしている柄頭。\n元々は艶やかな色をしていたが、焼けてしまい、このような姿になった。	Pomo todo de cor escura.\nAntes tinha uma cor viva, mas queimou e ficou assim.
+飛鳥の里に伝わる、秘伝の忍者刀の柄頭。\nこれを失くすと、里では相当な問題として扱われ、ひどく叱られるらしい。	Pomo da espada ninja secreta da aldeia Asuka.\nDizem que perdê-lo é um problemão na aldeia e rende uma bronca daquelas.
+中途半端な出来の柄頭。\n失敗したのかそうでないのかの判断が難しい。	Pomo de acabamento meio-termo.\nDifícil saber se deu errado ou não.
+力強さを感じさせる造りの柄頭。\n実際、頑丈である。	Pomo com cara de força.\nE é mesmo resistente.
+柄頭の全体に、不気味な布が巻かれている。\n布の裏地には不気味なお経が血で書かれている。	Pomo todo enrolado num pano sinistro.\nPor dentro do pano há sutras sinistros escritos com sangue.
+全体が濁りの無い銀色をしており、丸い模様が施されている。武家の家紋らしいが、どこのものかは分からない。	Todo de prata sem mancha, com um desenho redondo. Parece brasão de família guerreira, mas não se sabe de qual.
+先端に鬼の顔のような模様が施されている柄頭。\n元々は鬼の形をしたお守りだった物を加工して造った。	Pomo com um desenho de cara de ogro na ponta.\nFoi feito reaproveitando um amuleto em forma de ogro.
+石で出来ている、珍しい柄頭。\n落とすと割れてしまうので、注意しなくてはならない。	Pomo raro, feito de pedra.\nSe cair, quebra, então é preciso cuidado.
+非常に質素な作りをしている柄頭。\n特徴は無いが、癖も無く扱いやすい。	Pomo de feitio bem simples.\nNada de especial, mas também sem manias, fácil de usar.
+特徴的な形の部品に、三つの黒い点が描かれている。人の顔を模した芸術との事だが、凡人には難しい一品。	Peça peculiar com três pontos pretos. Dizem que é arte imitando um rosto humano, mas é difícil pra gente comum entender.
+鉄削り出しで出来た、何の変哲も無い柄頭。\n刀匠は途中まで装飾を施していたが、飽きたので全部削った。	Pomo sem nada de especial, talhado no ferro.\nO ferreiro começou a enfeitar, mas enjoou e raspou tudo.
+先端が尖っている、非常に特徴的な柄頭。\n取り扱いには注意が必要。	Pomo bem peculiar, de ponta afiada.\nPrecisa de cuidado ao manusear.
+その昔に存在した羅刹鬼と呼ばれる槍に付けられていた柄頭。槍自体は叩き割られて粉々に砕け散ってしまったとのこと。	Pomo que ficava na lança chamada Rasetsuki, que existiu antigamente. Dizem que a lança foi partida e virou pó.
+「難易度」	"Dificuldade"
+「モード」	"Modo"
+クラシック	Clássico
+セップク	Seppuku
+押入れ	Armário
+⑥布団	⑥ Futon
+⑤押入れ	⑤ Armário
+納入	Guardar
+レベル	Nível
+斬数	Mortos
+これ以上、帯刀することはできません。	Não dá pra carregar mais espadas.
+ここで捨てると元には戻りません。	Se jogar fora aqui, não tem volta.
+刀箪笥には、これ以上の刀は入りません。	Não cabem mais espadas no Armário de Espadas.
+50人撃破！	50 derrotados!
+Ｓ	S
+＋	+
+EN:SP	sp
+最低一本以上、帯刀してください。	Carregue pelo menos uma espada.
+⑪目的地選択	⑪ Destino
+選択完了	Concluir
+選択済みパーツ	Peças Escolhidas
+刃選択	Lâmina
+鍔選択	Guarda
+柄選択	Cabo
+頭選択	Pomo
+60人撃破！	60 derrotados!
+70人撃破！	70 derrotados!
+技設定	Técnicas
+技自動設定	Técnicas Auto.
+技ポイント	Pontos de Técnica
+80人撃破！	80 derrotados!
+90人撃破！	90 derrotados!
+宿場	Vila do Pouso
+頭部1	Cabeça 1
+最初から	Do Começo
+途中から	Continuar
+セーブデータを削除する	Apagar Dados Salvos
+本ゲームは設定データをオートセーブします。\nオートセーブ中には、HDDアクセスランプが点滅しますので、\nその間は本体の電源を切らないでください。	Este jogo salva as configurações automaticamente.\nDurante o salvamento automático, a luz de acesso do HD pisca;\nnão desligue o aparelho nesse meio-tempo.
+問題ありません。	Sem problemas.
+HDDの空き容量が足りません。\nシステムデータを作成するには819KB以上、\nセーブデータを作成するには1163KB以上必要です。	Não há espaço livre suficiente no HD.\nPara criar os dados do sistema são necessários 819KB,\ne para criar dados salvos, 1163KB ou mais.
+データを確認しています……\nしばらくお待ち下さい。	Verificando os dados...\nAguarde um momento.
+鍛冶屋の温かい心遣い。	O carinho caloroso do ferreiro.
+作成した武器は\n「刀箪笥」へと送られました	A arma criada foi enviada\npara o "Armário de Espadas"
+「刀箪笥」に\n空きがありません	O "Armário de Espadas"\nestá cheio
+恋多き侍	Samurai Namorador
+EN:"	"
+弟子	Discípulo
+生娘	Virgem
+舎弟	Irmãozinho
+一揆	Revolta
+老師	Velho Mestre
+じゃじゃうま	Geniosa
+泥棒	Ladra
+町人	Moradora
+村人	Aldeã
+お色気	Sensual
+いぬ	Cão
+ねこ	Gato
+にわとり	Galinha
+からす	Corvo
+おしっこ	Fazer Xixi
+色仕掛け	Sedução
+失敬	Surrupiar
+威嚇	Ameaçar
+かみつく	Morder
+声援	Torcer
+傷の手当て	Tratar Ferida
+新しい刀	Espada Nova
+差し入れ	Mimo
+マグロぶん回し	Girar Atum
+めぐんでやる	Dar Esmola
+猫パンチ	Soco de Gato
+とってくる	Buscar
+ここ掘れ	Cave Aqui
+金運	Sorte no Dinheiro
+値切り	Pechinchar
+交霊	Mediunidade
+渡世代理	Serviço no Lugar
+体の気づかい	Cuidar do Corpo
+刀の気づかい	Cuidar da Espada
+おつかい	Recados
+蘇生	Reviver
+助言	Conselho
+説得	Convencer
+金庫番	Cofre
+道具番	Itens
+箪笥番	Cuidar do Armário
+装飾番	Cuidar dos Enfeites
+ぶっこわす	Quebrar Tudo
+部品番	Cuidar das Peças
+実況	Narrar
+侍批評	Crítica Samurai
+歌作り	Fazer Música
+まねっこ	Imitar
+目線	Olhar
+あみだす	Inventar
+持ち運ぶ	Carregar
+けとばす	Chutar
+死んだふり	Fingir de Morto
+なぞなぞ	Charada
+反抗期	Rebeldia
+だじゃれ	Trocadilho
+お手	Dá a Pata
+動物と話す	Falar c/ Bichos
+自然治癒	Cura Natural
+つっつく	Bicar
+頭部2	Cabeça 2
+頭部3	Cabeça 3
+寸法	Tamanho
+連動部位	Parte do Corpo
+初期化	Padrão
+開始	Começar
+獲得順	Por Aquisição
+重量順	Por Peso
+部位順	Por Parte
+同類順	Por Tipo
+納刀	Embainhar
+初期部位	Partes Padrão
+▲編集終了	▲ Terminar Edição
+▼完了	▼ Concluir
+万能	Coringa
+君と	Com você
+この刀は、既に鑑定結果が\n反映されています	Esta espada já teve\na avaliação aplicada
+削除	Apagar
+微調整	Ajuste Fino
+ちょんまげ１	Chonmage 1
+ちょんまげ２	Chonmage 2
+キャラクタ回転	Girar Personagem
+ズーム	Zoom
+カメラ切り替え	Trocar Câmera
+編集モード切り替え	Trocar Modo de Edição
+数値	Valor
+破棄	Descartar
+座標編集	Editar Posição
+角度編集	Editar Ângulo
+寸法編集	Editar Tamanho
+⑧押しながら	Segurando ⑧
+方向キー	Direcionais
+EN:⑤ / ⑥	⑤ / ⑥
+EN:X	X
+EN:Y	Y
+EN:Z	Z
+-通常カメラ-	-Câmera Normal-
+-正面カメラ-	-Câmera Frontal-
+-背面カメラ-	-Câmera Traseira-
+-上面カメラ-	-Câmera de Cima-
+-右側面カメラ-	-Câmera Direita-
+-左側面カメラ-	-Câmera Esquerda-
+依頼人	Cliente
+目的地	Destino
+目的	Objetivo
+注意	Atenção
+タイトル画面へ戻ります\nよろしいですか？	Voltar à tela de título.\nTem certeza?
+設定を破棄し、ゲーム開始画面へ戻ります\nよろしいですか？	Descartar as configurações e voltar à tela inicial.\nTem certeza?
+これまでのゲームをセーブしますか？	Salvar o jogo até aqui?
+これまでのデータは破棄され、タイトル画面に戻ります。	Os dados até aqui serão descartados e você volta à tela de título.
+セーブしていないデータは破棄され、ゲームを終了します。	Os dados não salvos serão descartados e o jogo será encerrado.
+「刀を捨てしもの」	"Quem Largou a Espada"
+「小さな光」	"Uma Pequena Luz"
+「仕官への道」	"O Caminho Pro Serviço"
+「日々の糧」	"O Pão de Cada Dia"
+「仲間」	"Companheiros"
+「謎の男」	"O Homem Misterioso"
+「土とともに」	"Junto com a Terra"
+「信之助の秘密」	"O Segredo de Shinnosuke"
+待て！　敵が来ている！	Espere! Vem inimigo aí!
+渡世を達成するまでは\n自分の足で移動しよう	Até cumprir o serviço,\nvá com as próprias pernas
+「理想」	"Ideal"
+「復讐に燃えて」	"Ardendo de Vingança"
+「炊煙」	"Fumaça do Fogão"
+それどころではない	Não é hora pra isso
+自分で道を切り開け！	Abra o seu próprio caminho!
+「搾取するもの」	"Os Exploradores"
+「愛憎」	"Amor e Ódio"
+%sを見切った！	Leu o golpe [%s]!
+ポーズ中	PAUSADO
+「犬猿」	"Cão e Gato"
+「支配するもの」	"Os Que Dominam"
+「対立」	"Confronto"
+「口論」	"Bate-Boca"
+「怪しい影」	"A Sombra Suspeita"
+「稽古」	"Treino"
+ある武家の娘が、嫁に出る際に父に持たされた小刀身。大きな愛情が詰まっている……が、娘はそれが疎ましいらしい。	Lâmina curta que o pai deu à filha de uma família guerreira quando ela se casou. Cheia de amor... mas a filha parece achá-la um estorvo.
+「漏洩」	"Vazamento"
+「仕事」	"Trabalho"
+ある武家の娘が、嫁に出る際に母に持たされた鍔。大きな母性が詰まっている……が、娘はそれが煩わしいらしい。	Guarda que a mãe deu à filha de uma família guerreira quando ela se casou. Cheia de amor materno... mas a filha parece achá-la um saco.
+「魔酔」	"Embriaguez Diabólica"
+「襲撃」	"Ataque"
+「夕暮れて」	"Ao Anoitecer"
+「証拠」	"Prova"
+「蘭姫との密約」	"O Pacto Secreto com Araragi"
+「現実」	"Realidade"
+「いつせの過去」	"O Passado de Itsuse"
+「奇襲」	"Ataque Surpresa"
+「襲来」	"Invasão"
+「頑迷」	"Teimosia"
+「血路」	"Rota de Fuga"
+「信之助の復讐」	"A Vingança de Shinnosuke"
+ある武家の娘が、嫁に出る際に祖父に持たされた小柄。大きな包容力が詰まっている……が、娘はそれが億劫らしい。	Cabo curto que o avô deu à neta de uma família guerreira quando ela se casou. Cheio de ternura... mas a neta parece achá-lo um peso.
+「死して屍拾うものなし」	"Ninguém Recolhe o Corpo"
+「捨て身」	"Sem Nada a Perder"
+「どうしようもない」	"Sem Saída"
+「殲滅」	"Extermínio"
+「暗殺者」	"O Assassino"
+「叱咤」	"Bronca"
+「おせいの願い」	"O Desejo de Osei"
+「偽りの名乗り」	"Nome Falso"
+「血脈絶つべし」	"Acabar com a Linhagem"
+「窮鼠」	"Rato Encurralado"
+渡世の目的を達成した！	Cumpriu o objetivo do serviço!
+「遺児を処刑せよ」	"Executem o Órfão"
+「信之助を救え」	"Salvem Shinnosuke"
+ある武家の娘が、嫁に出る際に兄に持たされた柄頭。大きな期待が詰まっている……が、娘はそれが腹立たしいらしい。	Pomo que o irmão deu à filha de uma família guerreira quando ela se casou. Cheio de expectativa... mas a moça parece achá-lo irritante.
+「刺客」	"O Matador"
+渡世の制限時間が過ぎた……	O tempo do serviço acabou...
+渡世から逃げ出した……	Você fugiu do serviço...
+「決着」	"Acerto de Contas"
+「崇拝」	"Adoração"
+「短兵急」	"De Supetão"
+標的人物を殺さなかった……	Você não matou o alvo...
+目標物を紛失した……	Você perdeu o objeto...
+渡世は失敗に終わった……	O serviço fracassou...
+真の侍として恥ずべき行為が行われた為、     \n中断データが消失しました。     \n他のデータで続きからプレイするか、最初からプレイを     \n開始して下さい。	Por ter feito algo vergonhoso para um verdadeiro samurai,     \nos dados de interrupção foram apagados.     \nContinue com outros dados ou comece     \ndo início.
+クラシックモードでは、主人公が死んでしまうと     \n所持金、帯刀、道具が失われ、オートセーブされます。     \nまた、正規の中断手順を踏まずプレイ中に電源を切ると     \n死んだときと同じ処理が施されます。     \nそれでもゲームを開始しますか？	No Modo Clássico, se o herói morrer,     \nperde dinheiro, espadas e itens, e o jogo salva sozinho.     \nAlém disso, se desligar durante o jogo sem interromper     \ndo jeito certo, acontece o mesmo que na morte.     \nQuer começar mesmo assim?
+データを保存して\nゲームを中断しますか？	Salvar os dados e\ninterromper o jogo?
+タイトル画面で「続きから」を\n選択すると、ゲームを再開できます。	Escolhendo "Continuar" na tela de título,\nvocê retoma o jogo.
+←/→切り替え	←/→ Trocar
+データを保存してゲームを中断しますか？	Salvar os dados e interromper o jogo?
+データを保存しています。 電源を切らないで下さい。	Salvando os dados. Não desligue o aparelho.
+編集終了	Terminar Edição
+編集中の設定を全て初期化しますか？	Restaurar todas as configurações em edição?
+刀を上方に掲げる構え。\n振り下ろすように繰り出す技が多い。	Postura com a espada erguida.\nTem muitas técnicas que descem de cima.
+■　白刃取り演舞結果　■	■ Resultado do Shirahadori ■
+総回数	Tentativas
+成功回数	Acertos
+報酬額	Recompensa
+「いつせと練習」	"Treinando com Itsuse"
+「主膳の扉開く」	"A Porta de Shuzen Se Abre"
+いっぱい遊んでくれてありがとう。もう、おまけは増えない\nけど、スタッフ一同、お礼を申し上げるでござる。	Obrigado por brincar tanto com a gente. Não tem mais extras\npra liberar, mas toda a equipe agradece de coração, vossa mercê.
+全技「ふっとび」属性	Técnicas: "Lançar Longe"
+全技「浮かし」属性	Técnicas: todas "Levantar"
+透明人間　	Homem Invisível
+超能力	Superpoder
+■ マグロ解体結果 ■	■ Resultado do Atum ■
+解体時間	Tempo
+これ以上装備できません。	Não dá pra equipar mais.
+EN:kg	kg
+残り	Faltam
+%sへ移動しますか？	Ir para [%s]?
+⑥押入れ	⑥ Armário
+⑤箪笥	⑤ Espadas
+⑥箪笥	⑥ Espadas
+⑤布団	⑤ Futon
+秒	s
+個	
+突	Estocada
+本	
+モテ	Charme
+番	Nº
+⑥/⑤回転	⑥/⑤ Girar
+主人公設定に頭部が追加されました。	Novas cabeças adicionadas à criação do personagem.
+装飾品「ねこしっぽ」を取得しました。	Acessório "Rabo de Gato" conseguido.
+装飾品「アフロ」を取得しました。	Acessório "Black Power" conseguido.
+装飾品「リーゼント」を取得しました。	Acessório "Topete" conseguido.
+装飾品「悪魔の角」を取得しました。	Acessório "Chifres de Demônio" conseguido.
+装飾品「悪魔の羽」を取得しました。	Acessório "Asas de Demônio" conseguido.
+装飾品「悪魔のしっぽ」を取得しました。	Acessório "Rabo de Demônio" conseguido.
+装飾品「天使の翼」を取得しました。	Acessório "Asas de Anjo" conseguido.
+装飾品「天使の輪」を取得しました。	Acessório "Auréola de Anjo" conseguido.
+装飾品「未来メガネ」を取得しました。	Acessório "Óculos do Futuro" conseguido.
+装飾品「無表情な面」を取得しました。	Acessório "Máscara Inexpressiva" conseguido.
+装飾品「美白鳥」を取得しました。	Acessório "Cisne Branco" conseguido.
+装飾品「バレリーナ帽」を取得しました。	Acessório "Chapéu de Bailarina" conseguido.
+装飾品「マムルの腰飾り」を取得しました。	Acessório "Enfeite de Mamuru" conseguido.
+装飾品「白い鷲」を取得しました。	Acessório "Falcão Branco" conseguido.
+装飾品「ピアス」を取得しました。	Acessório "Brincos" conseguido.
+装飾品「どこかの看板」を取得しました。	Acessório "Placa de Algum Lugar" conseguido.
+装飾品「猫手・右」を取得しました。	Acessório "Pata de Gato (dir.)" conseguido.
+帯刀画面で二刀流が設定できるようになりました。	Agora dá pra usar duas espadas na tela de armas.
+難易度に「むずかしい」が追加されました。	A dificuldade "Difícil" foi adicionada.
+難易度に「一撃死」が追加されました。	A dificuldade "Morte Instantânea" foi adicionada.
+クラシックモードが追加されました。	O Modo Clássico foi adicionado.
+容姿設定に「人物変更」が追加されました。峰打ちで倒した人物が選択できます。	"Trocar Personagem" na aparência: dá pra escolher quem você venceu com as costas da lâmina.
+設定画面の表示設定内に「血色」が追加されました。	"Cor do Sangue" foi adicionada às opções de exibição.
+設定画面の表示設定内に「モノクローム」が追加されました。	"Monocromático" foi adicionado às opções de exibição.
+設定画面の表示設定内に「フィルムノイズ」が追加されました。	"Ruído de Filme" foi adicionado às opções de exibição.
+設定画面に「配役設定」が追加されました。	"Papéis" foi adicionado às opções.
+自宅の「刀箪笥」が１つ追加されました。	Um "Armário de Espadas" foi adicionado à sua casa.
+スタッフメッセージ	Mensagem da Equipe
+[%s]をいくつ捨てますか？	Quantos [%s] jogar fora?
+[%s]を%d個捨てます。	Jogar fora %d [%s].
+「%s」が店主との\n値切り交渉に成功しました	"%s" conseguiu\npechinchar com o dono da loja
+なし	Nenhum
+クリア	Zerado
+死亡	Morte
+「もっこ棒を届けろ」\n\n左スティックと右スティックを使って移動します。\n左スティック↑＋右スティック↑ 前進進\n左スティック↓＋右スティック↓ 後進進\n\n制限時間内に、目的地に着けば成功です。	"Entregue o bastão de carga"\n\nUse o direcional esquerdo e o direito pra andar.\nEsquerdo ↑ + direito ↑: andar pra frente\nEsquerdo ↓ + direito ↓: andar pra trás\n\nChegue ao destino dentro do tempo e você vence.
+「白刃取り演舞」\n\n伴侶の掛け声に合わせて、タイミング良く\n左スティックと右スティックを内側へ倒します。\n\n見事タイミングが合うと成功。お金がもらえます。\n失敗するとダメージを受けてしまいます。\n体力が０になるとゲームオーバーです。\n５回のチャレンジが終わると終了します。	"Shirahadori"\n\nNo ritmo do grito da sua companhia, na hora certa,\nempurre os direcionais esquerdo e direito pra dentro.\n\nAcertando a hora, você vence e ganha dinheiro.\nErrando, você leva dano.\nSe a vida chegar a 0, é fim de jogo.\nAcaba depois de 5 tentativas.
+連	
+もちつき	Mochitsuki
+白刃取り演舞	Shirahadori
+荷物、遅いねぇ	A mercadoria tá demorando, hein
+待ってたよぉ\nありがとさん	Tava esperando\nObrigadão
+EN:... ... ...	... ... ...
+はいっ！	Hai!
+ほっ！	Ho!
+ぎゃー！	Gyaa!
+ハッ！	Ha!
+お見事！	Muito bem!
+EN:km	km
+途中放棄\n\n「もっこ棒を届けろ」を終了しますか？	Desistir\n\nEncerrar o "Entregue o bastão de carga"?
+日	
+金庫には、これ以上のお金は入りません。	Não cabe mais dinheiro no cofre.
+財布には、これ以上のお金は入りません。	Não cabe mais dinheiro na carteira.
+左スティック	Direcional Esquerdo
+右スティック	Direcional Direito
+道場に通う者に与えられる木刀。数多く造られてはいるが、どれも丁寧な仕上げが施されている。	Espada de madeira dada a quem frequenta o dojo. Foram feitas muitas, mas todas com acabamento caprichado.
+侍の心を極めた者のみが持つ事を許された木刀。造られてから既に三百年経つが、手にした者は未だ三人にも満たないという。	Espada de madeira que só quem domina o coração do samurai pode carregar. Feita há trezentos anos, dizem que menos de três pessoas a empunharam até hoje.
+蘭姫が持つ懐刀。本来ならば、手に入れることなど出来ぬ逸品。	Punhal da Princesa Araragi. Peça rara que normalmente não dá pra conseguir.
+桜井家の遺児である事を証明する懐刀。本来ならば、手に入れることなど出来ぬ逸品。	Punhal que prova ser o herdeiro órfão dos Sakurai. Peça rara que normalmente não dá pra conseguir.
+折れた枝。侍を志す者なら、誰でも一度は振るった事があるであろう一品。	Galho quebrado. Todo aspirante a samurai já brandiu um destes pelo menos uma vez.
+マグロ。思いのほか瞳が愛くるしいのが特徴。	Atum. Tem olhinhos surpreendentemente fofos.
+刀のレベルが上がった	A espada subiu de nível
+「野菜斬り」\n\n投げてくる野菜を、すかさず攻撃して斬って下さい。\n\n野菜でないものを斬ってしまうと\n硬度がダウンしてしまいます。\n野菜でないものに当たるとダメージを受けてしまうので\n左スティックを左か右に入力して回避しましょう。\n\n体力が０になると、ゲームオーバーです。	"Cortar Verduras"\n\nCorte as verduras que forem jogadas em você, rapidinho.\n\nSe cortar algo que não é verdura,\na dureza da espada cai.\nSe for atingido por algo que não é verdura, leva dano,\nentão desvie com o direcional esquerdo pra esquerda ou direita.\n\nSe a vida chegar a 0, é fim de jogo.
+「マグロ解体」\n\n吊されたマグロを刀で斬ってさばきます。\n左右順序よく解体していきましょう。\n\n終了する速さによって報酬額が変わります。	"Cortar o Atum"\n\nCorte e limpe o atum pendurado com a espada.\nVá cortando direitinho, lado esquerdo e direito.\n\nA recompensa muda conforme a rapidez.
+「鐘突き」\n\n左スティックと▼を使用します。\n\n左スティックを左右に入力すると、画面下のゲージが増減します。\nゲージの動きに合わせて左スティックを入力すると、ゲージの\n振り幅が大きくなっていきます。\n▼を押すと鐘を突きます。カーソルが一番左側になった時が\n鐘突きのチャンスです。\n\nいい音を鳴らすと観衆が増え、報酬額も上がります。	"Tocar o Sino"\n\nUse o direcional esquerdo e ▼.\n\nMovendo o direcional esquerdo pros lados, a barra embaixo aumenta e diminui.\nMovendo no ritmo da barra,\no balanço fica maior.\nAperte ▼ pra tocar o sino. A hora certa é quando\no cursor chega no canto esquerdo.\n\nUm som bonito junta mais gente e aumenta a recompensa.
+途中放棄\n\n「野菜切り」を終了しますか？	Desistir\n\nEncerrar o "Cortar Verduras"?
+途中放棄\n\n「マグロをさばき、解体せよ」を終了しますか？	Desistir\n\nEncerrar o "Cortar o Atum"?
+途中放棄\n\n「鐘つき」を終了しますか？	Desistir\n\nEncerrar o "Tocar o Sino"?
+朽葉ヶ原	Kuchihagahara
+高種村	Aldeia Takatane
+実利城	Castelo Minori
+天奈城	Castelo Amana
+御幹町	Cidade Omiki
+関所	Posto de Controle
+街道	Estrada
+天奈を去る	Deixar Amana
+野菜切り	Cortar Verduras
+マグロをさばき、解体せよ	Cortar o Atum
+鐘つき	Tocar o Sino
+成功本数：	Acertos:
+■ 野菜切り結果 ■	■ Verduras ■
+総本数	Total
+成功本数	Cortadas
+ぶつかった回数	Trombadas
+保存しています。本体の電源を切らないでください。	Salvando. Não desligue o aparelho.
+保存中…	Salvando...
+名前入力を中止し、主人公設定画面に戻ります\nよろしいですか？	Cancelar o nome e voltar à tela do personagem.\nTem certeza?
+名前入力を完了します\nよろしいですか？	Concluir o nome.\nTem certeza?
+名無し侍	Sem Nome
+配役設定	Escolher Papéis
+カメラ自動回避	Câmera Desvia Sozinha
+カメラ高さ修正	Corrigir Altura da Câmera
+刀箪笥に空きが無い為、\nこれ以上購入する事は出来ません	O Armário de Espadas está cheio,\nnão dá pra comprar mais
+最後の一本を\n売ることは出来ません	Não dá pra vender\na última espada
+保存に失敗しました。\n選択したデバイスの空き容量が足りません。\n別の場所を選択しますか？	Falha ao salvar.\nNão há espaço livre no dispositivo escolhido.\nQuer escolher outro lugar?
+サインインしていないため\r\nセーブデータ、システムデータ、実績は保存できません。\n\n途中でサインインした場合\nそれまでの情報はリセットされタイトル画面に戻ります。	Você não está conectado, então\nnão dá pra salvar dados, dados do sistema e conquistas.\n\nSe conectar no meio do jogo,\ntudo até ali é zerado e você volta à tela de título.
+保存できるデバイスが見つかりません。\r\nセーブデータ、システムデータ、実績を保存するために、\r\nHDDやメモリーユニットを接続してください。	Nenhum dispositivo de armazenamento encontrado.\nPara salvar dados, dados do sistema e conquistas,\nconecte um HD ou uma unidade de memória.
+この刀はこれ以上\n購入する事は出来ません	Não dá pra comprar\nmais desta espada
+一定時間しのげ	Aguente um tempo
+敵を全滅せよ	Acabe com todos os inimigos
+空き容量が足りません。	Espaço livre insuficiente.
+%d文獲得	Ganhou %d mon
+挑戦　６回目	6ª tentativa
+残り時間	Tempo Restante
+マグロ	Atum
+「斥候」	"Reconhecimento"
+「走狗」	"Cão de Guarda"
+「妖華」	"Flor Sinistra"
+「因縁」	"Destino"
+「大切な場所」	"Um Lugar Importante"
+戦闘ターゲット	Alvo de Combate
+画面標示物	Interface
+振動機能	Vibração
+よしっ	Isso!
+獲得条件：	Como conseguir:
+頭部4	Cabeça 4
+頭部5	Cabeça 5
+頭部6	Cabeça 6
+頭部7	Cabeça 7
+服装1	Roupa 1
+服装2	Roupa 2
+服装3	Roupa 3
+服装4	Roupa 4
+服装5	Roupa 5
+服装6	Roupa 6
+服装7	Roupa 7
+服装8	Roupa 8
+服装9	Roupa 9
+服装10	Roupa 10
+服装11	Roupa 11
+服装12	Roupa 12
+服装13	Roupa 13
+服装14	Roupa 14
+服装15	Roupa 15
+服装16	Roupa 16
+服装17	Roupa 17
+なかなかいいぞ	Tá ficando bom
+ふむ、良い具合だな	Hum, tá no ponto
+よ-しよし、いい子だ	Isso, isso, bom menino
+よし、できた	Pronto, ficou
+いい感じだ	Tá bonito
+まあまあだな	Tá razoável
+来たぞ！これは来た！	Veio! Agora veio!
+さすが俺！いい鍛治！	Eu sou demais! Que forja!
+おい！今の見たか！	Ei! Viu isso?
+我ながら天晴れな腕だ！	Que mão esplêndida, modéstia à parte!
+鍛治ってのは、こうでなくっちゃな！	Forja de ferreiro tem que ser assim!
+どうだどうだ、文句はあるまい	E aí, e aí, não tem do que reclamar
+これを待ってたんだろ？	Era isso que você esperava, né?
+まぁ、こんなもんだろう	Bem, é isso aí
+可も無く、不可も無く	Nem bom nem ruim
+悪くは無い、か	Não tá ruim, né
+準備運動は終わりだ	Acabou o aquecimento
+我ながら、普通だな	Normal, modéstia à parte
+まぁ、良いと言えば良いか	Bem, se for pra dizer que tá bom, tá
+ま、良いだろこれで	Bem, assim tá bom
+あ……	Ah...
+お前がじろじろ見てるからだ	É porque você fica me encarando
+ちっ……	Tsc...
+やっちまったな……	Fiz merda...
+まぁ、これくらい気にするな	Bem, não liga pra isso
+馬鹿野郎！失敗したじゃねーか！	Idiota! Me fez errar!
+あ～あ……	Aaah...
+いいから、黙って見ていろ！	Fica quieto e olha!
+すまん……手がすべった……	Foi mal... a mão escorregou...
+こりゃ、もう駄目かもな	Essa aqui talvez já era
+そもそもこの刀が貧弱だからな	A culpa é desta espada, que é fraca
+ははは！	Hahaha!
+おまえのせいだぞ！俺は知らん！	A culpa é sua! Eu não tenho nada com isso!
+本当にすまん	Foi mal mesmo
+よし、完成だ	Pronto, terminou
+ほら、出来たぞ	Olha, ficou pronta
+できたぜ	Pronto
+いっちょうあがり	Saindo uma!
+待たせたな	Desculpa a demora
+ふう～、満足のいく仕上がりだ	Ufa, um acabamento que me satisfaz
+実に、すがすがしい気分だ	Que sensação boa, mesmo
+おっと、また本気を出しちまったぜ……	Opa, fiz a sério de novo...
+おっと納刀するんじゃねえ。鞘のほうが斬れちまうぞ	Opa, não embainha não. Vai acabar cortando a bainha
+こいつが俺の実力だ	Esse é o meu talento
+いらんのなら、もらうぞ	Se não quiser, eu fico
+たまには、こんな日もある	Às vezes tem dia assim
+忘れるな。人は失敗を繰り返して成長するんだ	Não esquece: a gente cresce errando de novo e de novo
+まぁ、お前なら大丈夫だろ。気にするな	Bem, você vai ficar bem. Não liga
+おまえが口を出すから！	É porque você fica dando palpite!
+野菜は切れるから	Verdura ela corta
+人生、刀だけじゃないぞ	A vida não é só espada
+あれだ。弘法、筆を選ばず	Artista bom não culpa o pincel
+あまり俺の力を過信するな	Não confia demais no meu talento
+心から済まないと思っている……	Sinto muito, de coração...
+なかなか良いですね	Está ficando bom
+良い具合です	Está no ponto
+程よい具合、ですね	Está na medida, não é
+よし、できました	Pronto, ficou
+良い感じ、ですね	Está bonito, não é
+まあまあ、じゃないでしょうか	Razoável, não acha?
+来ました、来ました！	Veio, veio!
+これは素晴らしい出来です！	Que resultado maravilhoso!
+完璧っ！	Perfeito!
+これ程完璧な鍛冶も無いでしょう！	Não existe forja mais perfeita que esta!
+最高の仕上がりです	Um acabamento excelente
+これ程までに上手くいくとは	Não imaginei que fosse dar tão certo
+これを待っていたんでしょう？	Era isso que esperava, não era?
+こんなものですかね	Seria isso?
+これぐらいが、あなたには丁度良い	Isto aqui é bem o ideal pro senhor
+なんだか、普通ですねぇ	Ficou meio comum, não é
+まぁ、良いと言えば良いでしょう	Bem, se for pra dizer que está bom, está
+まぁ、良しとしましょう	Bem, vamos considerar bom
+はい、出来ましたっと	Pronto, ficou, e tal
+良いですよね、これで	Está bom assim, não está
+あれ……	Ué...
+まぁまぁ……	Bem, bem...
+こ、このっ……	S-seu...
+百回やれば一回ぐらいは失敗しますよ	Em cem vezes, uma dá errado mesmo
+もうちょっとだったんですけどねぇ	Faltou pouquinho, viu
+これでもまだ良い方だと思いますよ	Acho que ainda está entre os melhores
+危ない所、でした	Foi por pouco
+いいから、黙って見ていなさい！	Fique quieto e olhe!
+なんだかなぁ、もう……	Puxa, que coisa...
+多分これ、刀が悪いんでしょうね	A culpa deve ser desta espada
+私に預けたあなたも悪い	A culpa também é sua, que deixou comigo
+…くそっ！	...Merda!
+折れては無いから、良いでしょう	Não quebrou, então está bom
+本当に、何て言ったらいいか……	Sinceramente, nem sei o que dizer...
+よし、完成です	Pronto, terminou
+出来ました	Ficou pronta
+良い、出来栄えだと思います	Acho que o resultado ficou bom
+可も無く不可も無く、と言った所でしょうか	Nem bom nem ruim, digamos assim
+どうも、お待たせしました	Obrigado pela espera
+来ましたね、これは！	Veio, agora veio!
+おっと、鞘を斬らない様に気をつけてくださいよ！	Opa, cuidado pra não cortar a bainha!
+これこそ、至高の鍛冶！	Esta, sim, é a forja suprema!
+ははは、私に不可能はありません！	Hahaha, nada é impossível pra mim!
+どうです、凄いでしょう！	Que tal, incrível, não?
+私は、買い取りませんよ	Eu não compro isso, viu
+大切なのは心です	O que importa é o coração
+まぁ、大体は思った通りにいきました	Bem, saiu mais ou menos como eu pensava
+あなたがじろじろ見てなければ……	Se o senhor não ficasse me encarando...
+そういえば私、腕を怪我してたんです	Aliás, eu estava com o braço machucado
+全力は……出しました	Dei... o meu máximo
+わざとじゃないんです	Não foi de propósito
+私が責められる道理は無い	Não tem por que me culparem
+私だって泣きたい時ぐらいある	Até eu tenho vontade de chorar às vezes
+兄に任せるよりは、マシだと思います	Ainda é melhor que deixar com o meu irmão
+冷刀	Fria
+只之	Comum
+購入した装飾品は\n自宅へと送られました	O acessório comprado\nfoi enviado pra sua casa
+刀箪笥は\n自宅へと送られました	O Armário de Espadas\nfoi enviado pra sua casa
+刀箪笥はこれ以上\n購入する事は出来ません	Não dá pra comprar\nmais Armários de Espadas
+■　もちつき結果　■	■ Mochitsuki ■
+失敗回数	Erros
+できあがり	Pronto
+装飾品「猫手・左」を取得しました。	Acessório "Pata de Gato (esq.)" conseguido.
+食べれない	Intragável
+おいしくなさそう	Não parece gostoso
+ふつう	Normal
+おいしそう	Parece gostoso
+とってもおいしそう	Parece muito gostoso
+全技「ふっとび」属性が設定できるようになりました。	Agora dá pra dar o atributo "Lançar Longe" a todas as técnicas.
+全技「浮かし」属性が設定できるようになりました。	Agora dá pra dar o atributo "Levantar" a todas as técnicas.
+透明人間が設定できるようになりました。	Agora dá pra ativar o Homem Invisível.
+超能力が設定できるようになりました。	Agora dá pra ativar o Superpoder.
+さすがは%s	Como esperado de %s
+このままでは……	Desse jeito...
+EN:Way of the Samurai 3	Way of the Samurai 3
+EN:/dev_bdvd/PS3_GAME/USRDIR/Common	/dev_bdvd/PS3_GAME/USRDIR/Common
+EN:/dev_bdvd/PS3_GAME/USRDIR/JP	/dev_bdvd/PS3_GAME/USRDIR/JP
+髪	Cabelo
+ちょんまげ１：	Chonmage 1:
+ちょんまげ２：	Chonmage 2:
+ちょんまげ３：	Chonmage 3:
+髪ゆれ：	Balanço do Cabelo:
+ゆらす	Balançar
+ゆらさない	Não balançar
+この刀パーツはこれ以上\n購入する事は出来ません	Não dá pra comprar\nmais desta peça
+刀パーツをこれ以上\n購入する事は出来ません	Não dá pra comprar\nmais peças
+購入した武器は\n刀箪笥へと送られました	A arma comprada foi enviada\npro Armário de Espadas
+技設定完了	Concluir Técnicas
+技を全て自動で設定します。\nよろしいですか？	Escolher as técnicas automaticamente.\nTem certeza?
+技ポイントが足りません。	Pontos de técnica insuficientes.
+▼布団	▼ Futon
+▼箪笥	▼ Espadas
+▼押入れ	▼ Armário
+「主人公」	"Perfil"
+「伴侶」	"Companhia"
+「覚えた技」	"Técnicas Aprendidas"
+「見切った技」	"Técnicas Lidas"
+「渡世状況」	"Serviços"
+「出来事」	"Eventos"
+「刀」	"Espadas"
+「道具」	"Itens"
+「重要物品」	"Itens Importantes"
+「部品」	"Peças"
+「周辺地図」	"Mapa Local"
+「全体地図」	"Mapa Geral"
+「各種設定」	"Configurações"
+刀を正面に構える。\n最も基本的な構えであり、偏りが無い。	Espada empunhada à frente.\nA postura mais básica, sem pender pra lado nenhum.
+やや身をかがめ、刀を下に構える。\n変則的な技も多く、それによって相手を翻弄する。	Corpo um pouco agachado, espada pra baixo.\nTem muitas técnicas irregulares que confundem o inimigo.
+刀を、やや横方向の下段に構える。\n移動と攻撃が一体となった、流れるような斬撃が特徴。	Espada baixa, um pouco de lado.\nGolpes fluidos, com movimento e ataque numa coisa só.
+刀を片手で構える。\nその身軽さによって、素早く、手数の多い攻撃を仕掛ける事が出来る。	Espada numa mão só.\nCom essa leveza, dá pra atacar rápido e muitas vezes.
+刀を鞘に納めたままに構える。\n目にも留まらぬ抜刀術で相手を斬り伏せる。	Espada guardada na bainha.\nDerruba o inimigo com um saque rápido demais pros olhos.
+刀を逆手に持ち、正面に構える。\n隠密の者が使う技を駆使する。	Espada invertida na mão, empunhada à frente.\nUsa as técnicas dos espiões.
+槍を正面に向けて構える。\nその間合いの広さこそが最大の武器となる。	Lança apontada pra frente.\nO alcance é a maior arma dela.
+ひとつも技を覚えていないので設定できません	Não dá pra escolher porque você não aprendeu nenhuma técnica
+⑩初期状態	⑩ Padrão
+道具の効果がきれた	O efeito do item acabou
+これ以上部品を持つことはできない	Não dá pra carregar mais peças
+新しいデータ	Novos Dados
+読み込み中……	Carregando...
+EN:...	...
+共有	Dividir
+投げる	Arremessar
+[%s]を投げます。	Arremessar [%s].
+最後の一本を投げることはできません。	Não dá pra arremessar a última arma.
+セーブデータ	Dados Salvos
+謎の忍	Ninja Misterioso
+堂島（兄）	Dojima (Mais Velho)
+堂島（弟）	Dojima (Mais Novo)
+お貞	Osada
+かすみ	Kasumi
+ドナ	Dona
+足軽１	Ashigaru 1
+足軽２	Ashigaru 2
+足軽３	Ashigaru 3
+足軽４	Ashigaru 4
+足軽５	Ashigaru 5
+足軽６	Ashigaru 6
+足軽７	Ashigaru 7
+足軽（陣笠）１	Ashigaru (Jingasa) 1
+足軽（陣笠）２	Ashigaru (Jingasa) 2
+足軽（陣笠）３	Ashigaru (Jingasa) 3
+足軽（陣笠）４	Ashigaru (Jingasa) 4
+足軽（陣笠）５	Ashigaru (Jingasa) 5
+足軽（陣笠）６	Ashigaru (Jingasa) 6
+足軽（赤）	Ashigaru (Vermelho)
+鎧武者１	Guerreiro Blindado 1
+鎧武者２	Guerreiro Blindado 2
+鎧武者３	Guerreiro Blindado 3
+鎧武者４	Guerreiro Blindado 4
+鎧武者５	Guerreiro Blindado 5
+鎧武者６	Guerreiro Blindado 6
+鎧武者７	Guerreiro Blindado 7
+鎧武者（陣笠）１	Guerreiro Blindado (Jingasa) 1
+鎧武者（陣笠）２	Guerreiro Blindado (Jingasa) 2
+鎧武者（陣笠）３	Guerreiro Blindado (Jingasa) 3
+鎧武者（陣笠）４	Guerreiro Blindado (Jingasa) 4
+鎧武者（陣笠）５	Guerreiro Blindado (Jingasa) 5
+鎧武者（陣笠）６	Guerreiro Blindado (Jingasa) 6
+家臣（緑）１	Vassalo (Verde) 1
+家臣（緑）２	Vassalo (Verde) 2
+家臣（緑）３	Vassalo (Verde) 3
+家臣（緑）４	Vassalo (Verde) 4
+家臣（緑）５	Vassalo (Verde) 5
+家臣（緑）６	Vassalo (Verde) 6
+家臣（紫）１	Vassalo (Roxo) 1
+家臣（紫）２	Vassalo (Roxo) 2
+家臣（紫）３	Vassalo (Roxo) 3
+家臣（紫）４	Vassalo (Roxo) 4
+家臣（紫）５	Vassalo (Roxo) 5
+家臣（紫）６	Vassalo (Roxo) 6
+野武士１	Nobushi 1
+野武士２	Nobushi 2
+野武士３	Nobushi 3
+野武士４	Nobushi 4
+野武士５	Nobushi 5
+野武士６	Nobushi 6
+野武士７	Nobushi 7
+野武士８	Nobushi 8
+野武士９	Nobushi 9
+野武士１０	Nobushi 10
+野武士１１	Nobushi 11
+野武士１２	Nobushi 12
+巨漢（はっぷり）	Grandalhão (Máscara)
+浪人１	Ronin 1
+浪人２	Ronin 2
+浪人３	Ronin 3
+浪人４	Ronin 4
+浪人５	Ronin 5
+浪人６	Ronin 6
+村人（若者）１	Aldeão (Jovem) 1
+村人（若者）２	Aldeão (Jovem) 2
+村人（若者）３	Aldeão (Jovem) 3
+村人（若者）４	Aldeão (Jovem) 4
+村人（若者）５	Aldeão (Jovem) 5
+村人（若者）６	Aldeão (Jovem) 6
+村人（若者）７	Aldeão (Jovem) 7
+村人（若者）８	Aldeão (Jovem) 8
+村人（年輩）１	Aldeão (Idoso) 1
+村人（年輩）２	Aldeão (Idoso) 2
+村娘１	Moça da Aldeia 1
+村娘２	Moça da Aldeia 2
+村娘３	Moça da Aldeia 3
+村娘４	Moça da Aldeia 4
+村娘５	Moça da Aldeia 5
+村娘６	Moça da Aldeia 6
+村娘（かづら巻）１	Moça da Aldeia (Lenço) 1
+村娘（かづら巻）２	Moça da Aldeia (Lenço) 2
+おばちゃん１	Senhora 1
+おばちゃん２	Senhora 2
+おばちゃん３	Senhora 3
+おばちゃん４	Senhora 4
+おばちゃん５	Senhora 5
+おばちゃん６	Senhora 6
+おばちゃん（帽子）１	Senhora (Chapéu) 1
+おばちゃん（帽子）２	Senhora (Chapéu) 2
+おばちゃん（帽子）３	Senhora (Chapéu) 3
+おばちゃん（帽子）４	Senhora (Chapéu) 4
+おばちゃん（帽子）５	Senhora (Chapéu) 5
+おばちゃん（帽子）６	Senhora (Chapéu) 6
+町人（男）１	Morador 1
+町人（男）２	Morador 2
+町人（男）３	Morador 3
+町人（男）４	Morador 4
+町人（男）５	Morador 5
+町人（男）６	Morador 6
+町人（男）７	Morador 7
+町人（男）８	Morador 8
+町娘１	Moça da Cidade 1
+町娘２	Moça da Cidade 2
+町娘３	Moça da Cidade 3
+町娘４	Moça da Cidade 4
+町娘５	Moça da Cidade 5
+町娘６	Moça da Cidade 6
+町娘（かづら巻）１	Moça da Cidade (Lenço) 1
+町娘（かづら巻）２	Moça da Cidade (Lenço) 2
+まかない１	Criada 1
+まかない２	Criada 2
+まかない３	Criada 3
+まかない４	Criada 4
+まかない５	Criada 5
+まかない６	Criada 6
+まかない（かづら巻）１	Criada (Lenço) 1
+まかない（かづら巻）２	Criada (Lenço) 2
+やもめ	Viúva
+お婆ちゃん	Vovó
+襲い掛かる敵を全て倒せ！	Derrote todos que atacarem!
+抗争を鎮圧せよ！	Acabe com o conflito!
+過去、天奈の地で家臣を務めていた者に与えられた、由緒正しき小刀身。	Lâmina curta nobre, dada antigamente aos vassalos das terras de Amana.
+過去、天奈の地で家臣を務めていた者に与えられた、由緒正しき鍔。	Guarda nobre, dada antigamente aos vassalos das terras de Amana.
+過去、天奈の地で家臣を務めていた者に与えられた、由緒正しき小柄。	Cabo curto nobre, dado antigamente aos vassalos das terras de Amana.
+過去、天奈の地で家臣を務めていた者に与えられた、由緒正しき柄頭。	Pomo nobre, dado antigamente aos vassalos das terras de Amana.
+非常に細やかな金細工が施されている藍色の柄。だが、それが実戦で役立つかは分からない。	Cabo azul-índigo com um trabalho dourado delicadíssimo. Mas não se sabe se isso ajuda em combate de verdade.
+非常に細やかな金細工が施されている緑色の柄。だが、それが実戦で役立つかは分からない。	Cabo verde com um trabalho dourado delicadíssimo. Mas não se sabe se isso ajuda em combate de verdade.
+表面の細やかな金細工だけで無く、構成する部品の一部までも金で作られた柄。実戦で役に立つかは定かでは無い。	Cabo com trabalho dourado delicado por fora e até parte das peças feitas de ouro. Não se sabe se ajuda em combate de verdade.
+本来は掃除に使う。これを武器として扱うには、相当の鍛錬が必要。	Feito pra limpeza. Pra usar isso como arma, precisa de muito treino.
+「返報」	"Troco"
+「代表者」	"O Representante"
+「痕跡」	"Rastros"
+「目撃」	"Testemunha"
+「堕落」	"Decadência"
+「大団円」	"Final Feliz"
+「おせいと共に」	"Junto com Osei"
+「仏になった侍」	"O Samurai que Virou Buda"
+「乱世に散った花」	"Flor Caída na Guerra"
+「桜井家再興成る」	"O Renascer dos Sakurai"
+「敗北の詩」	"Poema da Derrota"
+「無念の信之助」	"O Desgosto de Shinnosuke"
+「簒奪の玉座」	"O Trono Usurpado"
+「主膳墜つ 壱」	"A Queda de Shuzen I"
+「主膳墜つ 弐」	"A Queda de Shuzen II"
+「主膳墜つ 参」	"A Queda de Shuzen III"
+「主膳と共に 壱」	"Junto com Shuzen I"
+「主膳と共に 弐」	"Junto com Shuzen II"
+「主膳と共に 参」	"Junto com Shuzen III"
+「魔性の絡繰 壱」	"A Engenhoca Diabólica I"
+「魔性の絡繰 弐」	"A Engenhoca Diabólica II"
+「野武士として死す」	"Morrer Como Nobushi"
+「松崎と共に」	"Junto com Matsuzaki"
+「いつせと共に」	"Junto com Itsuse"
+「空気が読めない人」	"O Sem-Noção"
+「侍は暗躍する」	"Nas Sombras"
+「鬼の伝説」	"A Lenda do Ogro"
+「汎用エンド」	"Final Comum"
+体力最大値の限界に達した	A vida máxima chegou ao limite
+EN:⑭	⑭
+EN:⑮	⑮
+EN:⑯	⑯
+体力が全回復した！	Vida totalmente recuperada!
+装飾品「猫足・右」を取得しました。	Acessório "Pata de Gato (pé dir.)" conseguido.
+装飾品「猫足・左」を取得しました。	Acessório "Pata de Gato (pé esq.)" conseguido.
+装飾品「猫みみ」を取得しました。	Acessório "Orelhas de Gato" conseguido.
+番号順	Por Número
+②全消去	② Apagar Tudo
+攻	Atq:
+防	Def:
+硬	Dur:
+攻撃力順	Por Ataque
+防御力順	Por Defesa
+質順	Por Qualidade
+技ポイント順	Por Pontos de Técnica
+浪人７	Ronin 7
+浪人８	Ronin 8
+浪人９	Ronin 9
+浪人１０	Ronin 10
+浪人１１	Ronin 11
+浪人１２	Ronin 12
+Ｌ１	L1
+Ｒ１	R1
+EN:LB	LB
+EN:RB	RB
+装飾品「未来メガネ(黒)」を取得しました。	Acessório "Óculos do Futuro (preto)" conseguido.
+この道具ではもう覚えられない	Este item não ensina mais nada
+今はまだ覚えられない	Ainda não dá pra aprender
+特別報酬	Bônus
+寝るのかよ！\n私は帰るぞ！	Vai dormir, é?!\nEntão eu vou pra casa!
+旦那さま、お疲れ様でした\n本日はこれにて失礼します	Obrigada pelo dia, patrão\nPor hoje eu me despeço
+眠くなったのかい\nおばちゃんは帰るからね	Ficou com sono?\nA titia vai pra casa, viu
+おばばも帰って\n寝るとするよ	A velha também vai\npra casa dormir
+ご苦労だったね\nまた明日、頼むよ	Bom trabalho\nConto com você amanhã
+寝ちゃうの？\nあたしも帰ろ	Vai dormir?\nEntão eu vou pra casa
+あんた勝手すぎ！\n帰るからね！	Você é egoísta demais!\nTô indo embora!
+いい夢見るのよ\nまた迎えに来てね	Tenha bons sonhos\nVem me buscar de novo, tá
+わたくしも帰りますので\nおやすみなさいませ	Eu também vou embora,\nentão, boa noite
+お疲れのようですね\n私も帰ります	Parece cansado\nEu também vou embora
+寝る時間なの？\nあたしは帰るよ	Hora de dormir?\nEu vou pra casa
+師匠、お疲れ様でした！\n俺は帰って今日の復習っす！	Obrigado pelo dia, mestre!\nVou pra casa revisar o treino de hoje!
+アユ、スリピ？\nグナイ、さよおなら！	Are you slipi?\nGud naiti, sayonara!
+おぬし寝るのか\nならば私は帰ろう	Vossa mercê vai dormir?\nEntão eu vou pra casa
+「%s」は潔く身を引いた	"%s" saiu de cena sem reclamar
+金庫のお金が3％「	O dinheiro do cofre rendeu 3%: mais "
+%sが折れた……	[%s] quebrou...
+%sが1つ無くなった……	Você perdeu 1 [%s]...
+無銘槍	Lança Sem Nome
+非道	Crueldade
+非道な行為を行った回数。	Quantas crueldades você cometeu.
+総非道回数	Total de Crueldades
+■非道罰則■\n侍点から下記の点が減算されます。\n非道回数（%d） × -50点 ＝ %d点	■ Punição por Crueldade ■\nOs pontos abaixo saem dos seus pontos de samurai.\nCrueldades (%d) × -50 pontos = %d pontos
+スタッフロール 壱	Créditos I
+スタッフロール 弐	Créditos II
+スタッフロール 参	Créditos III
+スタッフロール 四	Créditos IV
+スタッフロール 五	Créditos V
+スタッフロール 六	Créditos VI
+スタッフロール 全殺し	Créditos: Matança Total
+スタッフロール 七	Créditos VII
+EN:▼	▼
+EN:▲	▲
+システムデータのセーブに失敗しました。\n\nハードディスクの空き容量が不足しています。\nセーブするには空き容量があと	Falha ao salvar os dados do sistema.\n\nNão há espaço livre suficiente no HD.\nPara salvar, ainda são necessários
+EN:...Oh, no...help...me...	.....................
+……う……ぅ……	...U... uh...
+%dKB以上必要です。	 %dKB ou mais.
+文」増えた！	 mon" a mais!
+文」減った……	 mon" a menos...
+装飾品「未来メガネ(シルバー)」を取得しました。	Acessório "Óculos do Futuro (prata)" conseguido.
+置く	Colocar
+[%s]を置きます。	Colocar [%s].
+⑧置く	⑧ Colocar
+このセーブデータを使用するために必要な\nダウンロードコンテンツがありません。	Falta o conteúdo para download\nnecessário pra usar estes dados salvos.
+データを読み込んでいます。本体の電源を切らないでください。	Carregando os dados. Não desligue o aparelho.
+データを削除しています。本体の電源を切らないでください。	Apagando os dados. Não desligue o aparelho.
+詳細を表示する場合は②を押してください。	Aperte ② pra ver os detalhes.
+③デバイス	③ Dispositivo
+自動合わせ	Defesa Automática
+地図画面ショートカット	Atalho do Mapa
+②動作切替	② Trocar Ação
+別のデバイスを選択する場合は③を押してください。	Aperte ③ pra escolher outro dispositivo.
+頭部8	Cabeça 8
+服装18	Roupa 18
+服装19	Roupa 19
+服装20	Roupa 20
+服装21	Roupa 21
+服装22	Roupa 22
+服装23	Roupa 23
+服装24	Roupa 24
+服装25	Roupa 25
+服装26	Roupa 26
+服装27	Roupa 27
+さながら、鉄の塊そのままのような刀身。刀と言うにはあまりに大きく、そして大雑把。	Lâmina que parece um bloco de ferro bruto. Grande demais pra chamar de espada, e tosca demais.
+随分と大雑把な造りの鍔。わずかな装飾が見られ、それが無ければただの鉄の塊と言っても過言では無い。	Guarda de feitio bem tosco. Tem um enfeite mínimo; sem ele, seria só um bloco de ferro, sem exagero.
+一見、ただの鉄の棒に見える柄。しかし、無骨な見た目とは裏腹に、非常に持ちやすく設計されている。	Cabo que à primeira vista parece uma barra de ferro. Mas, ao contrário da cara rústica, foi feito pra ser muito fácil de segurar.
+鉄から削り出した、無骨な柄頭。装飾などは皆無であり、とにかく実戦だけを考えて作られた事が見て取れる。	Pomo rústico talhado no ferro. Não tem enfeite nenhum; dá pra ver que foi feito só pensando no combate.
+ある島に伝わった、摩訶不思議な形をした槍刀身。恐らく、槍の刀身ではあるのだが、いまいち使い勝手が悪い。	Lâmina de lança de formato misteriosíssimo, vinda de certa ilha. Deve ser lâmina de lança, mas não é lá muito prática.
+ある島に伝わった、摩訶不思議な形をした槍鍔。恐らく、槍の鍔ではあるのだが、いまいち使い勝手が悪い。	Guarda de lança de formato misteriosíssimo, vinda de certa ilha. Deve ser guarda de lança, mas não é lá muito prática.
+ある島に伝わった、摩訶不思議な形をした槍柄。恐らく、槍の柄ではあるのだが、いまいち使い勝手が悪い。	Cabo de lança de formato misteriosíssimo, vindo de certa ilha. Deve ser cabo de lança, mas não é lá muito prático.
+ある島に伝わった、摩訶不思議な形をした槍柄頭。恐らく、槍の柄頭ではあるのだが、いまいち使い勝手が悪い。	Pomo de lança de formato misteriosíssimo, vindo de certa ilha. Deve ser pomo de lança, mas não é lá muito prático.
+不思議な光を放つ刀身。「3200年後から来た」という侍が持っていたものだが、真偽の程は不明。	Lâmina que solta uma luz estranha. Era de um samurai que dizia "vim de 3200 anos no futuro", mas ninguém sabe se é verdade.
+不思議な素材で作られている鍔。「1800年後から来た」という侍が持っていたものだが、何とも怪しい。	Guarda feita de um material estranho. Era de um samurai que dizia "vim de 1800 anos no futuro", mas é bem suspeito.
+不思議な素材で作られている柄。「2200年後から来た」という侍が持っていたものだが、実に疑わしい。	Cabo feito de um material estranho. Era de um samurai que dizia "vim de 2200 anos no futuro", mas é muito duvidoso.
+不思議な素材で作られている柄頭。「600年後から来た」という侍が持っていたものだが、信じるに値しない。	Pomo feito de um material estranho. Era de um samurai que dizia "vim de 600 anos no futuro", mas não merece crédito.
+刃が駆動する、何とも珍しい刀身。何でも、海の外の国に居た有名な人斬りが持ち込んだものらしい。	Lâmina raríssima, com um gume que se move. Dizem que foi trazida por um famoso assassino de um país além-mar.
+奇っ怪な仕掛けが施されている鍔。その内部、外部に細かい装飾が数多く施されているが、用途は分からない。	Guarda com um mecanismo esquisito. Tem um monte de detalhes miúdos por dentro e por fora, mas ninguém sabe pra quê.
+内部に複雑なカラクリが仕掛けられている柄。一説によると蒸気の力を最大限に高める為の仕掛けらしい。	Cabo com uma engrenagem complicada por dentro. Dizem que é um mecanismo pra aumentar ao máximo a força do vapor.
+幾つもの鉄の部品を組み合わせて構成されている柄頭。何でも排熱効果に優れているとか。	Pomo montado com várias peças de ferro. Dizem que é ótimo pra dissipar calor.
+隣国で話題の「新聞」なる書を、適当にまるめた刀身。何でも、読み終わった書はこうするのが作法らしい。	Lâmina de "jornal", moda no país vizinho, enrolado de qualquer jeito. Dizem que é etiqueta fazer isso com o jornal já lido.
+製紙産業に富む隣国から伝わった「段簿流」という素材で出来た鍔。新素材という事で、絶大な期待が寄せられている。	Guarda feita de "papelão", material vindo do país vizinho, rico em papel. Por ser um material novo, há enormes expectativas.
+製紙産業に富む隣国では、用を足した際に用いる巻紙のカスが問題になっている為、柄に再利用してみたとの事。	No país vizinho, rico em papel, o rolinho que sobra do papel de limpar a bunda virou problema, então tentaram reaproveitar como cabo.
+製紙産業に富む隣国で、溶接の代わりに用いられるのが、この「我無定風」である。柄頭にも使える優れもの。	No país vizinho, rico em papel, esta "fita adesiva" é usada no lugar da solda. Uma maravilha que serve até de pomo.
+と、ある伝説の料理人が使っていたと言われる刀身。研ぎ込まれた刀身は、あらゆる食材をさばき切る。	Lâmina que, dizem, era de um certo cozinheiro lendário. Bem afiada, limpa qualquer ingrediente.
+と、ある伝説の料理人が使っていたと言われる鍔。表面の文字は「特別に売りに出された品」を意味するらしい。	Guarda que, dizem, era de um certo cozinheiro lendário. As letras na superfície parecem significar "item em oferta especial".
+と、ある伝説の料理人が使っていたと言われる柄。使い込まれたその柄は、誰の手にも良く馴染む。	Cabo que, dizem, era de um certo cozinheiro lendário. Gasto de tanto uso, se ajeita bem em qualquer mão.
+と、ある伝説の料理人が使っていたと言われる柄頭。裏には「どうじょう」と文字が彫られている。	Pomo que, dizem, era de um certo cozinheiro lendário. Atrás, está gravado "dojo".
+海を越え、西洋から伝わってきた刀身。\n斬るというよりも、叩き、突き刺す事に向いている刀身。	Lâmina vinda do Ocidente, do outro lado do mar.\nServe mais pra bater e furar do que pra cortar.
+海を越え、西洋から伝わってきた鍔。\n芸術とも言える装飾が施されており、西洋の技術の高さを窺い知る事が出来る。	Guarda vinda do Ocidente, do outro lado do mar.\nTem enfeites que são verdadeira arte; dá pra ver como a técnica ocidental é avançada.
+海を越え、西洋から伝わってきた柄。\n激しい戦いにも耐えられるよう、とてもしっかりとした造りになっている。	Cabo vindo do Ocidente, do outro lado do mar.\nFeito bem firme pra aguentar até combates violentos.
+海を越え、西洋から伝わってきた柄頭。\n特殊な合金で作られており、小さいながら非常に細かい細工も施されている。	Pomo vindo do Ocidente, do outro lado do mar.\nFeito de uma liga especial; pequeno, mas cheio de detalhes finíssimos.
+「刀身として使えそうだ」と、漁師が海で拾ってきたらしい。	Um pescador achou no mar e pensou: "dá pra usar como lâmina".
+「鍔として使えそうだ」と、漁師が海で拾ってきたらしい。	Um pescador achou no mar e pensou: "dá pra usar como guarda".
+「柄として使えそうだ」と、漁師が海で拾ってきたらしい。	Um pescador achou no mar e pensou: "dá pra usar como cabo".
+「柄頭として使えそうだ」と、漁師が海で拾ってきたらしい。	Um pescador achou no mar e pensou: "dá pra usar como pomo".
+一見、葱の一部のように見えるが、葱では無い。\nれっきとした、葱刀身である。	Parece um pedaço de cebolinha, mas não é cebolinha.\nÉ, sem sombra de dúvida, uma lâmina de cebolinha.
+一見、葱の一部のように見えるが、葱では無い。\nれっきとした、葱鍔である。	Parece um pedaço de cebolinha, mas não é cebolinha.\nÉ, sem sombra de dúvida, uma guarda de cebolinha.
+一見、葱の一部のように見えるが、葱では無い。\nれっきとした、葱柄である。	Parece um pedaço de cebolinha, mas não é cebolinha.\nÉ, sem sombra de dúvida, um cabo de cebolinha.
+一見、葱の一部のように見えるが、葱では無い。\nれっきとした、葱柄頭である。	Parece um pedaço de cebolinha, mas não é cebolinha.\nÉ, sem sombra de dúvida, um pomo de cebolinha.
+西洋から持ち込まれた、特注の刀身。\n戦斧として使われる物らしく、「灰金愚」なる海賊が好んで用いているとの事。	Lâmina feita sob encomenda, trazida do Ocidente.\nDizem que é de machado de guerra, e que os piratas "viquingues" adoram usar.
+西洋から持ち込まれた、特注の鍔。\n戦斧として使われる物らしく、「灰金愚」なる海賊が好んで用いているとの事。	Guarda feita sob encomenda, trazida do Ocidente.\nDizem que é de machado de guerra, e que os piratas "viquingues" adoram usar.
+西洋から持ち込まれた、特注の柄。\n戦斧として使われる物らしく、「灰金愚」なる海賊が好んで用いているとの事。	Cabo feito sob encomenda, trazido do Ocidente.\nDizem que é de machado de guerra, e que os piratas "viquingues" adoram usar.
+西洋から持ち込まれた、特注の柄頭。\n戦斧として使われる物らしく、「灰金愚」なる海賊が好んで用いているとの事。	Pomo feito sob encomenda, trazido do Ocidente.\nDizem que é de machado de guerra, e que os piratas "viquingues" adoram usar.
+最後の一本を置くことは出来ません。	Não dá pra colocar a última arma.
+今装備している武器を置くことは出来ません。	Não dá pra colocar a arma equipada.
+重	Peso:
+読み込み中   	Carregando   
+読み込んだデータを破棄し、タイトル画面へ戻ります\nよろしいですか？	Descartar os dados carregados e voltar à tela de título.\nTem certeza?
+睡眠中     	Dormindo     
+キーボード	Teclado
+%d文字まで入力できます	Até %d caracteres
+ゲーム終了	Sair do Jogo
+②消去	② Apagar
+③全消去	③ Apagar Tudo
+パッチが適用されたので\n以前のセーブデータは読み込めなくなりました。\n新しいセーブデータにコンバートしますか？\n(以前のセーブデータは残ります)	Um patch foi aplicado e\nos dados salvos antigos não podem mais ser carregados.\nConverter para novos dados salvos?\n(Os dados antigos continuam lá)
+コンバートしています。\n電源を切らないでください。	Convertendo.\nNão desligue o aparelho.
+コンバートが終了しました。\n\nパッチ適用後に作成されたセーブデータは\nパッチ適用前のゲームでは読み込めませんのでご注意ください。	A conversão terminou.\n\nAtenção: dados salvos criados depois do patch\nnão podem ser carregados no jogo sem o patch.
+コンバートに失敗しました。\n\nハードディスクの空き容量が不足しています。\nコンバートしたセーブデータを作成するには1157KB以上必要です。\nコンバートを行いたい場合には新しいセーブデータがない状態で\n必要な空き容量を確保後、再度コンバートを行ってください。	A conversão falhou.\n\nNão há espaço livre suficiente no HD.\nPara criar os dados convertidos são necessários 1157KB ou mais.\nPara converter, faça isso sem nenhum dado salvo novo,\ndepois de liberar o espaço necessário.
+以下のセーブデータはコンバートしませんでした。	Os dados salvos abaixo não foram convertidos.
+以前のセーブデータが壊れています。	Os dados salvos antigos estão corrompidos.
+既に新しいセーブデータがあります。	Já existem dados salvos novos.
+コンバートしたい場合はパッチ適用後に作成したセーブデータがない状態で\n侍道３を起動するとコンバートを行うことができます。	Para converter, inicie Way of the Samurai 3 sem nenhum dado salvo\ncriado depois do patch, e a conversão será feita.
+覚えた技:%s	Aprendeu: %s
+%02d時間%02d分%02d秒	%02dh %02dm %02ds
+音声	Voz
+言語	Idioma
+日本語	Japonês
+英語	Inglês/PT
+大文字	Maiúsculas
+小文字	Minúsculas
+-時間-分-秒	-h -m -s
+ぷー	Pum
+あぶない！	Cuidado!
+体力が全回復した！防御力30秒間減少！	Vida totalmente recuperada! Defesa reduzida por 30 segundos!
+体力が全回復した！攻撃力30秒間減少！	Vida totalmente recuperada! Ataque reduzido por 30 segundos!
+体力%d回復！	%s recuperou %d de vida!
+体力%d回復！防御力30秒間減少！	%s recuperou %d de vida! Defesa reduzida por 30 segundos!
+体力%d回復！攻撃力30秒間減少！	%s recuperou %d de vida! Ataque reduzido por 30 segundos!
+攻撃力が増加！　防御力が減少！	Ataque de %s aumentou! Defesa diminuiu!
+攻撃力が増加した！	Ataque de %s aumentou!
+防御力が増加した！	Defesa de %s aumentou!
+攻撃力と防御力が増加！	Ataque e defesa de %s aumentaram!
+HDDの空き容量が足りません。\nゲームを進行するにはあと%dMB以上必要です。\nゲームを終了して、必要な空き容量を確保してください。	Não há espaço livre suficiente no HD.\nPara continuar o jogo, são necessários mais %dMB.\nSaia do jogo e libere o espaço necessário.
+システムデータが破損しているため読み込めません。	Os dados do sistema estão corrompidos e não podem ser carregados.
+トロフィーセットのインストール中	Instalando os troféus
+トロフィーセットの再インストール中	Reinstalando os troféus
+トロフィーセットの設定中	Configurando os troféus
+ダウンロードコンテンツデータが破損しているため読み込めません。	Os dados do conteúdo para download estão corrompidos e não podem ser carregados.
+選択したデバイスの空き容量が足りないため、\nシステムデータを保存できません。	O dispositivo escolhido não tem espaço livre suficiente,\nnão dá pra salvar os dados do sistema.
+このセーブデータは所有者情報が一致しないため、\n読み込む事ができません。	Estes dados salvos são de outro dono\ne não podem ser carregados.
+ちりぬるを	Tudo se esvai
+野ざらしの	Ossos ao relento
+土佐犬が	Um cão de briga
+おとといも	Anteontem\ntambém
+この憂き世	Mundo de dores
+つわものも	Até os bravos
+長雨の	Na longa chuva
+気がつけば	Quando eu vi
+さりげない	Sem dar na vista
+蝉のやつ	Aquela cigarra
+我先に	Eu primeiro
+糸こんにゃく	Macarrão de konnyaku
+我が肢体	Meu corpo inteiro
+この痛み	Esta dor
+青い空	Céu azul
+久方の	Depois de tanto tempo
+天と地を	O céu e a terra
+土塊に	Num torrão\nde terra
+わらしべの	Um fio de palha
+雨降りて	Cai a chuva
+目前に	Bem na minha frente
+相済まぬ	Me perdoem
+月雲の	Lua entre nuvens
+嘘　本当	Mentira, verdade
+今生の	Nesta vida
+いろはにほへど	as flores perfumam,\nmas
+すえた骸は	o cadáver podre
+汚泥にまみれ	coberto de lama
+今日も昨日も	hoje e ontem também
+朧に生きて	vivendo na névoa
+夕焼け小焼けで	no pôr do sol\nvermelho
+後には草も	depois, até o capim
+斬った斬られた	cortei e fui cortado
+しぐさ振る舞いが	os gestos e maneiras
+しょんべんかけて	mijando em cima
+死して後には	depois de morto
+手作りこんにゃく	konnyaku caseiro
+あとは野となれ	o resto, que se dane
+これぞ命の	isto é a vida
+白雲に映える	brilhando nas nuvens
+雷光の下	debaixo do relâmpago
+統べるは人の	quem manda é o homem
+百合の花	a flor de lírio
+枯れて後にぞ	depois de murchar
+汗と打ち込む	suando no esforço
+穂先にかけし	na ponta da lança
+淀みに浮かぶ	boiando na água parada
+踏まれた蛙	o sapo pisado
+今宵の約束	a promessa de hoje
+別れの杯	o copo da despedida
+オムライス	omurice
+明日の我が身	amanhã sou eu
+得意面	cara de convencido
+明日も芋	amanhã, batata\nde novo
+丁度よい	na medida certa
+また明日	até amanhã
+生え来たる	volta a nascer
+生き地獄	inferno\nem vida
+柴犬の様	feito um shiba
+なぜ逃げる	por que foge?
+蝉の声	a voz da cigarra
+玉こんにゃく	bolinha de konnyaku
+餌となれ	vire comida
+証なり	é a prova
+血の飛沫	respingo de sangue
+我一人	só eu
+業苦なり	sofrimento\ndo carma
+香を残す	deixa o perfume
+鍬一本	uma enxada só
+子らが丈	a altura das crianças
+笹の船	barquinho de bambu
+我同じ	eu sou igual
+反故にせり	foi quebrada
+重ねけり	se acumulou
+ID:117#0	Estilo

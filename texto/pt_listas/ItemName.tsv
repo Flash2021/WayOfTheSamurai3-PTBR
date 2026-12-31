@@ -1,0 +1,129 @@
+EN:Test	Teste
+EN:Test\nTest...	Teste\nTeste...
+EN:Use Test	Usar Teste
+おにぎり	Bolinho de Arroz
+貴重なお米携帯食料。作ってくれた人の気持ちが伝わる。ただし、食べすぎは禁物。体力200回復。	Ração de arroz, coisa preciosa. Dá pra sentir o carinho de quem fez. Mas não coma demais. Recupera 200 de vida.
+体力%e1回復！	Recuperou %e1 de vida!
+腐ったおにぎり	Bolinho de Arroz Podre
+貴重なお米携帯食料。いつもと違った色と香り。おいしそう……。体力200回復。	Ração de arroz, coisa preciosa. Cor e cheiro diferentes do normal. Parece gostoso... Recupera 200 de vida.
+体力%e1回復！防御力30秒間減少！	Vida +%e1! Defesa menor por 30 seg.!
+干物	Peixe Seco
+開いた魚を立塩漬にして干した物。保存食として重宝される一品。体力300回復。	Peixe aberto, curtido em salmoura e seco. Muito útil como comida de reserva. Recupera 300 de vida.
+大根	Nabo
+まろやかな味が特徴の大根。辛すぎず、甘すぎない、そのまま食しても大丈夫な一品。体力100回復。	Nabo de sabor suave. Nem picante nem doce demais, dá pra comer cru. Recupera 100 de vida.
+ジャンボ大根	Nabo Gigante
+滅多に取れない大きな大根。その味は格別。体力600回復。	Nabo enorme, difícil de achar. Sabor excepcional. Recupera 600 de vida.
+しおれた大根	Nabo Murcho
+かろうじて食べれるが、水気がなく少し硬い。体力50回復。	Dá pra comer, por pouco: sem água e meio duro. Recupera 50 de vida.
+ひよこういろう	Uiro de Pintinho
+ひよこの形をしたういろう。非常に甘く、高級品。体力1000回復。	Uiro em forma de pintinho. Muito doce, artigo de luxo. Recupera 1000 de vida.
+ひよこういろう白	Uiro de Pintinho Branco
+白いひよこういろう。どのように作られているかわからないが、ほっぺが落ちるほどの甘さ。体力2000回復。	Uiro de Pintinho branco. Ninguém sabe como é feito, mas é de uma doçura de cair o queixo. Recupera 2000 de vida.
+きのこ	Cogumelo
+どこにでも生えている食用きのこ。体力100～300回復。	Cogumelo comestível que nasce em todo canto. Recupera de 100 a 300 de vida.
+毒きのこ	Cogumelo Venenoso
+どこにでも生えているきのこ。何やら怪しい色をしている……。食べてみる？体力50～200回復。	Cogumelo que nasce em todo canto. Tem uma cor meio suspeita... Vai comer? Recupera de 50 a 200 de vida.
+体力%e1回復！攻撃力30秒間減少！	Vida +%e1! Ataque menor por 30 seg.!
+お酒	Saquê
+まろやかな地酒。お酒が好きな人にはたまらない代物。30秒間、攻撃力が上昇するが、防御力は減少してしまう。	Saquê local de sabor suave. Irresistível pra quem gosta de beber. Por 30 segundos aumenta o ataque, mas reduz a defesa.
+攻撃力が増加！　防御力が減少！	Ataque aumentou! Defesa diminuiu!
+高麗人参	Ginseng
+朝鮮半島より持ち込まれた多年草。とても高価。体力が0になると自動で体力500回復。	Erva perene trazida da península da Coreia. Caríssima. Quando a vida chega a 0, recupera 500 automaticamente.
+秘薬	Elixir Secreto
+薬師が長年の研究の末調合した薬。体力が0になると自動で体力1000回復。	Remédio preparado por um boticário após anos de pesquisa. Quando a vida chega a 0, recupera 1000 automaticamente.
+数珠	Rosário Budista
+穴のあいてる百八の玉に糸を通した仏具。煩悩を取り除いてくれる。　体力最大値が20増加。	Objeto budista de 108 contas furadas num fio. Livra dos desejos mundanos. Vida máxima +20.
+体力最大値が%e1増えた！	Vida máxima +%e1!
+護符	Talismã
+真言を記した木製札。加護を得られるお守り。体力最大値が50増加。	Placa de madeira com um mantra escrito. Amuleto que traz proteção divina. Vida máxima +50.
+勾玉	Magatama
+古代より伝わる装身具。天奈で採れる質のよい翡翠を使って作られた一品。体力最大値が100増加。	Adorno passado desde a Antiguidade. Feito com o jade de qualidade extraído em Amana. Vida máxima +100.
+技ノ書	Livro: Técnica
+剣術の先生が道場の生徒に教えるために書いた書物。初歩的な技を一つ覚える。	Livro escrito por um mestre de esgrima para ensinar os alunos do dojo. Ensina uma técnica básica.
+%stを覚えた！	Aprendeu %st!
+奥義ノ書	Livro: Golpe Secreto
+侍が修行の末に体得した剣術。一つの技についてこと細かに書き記してある。高等な技を一つ覚える。	Esgrima dominada por um samurai após muito treino, com cada golpe descrito em detalhes. Ensina uma técnica avançada.
+秘奥義ノ書	Livro: Golpe Supremo
+ある流派に伝わる封じられた書物。秘伝の技を一つ覚える。	Livro proibido passado dentro de uma escola. Ensina uma técnica secreta.
+無手極ノ書	Livro: Desarmado
+最大の武器は己自身。無手を極めた師があみ出した門外不出の書物。無手の技を一つ覚える。	A maior arma é você mesmo. Livro guardado a sete chaves, criado por um mestre da luta desarmada. Ensina uma técnica desarmada.
+打ち粉	Pó de Polir
+備水砥を使用した微粒の打ち粉。刀の手入れには欠かせない。刀の攻撃力+5、質+1上昇する。	Pó fino de polir feito com pedra Bisui. Indispensável pra cuidar da espada. Espada: ataque +5, qualidade +1.
+装備刀の攻撃力＋５！	Espada equipada: ataque +5!
+刀油	Óleo de Espada
+丁子（ちょうじ）油による刀油。錆びにくくなる。刀の防御力+5、質+1上昇する。	Óleo de cravo para espadas. Dificulta a ferrugem. Espada: defesa +5, qualidade +1.
+装備刀の防御力＋５！	Espada equipada: defesa +5!
+天草砥石	Pedra de Amolar Amakusa
+非常に質の高い中砥石。刃先は鋭くなるが、守りは薄くなる。刀の攻撃力+10、質+1上昇するが防御力は-5。	Pedra de amolar média de altíssima qualidade. Deixa o fio afiado, mas enfraquece a proteção. Espada: ataque +10, qualidade +1, mas defesa -5.
+装備刀の攻撃力＋１０、防御力－５！	Espada equipada: ataque +10, defesa -5!
+見切ノ書	Livro: Ler Golpe
+ある技に対しての、対処法が書かれている書物。ランダムで技を一つ見切ることができる。	Livro que ensina como reagir a certo golpe. Permite ler um golpe aleatório.
+%stを見切った！	Leu o golpe %st!
+鬼辛子	Pimenta do Demônio
+非常に辛味が強く、これを食べると般若の形相で刀を振り回す。30秒間、攻撃力が50％上昇。	Pimenta ardida demais: quem come brande a espada com cara de hannya. Ataque +50% por 30 segundos.
+攻撃力が増加した！	Ataque aumentou!
+形代	Katashiro
+降りかかる厄災の身代わりとなってくれる人形。30秒間、防御力が50％上昇。	Boneco que serve de substituto para as desgraças que caem sobre a pessoa. Defesa +50% por 30 segundos.
+防御力が増加した！	Defesa aumentou!
+阿修羅きのこ	Cogumelo Ashura
+すべてのきのこの頂点に立つとされる究極のきのこ。しかし、効果は長続きしない。30秒間、攻撃力と防御力が50％上昇。	O cogumelo supremo, dizem que está acima de todos os outros. Mas o efeito dura pouco. Ataque e defesa +50% por 30 segundos.
+攻撃力と防御力が増加！	Ataque e defesa aumentaram!
+達人ノ書	Livro: Mestre
+諸国を漫遊した武士が記した書物。達人の技と知恵が詰まっている。15秒間、連殺のコマンド入力が簡単になる。	Livro de um guerreiro que rodou muitas terras: técnica e sabedoria de mestre. Por 15 segundos, o Abate em Cadeia fica mais fácil.
+15秒間、連殺が入力しやすくなった！	Abate em Cadeia mais fácil por 15 seg.!
+心眼ノ書	Livro: Olho da Mente
+厳しい修行の末、相手の動きが読めるようになった侍の技が書いてある書物。30秒間、連殺のコマンド入力が簡単になる。	Técnica de um samurai que, após duro treino, aprendeu a ler o movimento do inimigo. Por 30 segundos, fica mais fácil fazer o Abate em Cadeia.
+30秒間、連殺が入力しやすくなった！	Abate em Cadeia mais fácil por 30 seg.!
+たまご	Ovo
+鶏が産んだ卵。新鮮なたまごは、とてもおいしい。ありがたくいただこう。体力200回復。	Ovo de galinha. Ovo fresquinho é uma delícia. Coma com gratidão. Recupera 200 de vida.
+金のたまご	Ovo de Ouro
+鶏が一生に一度、産むか産まないかと言われる幻のたまご。食した者のあらゆる傷を癒す。体力全回復。	Ovo lendário: dizem que a galinha bota um na vida, se botar. Cura todas as feridas de quem come. Recupera toda a vida.
+EN:	
+茶器	Utensílio de Chá
+茶の湯道具。お茶をする人にとっては重要だが、一介の侍には無用の物だ。売ってしまおう。	Utensílio da cerimônia do chá. Importante pra quem toma chá, inútil pra um simples samurai. Venda.
+使い道がない。売ってしまおう	Não tem utilidade. Venda.
+花飾り	Enfeite de Flor
+異国の女性が襟元につける小さな花飾り。女性への贈り物に最適。必要なければ売ってしまおう。	Pequeno enfeite de flor que as estrangeiras usam na gola. Ótimo presente pra uma mulher. Se não precisar, venda.
+%stの好感度が%e1上がった	A afeição de %st subiu %e1
+木刀	Espada de Madeira
+剣術の稽古用の木の刀。剣の稽古をしたがっている人にあげよう！	Espada de madeira para treinar esgrima. Dê a alguém que queira treinar!
+兵法書	Livro de Estratégia
+孫子の兵法が書かれている書物（写し）。読み終わったら売ってしまおう。	Livro (cópia) com a arte da guerra de Sun Tzu. Depois de ler, venda.
+読み終わった。売ってしまおう	Já leu. Venda.
+お金袋	Saco de Dinheiro
+使うことでお金を手に入れることができる。	Usando, você ganha dinheiro.
+%e1文を手に入れた	Ganhou %e1 mon
+%d文	%d mon
+二刀極ノ書	Livro: Duas Espadas
+両手に刀を持つ攻守一体の剣術、「二刀流」について書かれている書物。二刀流の技を一つ覚える。	Livro sobre o "estilo de duas espadas", esgrima de ataque e defesa com uma espada em cada mão. Ensina uma técnica de duas espadas.
+%stを覚えた	Aprendeu %st
+風呂敷	Trouxinha de Pano
+ちょっとしたものを入れるのにとても便利な袋。お届け物にも使われる。	Pano muito prático pra levar coisas pequenas. Também usado pra entregas.
+機密文書	Documento Secreto
+大事な文が入っている。依頼人は中身を見ないのが鉄則。	Contém uma carta importante. A regra de ouro: o cliente não olha o conteúdo.
+小箱	Caixinha
+何かを運ぶ時によく使用される小さな箱。木製。	Caixinha de madeira muito usada pra transportar coisas.
+百両箱	Caixa de Cem Ryo
+お金が大量に入っている箱。これさえあれば一生遊んで暮らせる？	Caixa cheia de dinheiro. Com ela dá pra viver de farra o resto da vida?
+部品箱	Caixa de Peças
+使用すると部品が手に入る。	Usando, você ganha peças.
+%stを手に入れた	Conseguiu %st
+イベントアイテム１	Item de Evento 1
+イベントアイテム２	Item de Evento 2
+イベントアイテム３	Item de Evento 3
+イベントアイテム４	Item de Evento 4
+藁人形	Boneco de Palha
+丑の刻参りにおいて用いられる呪い道具の一種。恨みの強さが信じられない力を生む。60秒間、攻撃力が50％上昇。	Instrumento de maldição usado no ritual da hora do boi. A força do rancor gera um poder inacreditável. Ataque +50% por 60 segundos.
+日照山砥石	Pedra Nisshozan
+非常に質の高い中砥石。攻撃力を犠牲にして丈夫にすることができる。刀の防御力+10、質+1上昇するが攻撃力は-5。	Pedra de amolar média de altíssima qualidade. Deixa a espada resistente, sacrificando o ataque. Espada: defesa +10, qualidade +1, mas ataque -5.
+装備刀の攻撃力－５、防御力＋１０！	Espada equipada: ataque -5, defesa +10!
+武士ノ心得	Manual do Guerreiro
+武士の何たるかについて書かれた入門書。すでに心得ている侍には無用の物。売ってしまおう。	Livro introdutório sobre o que é ser guerreiro. Inútil pra um samurai que já sabe. Venda.
+櫛	Pente
+髪に挿す飾り。非常にきれいな装飾が施されている。男には無用な物、売ってしまおう。	Enfeite pra prender no cabelo, com decoração muito bonita. Inútil pra homem. Venda.
+刀箪笥	Armário de Espadas
+刀をしまっておける箪笥。購入すると自宅の刀箪笥が増設される。	Armário pra guardar espadas. Comprando, aumenta o armário de espadas da sua casa.
+赤子	Bebê
+かわいい赤ん坊。その笑顔は荒んだ心をも癒してくれる力がある。	Um bebê lindo. O sorriso dele tem o poder de curar até um coração endurecido.
+忍者二刀ノ書	Livro: 2 Espadas Ninja
+秘伝中の秘伝といわれる「忍者二刀流」について書かれている書物。忍者二刀流の技を一つ覚える。	Livro sobre o "estilo ninja de duas espadas", o segredo dos segredos. Ensina uma técnica ninja de duas espadas.

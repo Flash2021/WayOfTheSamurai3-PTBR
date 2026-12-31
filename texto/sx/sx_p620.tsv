@@ -1,0 +1,63 @@
+Script/scenario/p620/G00_1_02a.sx#7	目指すは 城の天守閣	Get to the top of the castle!	SetTelopTable
+Script/scenario/p620/G00_1_02a.sx#19	主膳はそこにいる！	Shuzen is there!	SetTelopTable
+Script/scenario/p620/G00_1_02a.sx#58	時間が経つほどに俺たちが不利になる	We don't have much time!	SetTelopTable
+Script/scenario/p620/G00_1_02a.sx#70	いいか 一気に突っ切るぞ！	Are you ready? We must get to him!	SetTelopTable
+Script/scenario/p620/G00_1_02a.sx#222	用心棒を倒すべし	Defeat the bodyguards!	InfoPlate
+Script/scenario/p620/G00_1_02b.sx#7	貴様ら いい加減にしろよ……	You guys, what are you doing here?	SetTelopTable
+Script/scenario/p620/G00_1_02b.sx#32	桐江！	Kirie!	SetTelopTable
+Script/scenario/p620/G00_1_02b.sx#57	せっかく~n侍として大出世するつもりだったのに	I was suppose to become a great samurai.	SetTelopTable
+Script/scenario/p620/G00_1_02b.sx#82	ぶちこわしだ！	But, my dream was destroyed!	SetTelopTable
+Script/scenario/p620/G00_1_02b.sx#94	ったく 大殿も大殿だ	Damn, Lord Shuzen! What was he thinking!?	SetTelopTable
+Script/scenario/p620/G00_1_02b.sx#119	敵でも味方でも~nとにかく皆殺しにしてりゃよかったんだ	Friend, or foe...~nWe should have killed everybody!	SetTelopTable
+Script/scenario/p620/G00_1_02b.sx#131	皆殺しだ！  皆殺しだ！ 皆殺しだ！	And now you will all die!~nKill them, kill them all!	SetTelopTable
+Script/scenario/p620/G00_1_02b.sx#314	いやだ ……	No...	SetTelopTable
+Script/scenario/p620/G00_1_02b.sx#339	暗いところは嫌だ……	I hate dark places...	SetTelopTable
+Script/scenario/p620/G00_1_02b.sx#351	出世して……	I must find success...	SetTelopTable
+Script/scenario/p620/G00_1_02b.sx#363	明るい世界へ……	and return to the light...	SetTelopTable
+Script/scenario/p620/G00_1_02b.sx#387	憐れな……	Shame...	SetTelopTable
+Script/scenario/p620/G00_1_02b.sx#412	これが 侍の心を持たぬ者の末路だ……	This is the fate of those without~nthe spirit of a samurai...	SetTelopTable
+Script/scenario/p620/G00_1_02b.sx#563	た 助けてくれ！	Don't kill me!	SetTelopTable
+Script/scenario/p620/G00_1_02b.sx#588	俺は主膳に脅されて仕方なく……！！	I had no choice but to obey Shuzen, please!	SetTelopTable
+Script/scenario/p620/G00_1_02b.sx#600	みっともない……	How disgraceful...	SetTelopTable
+Script/scenario/p620/G00_1_02b.sx#625	こんなやつ殺す価値もない！	You're not even worth killing!	SetTelopTable
+Script/scenario/p620/G00_1_02b.sx#637	行くぞ！	We leave!	SetTelopTable
+Script/scenario/p620/G00_1_02b.sx#662	真の敵は 藤森主膳ただひとり！	Our real enemy is Shuzen Fujimori!	SetTelopTable
+Script/scenario/p620/G00_1_02c.sx#7	ここはまかせろ	Leave this to me!	SetTelopTable
+Script/scenario/p620/G00_1_02c.sx#32	お主は 主膳を！	You take care of Shuzen!	SetTelopTable
+Script/scenario/p620/G00_1_02c.sx#140	よい気分だ	You're just in time.	SetTelopTable
+Script/scenario/p620/G00_1_02c.sx#171	今日はまた 一段と酒がすすむ……	Today we shall drink more sake...	SetTelopTable
+Script/scenario/p620/G00_1_02c.sx#183	肴は 死合う者どもの発する気合い	And the spirit, of those who face~ndeath shall give us appetite.	SetTelopTable
+Script/scenario/p620/G00_1_02c.sx#208	一合二合と切り結ぶごとに昂ぶっておる	Each crossing of swords only intensifies it...	SetTelopTable
+Script/scenario/p620/G00_1_02c.sx#220	迫る信長との戦	Soon the time will be right, 	SetTelopTable
+Script/scenario/p620/G00_1_02c.sx#245	その機運も熟するわ	for the imminent battle with Nobunaga.	SetTelopTable
+Script/scenario/p620/G00_1_02c.sx#269	どれ ひとつ 舞ってみるか……	I suppose it's time for a performance...	SetTelopTable
+Script/scenario/p620/G00_1_02c.sx#281	儂は ただ一人 覇道をゆく	I shall become, the sole victor!	SetTelopTable
+Script/scenario/p620/G00_1_02c.sx#306	何人たりとも 止めること 許さん！	No amount of men shall stop me!	SetTelopTable
+Script/scenario/p620/G00_1_02c.sx#318	天下を治むる儂の器に	All shall fall at my sword,	SetTelopTable
+Script/scenario/p620/G00_1_02c.sx#343	すべて のみ込んでくれるわ！	and I shall... I shall rule all!	SetTelopTable
+Script/scenario/p620/G00_1_02c.sx#699	是非もないことよ……	I suppose this is fate...	SetTelopTable
+Script/scenario/p620/G00_1_02c.sx#711	静流姫に…伝えよ……	Tell Princess Shizuru...	SetTelopTable
+Script/scenario/p620/G00_1_02c.sx#736	汝 覇道を進むべし とな……	She must follow the path to victory...	SetTelopTable
+Script/scenario/p620/G00_1_02c.sx#761	さもなくば 天奈のような小国	For if she fails, then our little Amana...	SetTelopTable
+Script/scenario/p620/G00_1_02c.sx#786	すぐに他国に呑みこまれようぞ……	shall be swallowed by another...	SetTelopTable
+Script/scenario/p620/G00_1_02c.sx#823	父のようになりたくなくば……	If she wishes to avoid her father's fate...	SetTelopTable
+Script/scenario/p620/G00_1_02c.sx#835	殺したくなくとも……	Then she must kill!	SetTelopTable
+Script/scenario/p620/G00_1_02c.sx#860	殺せ……	Even if it pains her...	SetTelopTable
+Script/scenario/p620/G00_1_02c.sx#885	壊したくなくとも 壊せとな……	She must destroy, even if it breaks her heart...	SetTelopTable
+Script/scenario/p620/G00_1_02c.sx#924	しかと……伝えたぞ！	You must... tell her!	SetTelopTable
+Script/scenario/p620/G00_1_02c.sx#1391	なぜ とどめを刺さん……	Why didn't you kill me?	SetTelopTable
+Script/scenario/p620/G00_1_02c.sx#1403	儂になさけをかける気か……？	Is this your attempt to mercy?	SetTelopTable
+Script/scenario/p620/G00_1_02c.sx#1415	笑止！	Pathetic!	SetTelopTable
+Script/scenario/p620/G00_1_02c.sx#1465	そのような弱腰	You really think...	SetTelopTable
+Script/scenario/p620/G00_1_02c.sx#1477	信長に……信玄に……	that such weakness will work...	SetTelopTable
+Script/scenario/p620/G00_1_02c.sx#1489	通じるものかよ……	on Nobunaga? Or Shingen?	SetTelopTable
+Script/scenario/p620/G00_1_02c.sx#1501	弱者必滅……	The weak shall perish...	SetTelopTable
+Script/scenario/p620/G00_1_02c.sx#1526	それが乱世の心得……	That is the rule of a land in chaos...	SetTelopTable
+Script/scenario/p620/G00_1_02c.sx#1538	つまりは…………	In other words...	SetTelopTable
+Script/scenario/p620/G00_1_02c.sx#1550	おまえのような弱者に敗れる儂もまた	If I've lost to one as weak as you,	SetTelopTable
+Script/scenario/p620/G00_1_02c.sx#1575	弱者であったということよ……	that only makes me weak, as well...	SetTelopTable
+Script/scenario/p620/G00_1_02c.sx#1587	そして……	Know this...	SetTelopTable
+Script/scenario/p620/G00_1_02c.sx#1612	弱者は ただ……	Those who are weak...	SetTelopTable
+Script/scenario/p620/G00_1_02c.sx#1624	消え去るのみ……！	Shall vanish from this land!	SetTelopTable
+Script/scenario/p620/G00_1_02c.sx#1661	静流姫に伝えい！	Tell Princess Shizuru that...	SetTelopTable
+Script/scenario/p620/G00_1_02c.sx#1686	地獄で待っておるとなっっっ！	I'll be waiting for her... in... hell...	SetTelopTable

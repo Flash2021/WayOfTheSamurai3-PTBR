@@ -1,0 +1,704 @@
+Script/users/A00_3_00a_S090.sx#232	なかなか手練れがそろったようだな	I see we have quite an interesting group.	SetTelopTable
+Script/users/A00_3_00a_S090.sx#257	では これより審査をはじめる	Now, we shall begin.	SetTelopTable
+Script/users/A00_3_00a_S090.sx#269	死を恐れぬ真の侍のみが	Only a true samurai, with no fear of death...	SetTelopTable
+Script/users/A00_3_00a_S090.sx#294	大殿とともに~n天下をつかむことができる	may rule the land with Lord Shuzen Fujimori.	SetTelopTable
+Script/users/A00_3_00a_S090.sx#306	その覚悟のある者は~n一歩前へでるがいい！	Let only those that have prepared~nthemselves, step forward!	SetTelopTable
+Script/users/A00_3_00a_S090.sx#331	おまえは……	You...	SetTelopTable
+Script/users/A00_3_00a_S090.sx#356	いいだろう~nその力 存分にふるうがいい	Very well. Show me everything you've got.	SetTelopTable
+Script/users/A00_3_00a_S090.sx#368	この梅宮信之助~nしかと見届けようぞ	And we will see... I will judge you~nwith my own eyes.	SetTelopTable
+Script/users/A00_3_00a_S090.sx#393	では 始め！	Now... Fight!	SetTelopTable
+Script/users/A00_3_00a_S090.sx#709	なかなかの腕だ	That's some skill you've got.	SetTelopTable
+Script/users/A00_3_00a_S090.sx#734	お主なら我が藤森家でも~n活躍できるだろう	Fujimori Clan, could use someone like you.	SetTelopTable
+Script/users/A00_3_00a_S090.sx#773	殿が天下をとれば~n立身出世は望むがままだ	Once our lord takes over Japan, you shall~nbe successful in whatever you desire.	SetTelopTable
+Script/users/A00_3_00a_S090.sx#798	励めよ！	Work hard!	SetTelopTable
+Script/users/A00_3_00a_S090.sx#1027	覚悟は認めてやろう	I accept your courage,	SetTelopTable
+Script/users/A00_3_00a_S090.sx#1052	だが 腕はいまいちだな	but your skills need some work.	SetTelopTable
+Script/users/A00_3_00a_S090.sx#1064	その程度の腕では	With that level of skill,	SetTelopTable
+Script/users/A00_3_00a_S090.sx#1089	我が藤森家の家臣として~n認めるわけにはいかん	I will not allow you to work for Fujimori Clan.	SetTelopTable
+Script/users/A00_3_00a_S090.sx#1352	何の真似だ？	What are you doing?	SetTelopTable
+Script/users/A00_3_00a_S090.sx#1377	この連中では不服だというのか？	These men are here to fight.~nDo you think you're better?	SetTelopTable
+Script/users/A00_3_00a_S090.sx#1584	その通りだ	I know I am!	SetTalkSelect
+Script/users/A00_3_00a_S090.sx#1585	いえ そんなことはないです	We will see.	SetTalkSelect
+Script/users/A00_3_00a_S090.sx#1603	面白い	Interesting...	SetTelopTable
+Script/users/A00_3_00a_S090.sx#1628	では 拙者みずから~n吟味役を務めてやろう！	Fine... Prepare to fight~nand, I'll test you myself.	SetTelopTable
+Script/users/A00_3_00a_S090.sx#1703	ならば 大人しく待て	Be patient, and put that away.	SetTelopTable
+Script/users/A00_3_00a_S090.sx#1728	それでは審査を始める	The examination will now start.	SetTelopTable
+Script/users/A00_3_00a_S090.sx#1753	各々準備は良いか？	Everyone, are you ready?	SetTelopTable
+Script/users/A00_3_00a_S090.sx#1929	ふむ なかなかの腕だ	Hm... That was impressive.	SetTelopTable
+Script/users/A00_3_00a_S090.sx#1954	これならば 十分役に立つだろう	You should prove quite useful to us.	SetTelopTable
+Script/users/A00_3_00a_S090.sx#1966	よし お主を取り立てることにする	Now, you shall be appointed as a vassal.	SetTelopTable
+Script/users/A00_3_00a_S090.sx#2443	死を恐れぬ真の侍のみが~n大殿とともに 天下をつかむことができる	Only a true samurai, with no fear of death, and~na strong desire to succeed will be victorious.	SetTelopTable
+Script/users/A00_3_00a_S090.sx#2493	お前……	Uh, really?	SetTelopTable
+Script/users/A00_3_00a_S090.sx#2530	この私が しかと見届けてやる	We will see. I'll judge you with my own eyes.	SetTelopTable
+Script/users/A00_3_00a_S090.sx#3087	よし では始めろ！	All right then, fight!	SetTelopTable
+Script/users/A00_3_00a_S090.sx#3211	10文もらった	You received 10 Yen.	InfoPlate
+Script/users/A00_3_00a_S090.sx#3226	200文もらった	You received 200 Yen.	InfoPlate
+Script/users/A00_4_02b_S190.sx#7	その荷 藤森の兵糧だな！	Are these, provisions for Fujimori forces?	SetTelopTable
+Script/users/A00_4_02b_S190.sx#32	こちらへ渡してもらおう！	We'll take them from here.	SetTelopTable
+Script/users/A00_4_02b_S190.sx#44	久しぶりの米だな~nこれで腹いっぱい食えるぞ！	This is the first rice in a long time.~nTonight, we feast like lords!	SetTelopTable
+Script/users/A00_4_02b_S190.sx#69	い いえ これは……	N-no, this is not the...	SetTelopTable
+Script/users/A00_4_02b_S190.sx#94	寄こせ！	Give them here!	SetTelopTable
+Script/users/A00_4_02b_S190.sx#132	逆らうなら斬る！	Refuse and you die!	SetTelopTable
+Script/users/A00_4_02b_S190.sx#324	ん？ なんだ おまえは……？！	Huh? Who are you?!	SetTelopTable
+Script/users/A00_4_02b_S190.sx#349	さっさと消えろ！	Get out of my sight!	SetTelopTable
+Script/users/A00_4_02b_S190.sx#374	それとも我らの邪魔をする気か？！	Or do you plan on getting in our way?!	SetTelopTable
+Script/users/A00_4_02b_S190.sx#481	盗賊どもめ成敗いたす！	Thieves! I shall punish you!	SetTalkSelect
+Script/users/A00_4_02b_S190.sx#482	盗みはよくないぞ	Stealing is bad, you know.	SetTalkSelect
+Script/users/A00_4_02b_S190.sx#500	違う！ 我らは盗賊ではない！	No! We're not thieves!	SetTelopTable
+Script/users/A00_4_02b_S190.sx#525	そうだ！ これは我々 真の侍の~n誇りをかけた戦いなのだ！	He's right! We wouldn't risk our honor as~ntrue samurai! There's a war going on!	SetTelopTable
+Script/users/A00_4_02b_S190.sx#594	これは断じて盗みなどではない！	This is not thievery!	SetTelopTable
+Script/users/A00_4_02b_S190.sx#619	藤森の兵糧を断つための戦だ！	We're trying to cut off Fujimori's supplies!	SetTelopTable
+Script/users/A00_4_02b_S190.sx#687	盗賊がなにを偉そうに！	You thieves have some attitude!	SetTalkSelect
+Script/users/A00_4_02b_S190.sx#688	どういうことだ？	What do you mean?	SetTalkSelect
+Script/users/A00_4_02b_S190.sx#706	何だとぉ？！	What nerve!	SetTelopTable
+Script/users/A00_4_02b_S190.sx#731	貴様ァ！！	Samurai!	SetTelopTable
+Script/users/A00_4_02b_S190.sx#756	聞き捨てならんぞ！	We are going to show you!	SetTelopTable
+Script/users/A00_4_02b_S190.sx#844	ま 待て！ 話をきいてくれ！	Stop! Listen to us! Wait a second!	SetTelopTable
+Script/users/A00_4_02b_S190.sx#869	俺たちは 盗みなどしない！	We don't steal things from the innocent!	SetTelopTable
+Script/users/A00_4_02b_S190.sx#1032	どうした なんの騒ぎだ……？	What's going on?~nWhat's with all the noise?	SetTelopTable
+Script/users/A00_4_02b_S190.sx#1057	こいつが 俺たちのことを~n盗賊だと……	This person, called us thieves...	SetTelopTable
+Script/users/A00_4_02b_S190.sx#1082	俺たちは 桜花党という桜井家復興の~n志を失わない真の侍集団だ！	We're not. We are Ouka Clan, a group of true~nsamurai devoted to rebuilding Sakurai Clan!	SetTelopTable
+Script/users/A00_4_02b_S190.sx#1107	これは敵の兵糧を断つ兵法だ	We're trying to cut off enemy supplies!	SetTelopTable
+Script/users/A00_4_02b_S190.sx#1132	盗賊などと一緒にするな！	So don't you call us thieves!	SetTelopTable
+Script/users/A00_4_02b_S190.sx#1144	お お言葉ですが この荷は~n町の米問屋が商った米でごぜぇやす	Pardon me for interrupting, sorry,~nbut these provisions were purchased~nfrom the town rice dealer.	SetTelopTable
+Script/users/A00_4_02b_S190.sx#1169	兵糧などと そんなご大層な~nもんではごぜぇやせんが……	This is not the food supply for Fujimori Clan.	SetTelopTable
+Script/users/A00_4_02b_S190.sx#1194	なに！ 俺は藤森の兵糧と聞いて……	What?! I heard that it was for Shuzen...	SetTelopTable
+Script/users/A00_4_02b_S190.sx#1219	行け…… お前らは先に帰ってろ！	Go! Get back to the castle!	SetTelopTable
+Script/users/A00_4_02b_S190.sx#1244	はっ！	Yes, sir!	SetTelopTable
+Script/users/A00_4_02b_S190.sx#1269	で では 私どももこれで……！	Well, we'll get back on our way.	SetTelopTable
+Script/users/A00_4_02b_S190.sx#1294	たしかに松崎殿は藤森の兵糧だと……	I'm sure Genjuro said it was~nprovisions for Shuzen...	SetTelopTable
+Script/users/A00_4_02b_S190.sx#1346	なぜ こんな手違いが……	How could this have happened?	SetTelopTable
+Script/users/A00_4_02b_S190.sx#1739	やや？！ 貴様 藤森の手の者か！	What?! Are you one of Fujimori's men?!	SetTelopTable
+Script/users/A00_4_02b_S190.sx#1764	斬れ！ 生かして返すな！	Kill him! Don't let him get away alive!	SetTelopTable
+Script/users/C00_2_01a.sx#7	おいッ！~n貴様が持っているその小箱	Hey! What's with the box?	SetTelopTable
+Script/users/C00_2_01a.sx#32	それはなんだ？！	What is that?	SetTelopTable
+Script/users/C00_2_01a.sx#44	なんだとは？	What is it?	SetTelopTable
+Script/users/C00_2_01a.sx#69	ただ 薬が入っているだけだが	It just contains some medicine...	SetTelopTable
+Script/users/C00_2_01a.sx#81	俺が言っているのは~nその箱の蒔絵のことだ！	I'm not talking about the contents,~nI'm talking about the markings on it!	SetTelopTable
+Script/users/C00_2_01a.sx#106	それは 桜井の家紋ではないか！	Isn't that the family crest of~nthe Sakurai Clan?	SetTelopTable
+Script/users/C00_2_01a.sx#157	俺は知っているぞ	I know about you.	SetTelopTable
+Script/users/C00_2_01a.sx#169	貴様がかつて~n桜井の三本刀と呼ばれていたことをな	You used to be one of the ^Three Swords of~nthe Sakurai Clan,^ if I remember correctly.	SetTelopTable
+Script/users/C00_2_01a.sx#181	おかしいと思っていたのだ	I always thought it strange...	SetTelopTable
+Script/users/C00_2_01a.sx#206	桜井の忠臣が~n藤森家に仕官するなどな！	that a Sakurai loyalist, would~nserve the Fujimori Clan!	SetTelopTable
+Script/users/C00_2_01a.sx#218	昔の話はよしてもらおう	That's enough talk of the past.	SetTelopTable
+Script/users/C00_2_01a.sx#243	今の拙者は~n大殿に忠誠を誓っている	My allegiance, now lies with our lord.	SetTelopTable
+Script/users/C00_2_01a.sx#255	小箱も便利だから使っているだけ……	This box has no real meaning.	SetTelopTable
+Script/users/C00_2_01a.sx#307	下種の勘ぐりはやめてくれ	Quit it with your petty suspicions.	SetTelopTable
+Script/users/C00_2_01a.sx#338	下種の勘ぐりだと？	^Petty suspicions^?	SetTelopTable
+Script/users/C00_2_01a.sx#363	どうかな……	We'll see about that.	SetTelopTable
+Script/users/C00_2_01a.sx#375	貴様の魂胆など~nわかっているのだぞ	I'm on to you and your ulterior motives.	SetTelopTable
+Script/users/C00_2_01a.sx#387	なにを根拠にしての~nその物言いだ？	And on what do you base your accusations?	SetTelopTable
+Script/users/C00_2_01a.sx#412	なにか証拠でもあるのか？	Do you have any proof?	SetTelopTable
+Script/users/C00_2_01a.sx#424	証拠もないのに ~nおかしな言いがかりは やめてもらおう	Unless you have proof,~ndon't bother me with your accusations.	SetTelopTable
+Script/users/C00_2_01a.sx#449	迷惑だ	I'm busy.	SetTelopTable
+Script/users/C00_2_01a.sx#474	いつか貴様の尻尾を~nつかんでやるぞ！	Every rat eventually gets trapped!	SetTelopTable
+Script/users/C00_2_01a.sx#1085	なんだ 貴様~nなにか言いたいことでもありそうだな	What do you want? It looks like you've~ngot something on your mind.	SetTelopTable
+Script/users/C00_2_01a.sx#1110	どうした？	Well, what is it?	SetTelopTable
+Script/users/C00_2_01a.sx#1235	その家紋 高種村で見た	I saw that crest in Takatane Village.	SetTalkSelect
+Script/users/C00_2_01a.sx#1236	いや……なにも……	Oh... it's nothing...	SetTalkSelect
+Script/users/C00_2_01a.sx#1267	役立たずが！	Useless!	SetTelopTable
+Script/users/C00_2_01a.sx#1279	どいつも こいつも……	Every last one of you!	SetTelopTable
+Script/users/C00_2_01a.sx#1291	おぬし まさか……	I know you...	SetTelopTable
+Script/users/C00_2_01a.sx#1316	いや なんでもない……	No, I must be mistaken...	SetTelopTable
+Script/users/C00_2_01a.sx#1456	どうやら尻尾をつかんだようだ	It looks like I've finally caught you.	SetTelopTable
+Script/users/C00_2_01a.sx#1468	信之助 首を洗って待っていろ	Shinnosuke... Prepare to lose your head.	SetTelopTable
+Script/users/C00_2_01a.sx#1480	よし ただちに高種村へ向かうぞ	Perfect. We'll leave for~nTakatane Village right now.	SetTelopTable
+Script/users/C00_2_01a.sx#1505	貴様もこい！	You're coming, too!	SetTelopTable
+Script/users/C00_2_01a.sx#1517	これで……	I suppose...	SetTelopTable
+Script/users/C00_2_01a.sx#1542	我が夢も幻と消えるか……	My dream was... never meant to be...	SetTelopTable
+Script/users/C00_4_01_S070.sx#7	どうした？  不安か？	What's wrong? Don't worry.	SetTelopTable
+Script/users/C00_4_01_S070.sx#32	心配すんなって	There's nothing to be afraid of.	SetTelopTable
+Script/users/C00_4_01_S070.sx#96	まあ黙って~n俺の言う通りにやってりゃいいのよ	Well, just listen to me and~ndo exactly as I say, alright?	SetTelopTable
+Script/users/C00_4_01_S070.sx#108	たっぷりおいしい思いをさせてやるぜ	This is going to be good!	SetTelopTable
+Script/users/C00_4_01_S070.sx#133	おっと 予定通り おいでなすったな	Wonderful... It looks like~nthey'll be right on time.	SetTelopTable
+Script/users/C00_4_01_S070.sx#158	城仕えは時間にも正確っとくらぁ	Castle workers are always on time, eh?	SetTelopTable
+Script/users/C00_4_01_S070.sx#195	さあ行くぜ！	All right, let's move. Go!	SetTelopTable
+Script/users/C00_4_01_S070.sx#313	いつ来ても不気味な場所だな	This place is always so creepy.	SetTelopTable
+Script/users/C00_4_01_S070.sx#338	天狗でも出て来そうだ	Wouldn't be surprised~nif a tengu jumped out.	SetTelopTable
+Script/users/C00_4_01_S070.sx#350	くわばら くわばら	Hey, don't jinx us!	SetTelopTable
+Script/users/C00_4_01_S070.sx#375	こんな薄気味悪いところ~nさっさと越えちまおう	Let's just hurry up and get past~nthis dark, dangerous place.	SetTelopTable
+Script/users/C00_4_01_S070.sx#465	よーし いけ！ いけぇ！	Now, go! Go!	SetTelopTable
+Script/users/C00_4_01_S070.sx#490	誰ひとり生かして帰すんじゃねえぞ！	Don't let anyone get out alive!	SetTelopTable
+Script/users/C00_4_01_S070.sx#518	うわあっ！~nで 出たっ 桜花党だっ！	It's them! The Ouka Clan!	SetTelopTable
+Script/users/C00_4_01_S070.sx#575	待ち伏せか？！	Is this an ambush?!	SetTelopTable
+Script/users/C00_4_01_S070.sx#990	どうだい  藤森の兵糧狙いだろうと~n事前にわかってりゃ ちょろいもんよ	See what I told you. When you have~ngood information on your enemy,~nit makes the job that much easier.	SetTelopTable
+Script/users/C00_4_01_S070.sx#1015	さて あとは天奈城の信之助って野郎が~n責任を問われて大ごと って寸法だ	Well now, this will look like Shinnosuke's doing,~nand should cause a lot of trouble for him and~neverybody else.	SetTelopTable
+Script/users/C00_4_01_S070.sx#1040	ま そっちは~nうまくいこうがどうしようが 関係ねぇがな……	Well, we got what we wanted, so I don't~ncare what happens in Castle Amana.	SetTelopTable
+Script/users/C00_4_01_S070.sx#1092	さあ さっさと荷をねぐらに~n運ぶとしようかい！	Come on now.~nGet these provisions back to the castle!	SetTelopTable
+Script/users/C00_4_01_S070.sx#1267	護衛を全て倒すべし	Kill the guards!	InfoPlate
+Script/users/C00_4_01_S070.sx#1284	おいおい もう全部片付けちまったぜ~nそんなぶっそうなもんは……	Hey, hey. What are you doing, they're all dead,~nyou can put that away now...	SetTelopTable
+Script/users/C00_4_01_S070.sx#1309	EN:So... 	So... 	SetTelopTable
+Script/users/C00_4_01_S070.sx#1334	そうかい おいしいとこを~n独り占めってぇ腹かい……	I see how it is...~nYou want to take all the credit for all of this, huh?	SetTelopTable
+Script/users/C00_4_01_S070.sx#1346	ま 野武士の頭なんぞをやってりゃ~nそういうのの相手もしなきゃならねぇ	I suppose if you want to lead these bandits,~nthen I have no choice but to fight you.	SetTelopTable
+Script/users/C00_4_01_S070.sx#1371	面倒くせぇこった	You're just a pain in the ass.	SetTelopTable
+Script/users/C00_4_01_S070.sx#1396	ま いいだろう	It doesn't matter!	SetTelopTable
+Script/users/C00_4_01_S070.sx#1408	覚悟！	Prepare yourself!	SetTelopTable
+Script/users/C00_4_01_S070.sx#1610	おまえなんぞにやられるとは	I can't believe I lost to you.	SetTelopTable
+Script/users/C00_4_01_S070.sx#1622	俺も焼きが回ったもんよ……	It seems as if I've lost my edge...	SetTelopTable
+Script/users/C00_4_01_S070.sx#1634	俺は 弱ぇ自分が	To be weak... was what I...	SetTelopTable
+Script/users/C00_4_01_S070.sx#1659	この世で一番 嫌いだぜ……	Didn't want to happen.~nIt's what I hated most...	SetTelopTable
+Script/users/C00_4_01_S070.sx#1890	な なんでぇ…… 殺さねえのか？	Why... why didn't you kill me?	SetTelopTable
+Script/users/C00_4_01_S070.sx#1915	わけのわかんねえ奴だぜ……	You don't make any sense...	SetTelopTable
+Script/users/C00_4_01_S070.sx#1927	だがな 覚えてろよ	But you... remember this,	SetTelopTable
+Script/users/C00_4_01_S070.sx#1952	いつかてめぇをぶっ倒して……	Someday I will kill you...	SetTelopTable
+Script/users/C00_4_01_S070.sx#1964	俺が桜花党の頭に返り咲いてやる……！	and take back control of Ouka Clan!	SetTelopTable
+Script/users/D00_3_00_S060.sx#32	来たな	You're here.	SetTelopTable
+Script/users/D00_3_00_S060.sx#44	おぬしもやれ~n飲めぬとは言わせんぞ	Join me. I won't take no for an answer.	SetTelopTable
+Script/users/D00_3_00_S060.sx#81	どうした 小娘？	What's wrong?	SetTelopTable
+Script/users/D00_3_00_S060.sx#93	儂が酔っているかどうか気になるか？	Are you wondering whether I'm drunk or not?	SetTelopTable
+Script/users/D00_3_00_S060.sx#130	酒の十斗や二十斗で~n酔うような儂ではない	I'm not the type to just sit and drink all day.	SetTelopTable
+Script/users/D00_3_00_S060.sx#142	儂は もっとべつのものに 酔うておる	I'm drunk... on something more than sake!	SetTelopTable
+Script/users/D00_3_00_S060.sx#167	十の初陣以来 あまたの戦場で戦い	Since my first battle, at the age of 10,	SetTelopTable
+Script/users/D00_3_00_S060.sx#219	千と二十の首級をあげてきた儂よ	I've taken over 1,000 heads.	SetTelopTable
+Script/users/D00_3_00_S060.sx#250	それが成せたは 初陣より此の方	That was only possible,~nbecause of my natural thirst,	SetTelopTable
+Script/users/D00_3_00_S060.sx#275	激しく酔うておるからに他ならん……	for complete and total power!	SetTelopTable
+Script/users/D00_3_00_S060.sx#287	天下取りという夢にな	I will rule all these lands.	SetTelopTable
+Script/users/D00_3_00_S060.sx#324	蘭  これよりは 漢の話よ	Araragi, only the men shall talk now.	SetTelopTable
+Script/users/D00_3_00_S060.sx#349	下がっておれ	Leave us alone.	SetTelopTable
+Script/users/D00_3_00_S060.sx#804	あれはな	She is...	SetTelopTable
+Script/users/D00_3_00_S060.sx#816	天下取りのために買った女よ	part of my plan to rule this land.	SetTelopTable
+Script/users/D00_3_00_S060.sx#828	高貴な血を受け継ぎ 位だけは高い	She's of royal blood, and holds a high rank.	SetTelopTable
+Script/users/D00_3_00_S060.sx#878	いずれ儂が天下を治めるときに~nいろいろと役にたつ	She'll be useful to me...~nonce my plan succeeds.	SetTelopTable
+Script/users/D00_3_00_S060.sx#890	いま 天に手をとどかそうとするは ~n儂と信長のみ	Only... Nobunaga and I are in~na position, to become ruler.	SetTelopTable
+Script/users/D00_3_00_S060.sx#915	だが 天はひとつ	However, there is only one land.	SetTelopTable
+Script/users/D00_3_00_S060.sx#940	いずれ どちらかが倒れるは宿命	Eventually, one shall fall.	SetTelopTable
+Script/users/D00_3_00_S060.sx#952	どうだ？ おぬし	So I ask... will you...	SetTelopTable
+Script/users/D00_3_00_S060.sx#977	どちらが天下を取るか	stand by my side,	SetTelopTable
+Script/users/D00_3_00_S060.sx#989	儂の隣で見定めてみぬか？	and help make sure that ruler is me?	SetTelopTable
+Script/users/D00_3_00_S060.sx#1399	ほう 儂に牙をむくか？	You dare to challenge me?	SetTelopTable
+Script/users/D00_3_00_S060.sx#1456	うむ 随分とおもしろい余興だ	This is very interesting.	SetTelopTable
+Script/users/D00_3_00_S060.sx#1468	酒の肴くらいにはなるだろうて	This should go well with the sake.	SetTelopTable
+Script/users/D00_3_00_S060.sx#1493	できれば	I only hope that...	SetTelopTable
+Script/users/D00_3_00_S060.sx#1518	儂の酔いを醒ますほどの~n強者であって欲しいものだが……	You can fight hard enough to~nallow me to sober up a little.	SetTelopTable
+Script/users/D00_3_00_S060.sx#1689	おぬしも舞うというのか	You think you can best me?	SetTelopTable
+Script/users/D00_3_00_S060.sx#1701	よかろう 相手をしてやる	Very well, then face me.	SetTelopTable
+Script/users/D00_3_00_S060.sx#1713	だが この舞は命がけぞ	However, this could prove fatal.	SetTelopTable
+Script/users/D00_3_00_S060.sx#1738	儂かおぬし……	For either you...	SetTelopTable
+Script/users/D00_3_00_S060.sx#1750	どちらかのな！	No, just for you...	SetTelopTable
+Script/users/D00_3_00_S060.sx#1915	えっ？！	What?	SetTelopTable
+Script/users/D00_3_00_S060.sx#1940	この儂がこんな……	This can't be... I...	SetTelopTable
+Script/users/D00_3_00_S060.sx#1952	こんなところ……で……	Not... here...	SetTelopTable
+Script/users/D00_3_00_S060.sx#1964	おぬし 強いのう	You must be very powerful.	SetTelopTable
+Script/users/D00_3_00_S060.sx#1989	あの主膳を倒すとは……	I didn't expect Shuzen's death...	SetTelopTable
+Script/users/D00_3_00_S060.sx#2001	じゃが 頭は悪いようじゃ	However, you are also very foolish...	SetTelopTable
+Script/users/D00_3_00_S060.sx#2026	今の天奈に 主膳の力はまだ必要	Amana still needs Shuzen's power.	SetTelopTable
+Script/users/D00_3_00_S060.sx#2038	主膳が倒れた今 信長は一気に~n天奈に攻め込んでくるじゃろうな	With Shuzen dead, Nobunaga will~nnot hesitate to attack Amana.	SetTelopTable
+Script/users/D00_3_00_S060.sx#2063	それを止め 押し戻す力は 	And there is no other in Amana,	SetTelopTable
+Script/users/D00_3_00_S060.sx#2088	この国にはないぞぇ……	with the power to stop him...	SetTelopTable
+Script/users/D00_3_00_S060.sx#2392	なぜ とどめを刺さん……	Why didn't you kill me?	SetTelopTable
+Script/users/D00_3_00_S060.sx#2404	甘いわ！	You fool!	SetTelopTable
+Script/users/D00_3_00_S060.sx#2429	そのような考えで ~n乱世を生き抜くことができるか！	Do you think that honor alone~ncan calm such a chaotic world?	SetTelopTable
+Script/users/D00_3_00_S060.sx#2518	生きのびたくば……	If you want to survive...	SetTelopTable
+Script/users/D00_3_00_S060.sx#2530	非情になれ……	you must throw away your humanity...	SetTelopTable
+Script/users/D00_3_00_S060.sx#2542	それが……できねば……	If you can't do that...	SetTelopTable
+Script/users/D00_3_00_S060.sx#2554	滅ぶ…まで……！	Then you are doomed!	SetTelopTable
+Script/users/D00_3_00_S060.sx#2621	おぬし 思いきりが悪い上に~n頭も悪いようじゃな	You are a very stupid samurai.~nFar more foolish than I thought.	SetTelopTable
+Script/users/D00_3_00_S060.sx#2646	主膳がおらんで~nどう信長に対抗するつもりじゃ	Without Shuzen, how do you~nexpect to fight Nobunaga?	SetTelopTable
+Script/users/D00_3_00_S060.sx#2671	わらわは こんな小国と~n心中するつもりはないぞぇ	I'm not going to stay in such~na small, worthless country!	SetTelopTable
+Script/users/D00_3_01_S050.sx#7	よくきたな	Oh, there you are.	SetTelopTable
+Script/users/D00_3_01_S050.sx#31	遠慮はいらぬ	No need to be reserved.	SetTelopTable
+Script/users/D00_3_01_S050.sx#43	ちこうよれ	Come close.	SetTelopTable
+Script/users/D00_3_01_S050.sx#55	わらわは 天下に~n一番近い男の側にはべる	I serve the man who is closest~nto becoming the ruler of Japan.	SetTelopTable
+Script/users/D00_3_01_S050.sx#67	その男の子をなすために……	I want to bear his son.	SetTelopTable
+Script/users/D00_3_01_S050.sx#79	今 天下にもっとも近きは 藤森主膳	Shuzen Fujimori may be in~nthat position, right now...	SetTelopTable
+Script/users/D00_3_01_S050.sx#91	じゃが あの男は わらわは……	But he's not the one for me...	SetTelopTable
+Script/users/D00_3_01_S050.sx#365	どうじゃ おぬしも天下を目指すか？	Do you want the land of Japan for your own?	SetTelopTable
+Script/users/D00_3_01_S050.sx#377	わらわの高貴な血があれば……	If you have my noble blood line,	SetTelopTable
+Script/users/D00_3_01_S050.sx#389	あながち夢ではあるまいぞ？	it may not be just a dream.	SetTelopTable
+Script/users/D00_3_01_S050.sx#401	だが……	But...	SetTelopTable
+Script/users/D00_3_01_S050.sx#413	そのためには おぬしにも~n命をかけてもらわねばのお	in order to do that, you'd~nhave to risk your own life.	SetTelopTable
+Script/users/D00_3_01_S050.sx#425	どうするか	So, what say you?	SetTelopTable
+Script/users/D00_3_01_S050.sx#437	とくと考えてみることじゃ	Think about that carefully.	SetTelopTable
+Script/users/D00_3_01_S050.sx#449	わらわが…… 	If you want me...	SetTelopTable
+Script/users/D00_3_01_S050.sx#461	天下が欲しければ	If you want the land of Japan for your own,	SetTelopTable
+Script/users/D00_3_01_S050.sx#473	信長も主膳もみな殺せ	then kill Nobunaga, Shuzen, and everyone!	SetTelopTable
+Script/users/D00_3_01_S050.sx#485	そして わらわに~n天下を献げるがいい	And bestow the nation upon me.	SetTelopTable
+Script/users/D00_3_01_S050.sx#877	臆病な男じゃな	You're such a cowardly man.	SetTelopTable
+Script/users/D00_3_01_S050.sx#889	そんなにわらわが怖いか？	Am I really that frightening?	SetTelopTable
+Script/users/D00_3_01_S050.sx#901	それとも 予想以上の剛の者か	Or perhaps, you are better than I thought.	SetTelopTable
+Script/users/D00_3_01_S050.sx#913	見極めねばなるまいな	I would have to determine what you're after.	SetTelopTable
+Script/users/D00_3_01_S050.sx#925	見てのとおり	As you can see...	SetTelopTable
+Script/users/D00_3_01_S050.sx#937	わらわを守るものはなにもない	I have no one to protect me.	SetTelopTable
+Script/users/D00_3_01_S050.sx#949	ここでわらわを殺し~n主膳への忠誠をまっとうするか	Would you kill me here, and~nfulfill your loyalty to Shuzen?	SetTelopTable
+Script/users/D00_3_01_S050.sx#961	それとも……	Or perhaps...	SetTelopTable
+Script/users/D00_3_01_S050.sx#1234	大殿に仇なす者は殺す！	Any enemy of my Lord must die!	SetTalkSelect
+Script/users/D00_3_01_S050.sx#1235	あなたに興味がある	You've piqued my interest.	SetTalkSelect
+Script/users/D00_3_01_S050.sx#1253	なんじゃと？~nおぬし 本気で言うておるのか？	What? Do you really mean that?	SetTelopTable
+Script/users/D00_3_01_S050.sx#1265	主膳などについていっても~n天下を獲ることはできぬ	No power will come to those~nthat follow the likes of Shuzen.	SetTelopTable
+Script/users/D00_3_01_S050.sx#1277	あの男を間近で見ていた~nわらわが言うのじゃ	I know, I've been closer~nto him than anyone.	SetTelopTable
+Script/users/D00_3_01_S050.sx#1289	間違いはないぞ	Trust me!	SetTelopTable
+Script/users/D00_3_01_S050.sx#1301	ま 待て わらわを殺せば~n主膳が黙っては……！	Wait! Think about it. If you kill me,~nShuzen will have your head!	SetTelopTable
+Script/users/D00_3_01_S050.sx#1313	お おのれ 口惜しや……	You'll regret this...	SetTelopTable
+Script/users/D00_3_01_S050.sx#1325	わらわの……	My...	SetTelopTable
+Script/users/D00_3_01_S050.sx#1337	わらわの夢が……	My dream...	SetTelopTable
+Script/users/D00_3_01_S050.sx#1349	女狐がなにを考えていたか~nおおかたの察しはつくわ	I was fairly sure what that cunning~nvixen was thinking all along.	SetTelopTable
+Script/users/D00_3_01_S050.sx#1361	よい このような事態を~n想定していなかったわけではない	Well, I presumed that something~nlike this may happen.	SetTelopTable
+Script/users/D00_3_01_S050.sx#1373	引き続き 儂に尽くせ！	Now, your devotion is to me!	SetTelopTable
+Script/users/D00_3_01_S050.sx#1878	よう言うた	Very good choice.	SetTelopTable
+Script/users/D00_3_01_S050.sx#1890	腕と胆を備えた男よのぉ	You're a bold man, with great skill.	SetTelopTable
+Script/users/D00_3_01_S050.sx#1902	では わらわも~nおぬしに賭けてみようぞ	Then I, too, shall take a chance on you.	SetTelopTable
+Script/users/D00_3_01_S050.sx#1914	わらわが……天下が欲しければ	If you want me... If you want this land,	SetTelopTable
+Script/users/D00_3_01_S050.sx#1938	そして わらわに天下を献げるがいい	And bestow, the nation, upon me.	SetTelopTable
+Script/users/E00_1_03_fall1.sx#7	報告	Sir!	SetTelopTable
+Script/users/E00_1_03_fall1.sx#19	おお 戻ったか！	Oh, you're back!	SetTelopTable
+Script/users/E00_1_03_fall1.sx#31	見ての通り 状況は最悪だ	This looks bad, and it could get worse.	SetTelopTable
+Script/users/E00_1_03_fall1.sx#43	お頭 裏門からならば~nまだ脱出できますが……	Sir, we can still escape~nthrough the back gate...	SetTelopTable
+Script/users/E00_1_03_fall1.sx#55	バカな！	No!	SetTelopTable
+Script/users/E00_1_03_fall1.sx#67	敵に後を見せるのは~n敗北と同じこと……	Running from an enemy is~nthe same as admitting defeat...	SetTelopTable
+Script/users/E00_1_03_fall1.sx#79	今こそ 桜花党の意地を見せる時！	It's time we show them what~nOuka Clan is made of!	SetTelopTable
+Script/users/E00_1_03_fall1.sx#91	たとえ討ち死にしてでもだ！	Even if it means we die!	SetTelopTable
+Script/users/E00_1_03_fall1.sx#103	それが侍だろう？	We are samurai!	SetTelopTable
+Script/users/E00_1_03_fall1.sx#344	藤森軍に正門を突破されたか	Fujimori's soldiers have broken through...	SetTelopTable
+Script/users/E00_1_03_fall1.sx#356	ここまで来るのは 時間の問題だな	It's only a matter of time before they reach us.	SetTelopTable
+Script/users/E00_1_03_fall1.sx#368	だが 桜花党の意地 見せてやるぞ	We must show them that we are true warriors!	SetTelopTable
+Script/users/E00_1_03_fall1.sx#380	副長 裏門からならば~nまだ 脱出できますが……	Sir! We can still escape through the back gate...	SetTelopTable
+Script/users/E00_1_03_fall1.sx#392	貴様！~n俺に逃げろというのか？！	What?! Are you saying we run?!	SetTelopTable
+Script/users/E00_1_03_fall1.sx#416	桜井家再興のために~n俺は戦ってきたんだ！	I've fought too hard to~nrebuild Sakurai Clan!	SetTelopTable
+Script/users/E00_1_03_fall1.sx#428	桜花党が全滅すれば~nその夢は潰える……	If we're wiped out, then~nour dream dies as well...	SetTelopTable
+Script/users/E00_1_03_fall1.sx#440	ならば 俺が生き残る意味などない！	And I'll have no reason to live!	SetTelopTable
+Script/users/E00_1_03_fall1.sx#704	犬死にして おまえは満足か？	You're okay with dying for nothing?	SetTalkSelect
+Script/users/E00_1_03_fall1.sx#705	ならば 力ずくで引っぱっていく	I'll force you to retreat.	SetTalkSelect
+Script/users/E00_1_03_fall1.sx#706	散り際に 花を咲かせてみろ	Make your last moment honorable.	SetTalkSelect
+Script/users/E00_1_03_fall1.sx#724	犬死……	Dying for nothing?	SetTelopTable
+Script/users/E00_1_03_fall1.sx#736	ここで死ぬことを~nおまえは犬死だと言うのか？	That's what you would call~nit if we were to die here?	SetTelopTable
+Script/users/E00_1_03_fall1.sx#748	不思議だな	It's strange...	SetTelopTable
+Script/users/E00_1_03_fall1.sx#760	おまえが言うと~nそれが真実のように思えてくる……	When you say it,~nit seems so real...	SetTelopTable
+Script/users/E00_1_03_fall1.sx#772	さっきまで 死ぬことしか考えて~nいなかったが……	The only thing on my mind~nwas death, till now...	SetTelopTable
+Script/users/E00_1_03_fall1.sx#784	侍として死ぬことではなく~n桜井家復興こそが 俺の忠義の道	My purpose isn't to die,~nit's to rebuild Sakurai Clan.	SetTelopTable
+Script/users/E00_1_03_fall1.sx#796	副長 それでは……？	Sir, does that mean?	SetTelopTable
+Script/users/E00_1_03_fall1.sx#808	ああ  生きてさえいれば~nいつか再起の機会もあるだろう	Yes, as long as I'm alive,~nthere's still time to rebuild.	SetTelopTable
+Script/users/E00_1_03_fall1.sx#820	桜花党の全員に伝えろ！	Relay the message to everyone!	SetTelopTable
+Script/users/E00_1_03_fall1.sx#832	各々の判断で~n実利城から落ちのびろと！	Tell them to get out of Castle Minori safely!	SetTelopTable
+Script/users/E00_1_03_fall1.sx#844	藤森の包囲を破り~nいつか再び 相見えようぞ！	Break through Fujimori's forces and escape!	SetTelopTable
+Script/users/E00_1_03_fall1.sx#1192	では どうすればいいというのだ？！	Then what do you suggest we do?!	SetTelopTable
+Script/users/E00_1_03_fall1.sx#1204	これは……	This is...	SetTelopTable
+Script/users/E00_1_03_fall1.sx#1216	桜井の……家紋	Sakurai's... crest.	SetTelopTable
+Script/users/E00_1_03_fall1.sx#1228	ここで俺たちが死ねば~n桜井家再興の夢も潰える……	If I die here, so does the dream~nto rebuild Sakurai Clan...	SetTelopTable
+Script/users/E00_1_03_fall1.sx#1240	敵に背を見せるなど~n武士として最大の屈辱……	Running from an enemy, is the~nworst disgrace of a samurai...	SetTelopTable
+Script/users/E00_1_03_fall1.sx#1252	だが今 優先すべきは~n個々の感情ではなく	But, I must... I must put my feelings aside...	SetTelopTable
+Script/users/E00_1_03_fall1.sx#1264	亡き主君への~n忠義を果たすことかもしれん	And remain faithful to my fallen lord.	SetTelopTable
+Script/users/E00_1_03_fall1.sx#1276	総員撤退用意！	Prepare to withdraw!	SetTelopTable
+Script/users/E00_1_03_fall1.sx#1288	各自の判断で実利城を脱出！	Abandon the castle as quickly as possible!	SetTelopTable
+Script/users/E00_1_03_fall1.sx#1634	おまえのような奴に 何がわかる！	What does someone like you know?!	SetTelopTable
+Script/users/E00_1_03_fall1.sx#1646	俺たちは 命をかけていたんだ！	We have risked our lives!	SetTelopTable
+Script/users/E00_1_03_fall1.sx#1658	俺たちが滅びれば もはやこの地に~n桜が咲くことはあるまい	If we die, cherry blossoms shall~nnever bloom again.	SetTelopTable
+Script/users/E00_1_03_fall1.sx#1670	一日千秋の思いで~n桜井家再興を夢見てきた……	For countless days, we dreamt~nof rebuilding Sakurai Clan...	SetTelopTable
+Script/users/E00_1_03_fall1.sx#1682	その思いが おまえにはわかるか？！	How could you possibly understand that?!	SetTelopTable
+Script/users/E00_1_03_fall1.sx#1694	ふ 副長……！	Sir...	SetTelopTable
+Script/users/E00_1_03_fall1.sx#1883	なんだと！	What was that?!	SetTelopTable
+Script/users/E00_1_03_fall1.sx#1895	ことここにいたって~nなにをいいだす？！	How can you say that after~nall that has happened?!	SetTelopTable
+Script/users/E00_1_03_fall1.sx#1907	ここが 俺の死に場所だ	This is where I shall die.	SetTelopTable
+Script/users/E00_1_03_fall1.sx#1919	それを邪魔するというならば……	If you won't let me die here...	SetTelopTable
+Script/users/E00_1_03_fall1.sx#2063	いわれずとも そうするつもりだ	I was planning on that.	SetTelopTable
+Script/users/E00_1_03_fall1.sx#2075	桜井家の侍の心意気	I'll show true Sakurai spirit,	SetTelopTable
+Script/users/E00_1_03_fall1.sx#2087	藤森の犬どもに見せてやる！	to those Fujimori dogs!	SetTelopTable
+Script/users/E00_1_03_fall1.sx#2099	副長……！~n俺たちもお供します！	Sir! We're with you!	SetTelopTable
+Script/users/E00_1_03_fall1.sx#2111	お供します！~n拙者もお供します！	So am I!~nI'm with you, too!	SetTelopTable
+Script/users/E00_1_03_fall1.sx#2135	よし！~nみなに討って出ると伝えろ！	Good! Tell everyone to attack!	SetTelopTable
+Script/users/E00_1_03_fall1.sx#2147	見事 散り花を咲かせようぞ！	Rip them to shreds!	SetTelopTable
+Script/users/E00_1_03_fall1.sx#2398	俺の死に場所を~n作ってくれたんだな……	You have sealed, my fate here...	SetTelopTable
+Script/users/E00_1_03_fall1.sx#2410	ありがた…い………	I thank... you...	SetTelopTable
+Script/users/E00_1_03_fall1.sx#2434	我らも……じきにそちらへ……！	We are... right behind you...	SetTelopTable
+Script/users/E00_1_03_fall1.sx#2674	く 不覚……	Damn... damn you...	SetTelopTable
+Script/users/E00_1_03_fall1.sx#2686	殺せ！	Kill me!	SetTelopTable
+Script/users/E00_1_03_fall1.sx#2698	この恥辱 耐えられん……！	This disgrace... It's unbearable!	SetTelopTable
+Script/users/E00_1_03_fall1.sx#2710	これは……？	Is this?	SetTelopTable
+Script/users/E00_1_03_fall1.sx#2722	桜井の……家紋？！	Sakurai Clan's... family crest?!	SetTelopTable
+Script/users/E00_1_03_fall1.sx#2734	お前まさか 桜井再興のため？！	Are you... going to help us?	SetTelopTable
+Script/users/E00_1_03_fall1.sx#2794	必ず 生き残ってみせる	I must survive.	SetTelopTable
+Script/users/E00_1_03_fall1.sx#2806	そして……	And...	SetTelopTable
+Script/users/E00_1_03_fall1.sx#2818	桜井再興のため~n死力を尽くすことを誓おう	I vow to do what it takes~nto rebuild Sakurai Clan!	SetTelopTable
+Script/users/E00_1_03_fall1.sx#2830	お前も 死ぬなよ……！	You cannot die!	SetTelopTable
+Script/users/E00_1_03_fall1.sx#3303	俺は いついかなるときも~n逃げることなく戦ってきた	I've always faced battle.~nI don't run from a fight.	SetTelopTable
+Script/users/E00_1_03_fall1.sx#3315	それが俺の誇りだった……	I am proud of that...	SetTelopTable
+Script/users/E00_1_03_fall1.sx#3327	だが 死ぬことだけが~n侍の道ではないと……	A samurai's way doesn't~nhave to end in death?	SetTelopTable
+Script/users/E00_1_03_fall1.sx#3339	おまえは そう言うんだな？	Is that what you're saying?	SetTelopTable
+Script/users/E00_1_03_fall1.sx#3351	わかった……	Very well...	SetTelopTable
+Script/users/E00_1_03_fall1.sx#3363	いまは どんな恥に~nまみれてもかまわん！	I shall live, no matter the shame!	SetTelopTable
+Script/users/E00_1_03_fall1.sx#3387	各自の判断で~n藤森の包囲網を突破しろ！	Men! Abandon the castle~nas quickly as possible!	SetTelopTable
+Script/users/E00_1_03_fall1.sx#3399	今となっては~nそれこそが至難だがな……	Today, it may seem difficult...	SetTelopTable
+Script/users/E00_1_03_fall1.sx#3411	だが 俺たちは倒れん！	but we shall not fall!	SetTelopTable
+Script/users/E00_1_03_fall1.sx#3423	いずこかに落ち延び~n再起のときを待つんだ！	We shall escape, and wait~nfor our chance to rebuild!	SetTelopTable
+Script/users/E00_1_03_fall1.sx#3748	桜花党は 藤森軍によって城を枕に	Ouka Clan was defeated by the	SetTelopTable
+Script/users/E00_1_03_fall1.sx#3761	ことごとく討ち死にした。	Fujimori forces, and lay dead on the castle floor.	SetTelopTable
+Script/users/E00_1_03_fall1.sx#3774	だが 最期まで屈せぬ姿は	However, their undying perseverance was a	SetTelopTable
+Script/users/E00_1_03_fall1.sx#3787	まさに侍の意地と誇りそのものであった。	testament to true samurai spirit and glory.	SetTelopTable
+Script/users/E00_1_03_fall1.sx#3800	たとえ その死に	Even if their deaths were unable	SetTelopTable
+Script/users/E00_1_03_fall1.sx#3813	時代を変える意味などないとしても……	to change the course of events.	SetTelopTable
+Script/users/E00_1_03_fall1.sx#3838	桜花党を討ち滅ぼしたぞーっ！	We have destroyed Ouka Clan!	SetTelopTable
+Script/users/E00_1_03_fall1.sx#3854	天守を目指すべし	Head for the castle's keep!	InfoPlate
+Script/users/E00_1_03_fall1.sx#3869	裏門から脱出すべし	Escape from the back gate!	InfoPlate
+Script/users/E00_1_03_fall1.sx#3884	散り際に花を咲かせてみろ	Make a name in the world!	InfoPlate
+Script/users/E00_1_03_fall1.sx#3899	脱出すべし	Escape!	InfoPlate
+Script/users/E00_4_00b.sx#99	こいつぁご機嫌だ！	This is the good stuff!	SetTelopTable
+Script/users/E00_4_00b.sx#130	ほれどうした~nてめえも飲め！騒げ！歌え！	What's wrong? C'mon, drink up!~nMake some noise! Sing for me!	SetTelopTable
+Script/users/E00_4_00b.sx#155	た たいへんだっ！！	Look! We've got company!	SetTelopTable
+Script/users/E00_4_00b.sx#180	なんだ どうしたってんだ？	What? What's wrong?	SetTelopTable
+Script/users/E00_4_00b.sx#205	い 今までに見たこともないほどの~n藤森の軍勢が この城へ……！	Shuzen's forces, are on their way~nin numbers I've never seen before!	SetTelopTable
+Script/users/E00_4_00b.sx#230	なんだと？！	What did you say?!	SetTelopTable
+Script/users/E00_4_00b.sx#255	味方の四倍以上の大軍勢だ！~nすでに 囲まれている！	They must be four times larger than our forces!~nWe're already defeated!	SetTelopTable
+Script/users/E00_4_00b.sx#280	そんなバカな！	It can't be!	SetTelopTable
+Script/users/E00_4_00b.sx#305	くそっ！~n俺たちはここで死ぬのか！	Damn! We're all going to die here!	SetTelopTable
+Script/users/E00_4_00b.sx#355	て…てめえら！~nここはまかせたぞ！！	Me?! This place is in your hands now!	SetTelopTable
+Script/users/E00_4_00b.sx#674	一人だけ逃がすわけにはいかん！	I won't let you run away!	SetTalkSelect
+Script/users/E00_4_00b.sx#675	まかせてください！	Leave it to me!	SetTalkSelect
+Script/users/E00_4_00b.sx#693	何のつもりだ てめえ……！~nそこをどきやがれ！	Who do you think you are?~nGet out of my way.	SetTelopTable
+Script/users/E00_4_00b.sx#718	いいか てめえらの代わりは~n幾らでもいるが 俺の代わりはいねえ！	Listen, we could replace you in an instant.~nI, on the other hand, cannot be replaced.	SetTelopTable
+Script/users/E00_4_00b.sx#743	てめえらの仕事は命を懸けて~n俺を守ることだろうが！	Your job is to risk your life to protect me!~nSo, just do your job!	SetTelopTable
+Script/users/E00_4_00b.sx#768	どけ！~nそこをどかねえと叩き斬るぞ！！	Move it! Or else I'll cut you down!	SetTelopTable
+Script/users/E00_4_00b.sx#913	よし よく言った！	That's the spirit!	SetTelopTable
+Script/users/E00_4_00b.sx#938	それでこそ真の侍だ！！	The spirit of a true samurai!	SetTelopTable
+Script/users/E00_4_00b.sx#950	このあとの指揮はまかせたぞ！	All further orders are up to you!	SetTelopTable
+Script/users/E00_4_00b.sx#975	てめえがここの~n新しい頭になるんだ！！	You're the new leader for Ouka Clan!	SetTelopTable
+Script/users/E00_4_00b.sx#987	俺ぁ援軍を引き連れて~n必ずここに戻ってくる！！	I promise that I would be back~nwith reinforcements!	SetTelopTable
+Script/users/E00_4_00b.sx#1012	だからてめえら……！	In the meantime...	SetTelopTable
+Script/users/E00_4_00b.sx#1037	それまで死ぬんじゃねえぞ！！	Try to stay alive!	SetTelopTable
+Script/users/E00_4_00b.sx#1189	ならば僕もお供します	Then, I'll go with you.	SetTalkSelect
+Script/users/E00_4_00b.sx#1207	そ……そうかい	You want to come?	SetTelopTable
+Script/users/E00_4_00b.sx#1232	じゃあ てめえも来い	Alright. Come, then.	SetTelopTable
+Script/users/E00_4_00b.sx#1244	俺たちは援軍を連れて戻ってくる！！	We've got to get reinforcements!	SetTelopTable
+Script/users/E00_4_00b.sx#1269	後は頼んだぞ！	It's up to you guys, now!	SetTelopTable
+Script/users/E00_4_00b.sx#1722	いやだ……！~nまだ死にたく……ねえ……	No, no! I don't want to die... not yet...	SetTelopTable
+Script/users/E00_4_00b.sx#1774	俺ぁ……まだまだ……生きる……んだ……！	I have to... I... I have to, live...	SetTelopTable
+Script/users/E00_4_00b.sx#1786	寒ぃ……！	Cold...	SetTelopTable
+Script/users/E00_4_00b.sx#1811	母ちゃん……！ 寒ぃ……よぉ……	Mommy, it's so cold...	SetTelopTable
+Script/users/E00_4_00b.sx#1904	てめえよくもお頭を……！	What?! What the hell did you just do?!	SetTelopTable
+Script/users/E00_4_00b.sx#1929	待ってください！	Wait!	SetTelopTable
+Script/users/E00_4_00b.sx#1954	死んだのは~n誇りを失った負け犬だ……	His dignity is gone.~nJust a defeated dog with no honor.	SetTelopTable
+Script/users/E00_4_00b.sx#1966	だがあんたは違う……	But you... You're not the same...	SetTelopTable
+Script/users/E00_4_00b.sx#1991	あんたこそ真の侍だぜ	You're a true samurai.	SetTelopTable
+Script/users/E00_4_00b.sx#2003	これからはあんたをお頭と呼ぶ	From now on, you're our leader.	SetTelopTable
+Script/users/E00_4_00b.sx#2028	俺たちを率いて戦ってくだせえ！！	Lead us into battle!	SetTelopTable
+Script/users/E00_4_00b.sx#2434	情けをかけて~nいい気になってんじゃねえぞ	Don't be so proud, just because~nyou showed me mercy.	SetTelopTable
+Script/users/E00_4_00b.sx#2446	外にゃ敵がうじゃうじゃいる	This place is teeming with our enemies.	SetTelopTable
+Script/users/E00_4_00b.sx#2471	どのみちもう俺たちゃ助からねえ	In any case, we are doomed.	SetTelopTable
+Script/users/E00_4_00b.sx#2483	てめぇがどこまで戦う気か……	How long do you think you can fight?	SetTelopTable
+Script/users/E00_4_00b.sx#2508	ここで見ててやるぜ……	I'll watch you from here...	SetTelopTable
+Script/users/E00_4_00b.sx#2967	俺にケンカを売るつもりか？	Are you trying to pick a fight with me?	SetTelopTable
+Script/users/E00_4_00b.sx#2992	調子に乗るなこの雑魚がぁ！	I'll cut you to pieces, fool!	SetTelopTable
+Script/users/E00_4_00b.sx#4252	藤森兵を倒すべし！	Defeat Fujimori's warriors!	InfoPlate
+Script/users/E00_4_00c_S180.sx#7	ほう 貴様が新しい頭か	So, you're the new leader.	SetTelopTable
+Script/users/E00_4_00c_S180.sx#32	なるほど それなりに腕はたちそうだ	I suppose you look skilled enough for the job.	SetTelopTable
+Script/users/E00_4_00c_S180.sx#44	だが 残念だったな	But, you're out of luck.	SetTelopTable
+Script/users/E00_4_00c_S180.sx#69	桜花党 貴様らはここまでだ！	This is the end, of Ouka Clan!	SetTelopTable
+Script/users/E00_4_00c_S180.sx#254	こんなところで……	How could I die...	SetTelopTable
+Script/users/E00_4_00c_S180.sx#266	俺は死ぬのか……	In a place like this?	SetTelopTable
+Script/users/E00_4_00c_S180.sx#278	いや……	No...	SetTelopTable
+Script/users/E00_4_00c_S180.sx#290	犬死はいやだ……	I don’t want to die, like a dog...	SetTelopTable
+Script/users/E00_4_00c_S180.sx#426	こ…こんな馬鹿な……	It... it can't be...	SetTelopTable
+Script/users/E00_4_00c_S180.sx#451	……憶えて……ろよ……	You'll pay for this...	SetTelopTable
+Script/users/E00_4_00c_S180.sx#526	ふん やる気か	I see you're eager.	SetTelopTable
+Script/users/E00_4_00c_S180.sx#551	だが これだけの数を~n相手に どこまでやれるかな？	But, how long can you fend~noff an army, of this many?	SetTelopTable
+Script/users/E00_4_00d_S200.sx#7	戦っている仲間も 武士の誇りもおいて~nどこへ行くつもりだ？	Where do you think you're going?~nYou're leaving everyone, along with your dignity.	SetTelopTable
+Script/users/E00_4_00d_S200.sx#32	おまえは もっと~n芯のある男だと思っていたがな	I thought you had more courage than that.	SetTelopTable
+Script/users/E00_4_00d_S200.sx#57	どうやら俺の~n買いかぶりだったようだ……	It looks like I gave you too much credit.	SetTelopTable
+Script/users/E00_4_00d_S200.sx#82	おまえのような卑劣な男を~n許すわけにはいかない！	A coward like you, cannot be forgiven!	SetTelopTable
+Script/users/E00_4_00d_S200.sx#208	こんな奴に負けるとは……	How could I lose, to someone like you...	SetTelopTable
+Script/users/E00_4_00d_S200.sx#245	考えたら駄目ですぜ 頭	Forget about it, sir.	SetTelopTable
+Script/users/E00_4_00d_S200.sx#270	さあ 行きましょう……	Now, let's go...	SetTelopTable
+Script/users/E00_4_00d_S200.sx#378	この俺が おまえのような~n卑劣な男に負けるとは……！	How could I lose a fight, to a coward like you!	SetTelopTable
+Script/users/E00_4_00d_S200.sx#403	俺は おまえも侍の志をもつ奴と~n信じていたのに……	I thought, you had the spirit of a true samurai...	SetTelopTable
+Script/users/E00_4_00d_S200.sx#428	気にすることはありやせんぜ	Don't worry yourself about that.	SetTelopTable
+Script/users/E00_4_00d_S200.sx#453	命あってのものだねだ	Be thankful you're still alive.	SetTelopTable
+Script/users/E00_4_00d_S200.sx#465	さあ さっさと逃げましょうや	Now, let's get out of here.	SetTelopTable
+Script/users/E00_4_00d_S200.sx#648	ほう  覚悟を完了したか？	So, are you ready?	SetTelopTable
+Script/users/E00_4_00d_S200.sx#685	だが 卑劣な裏切り者などに~nこの俺は負けん！	But, I won't lose to a cowardly traitor, like you!	SetTelopTable
+Script/users/E00_4_01a_S120.sx#7	来てくれると思っていた……	I knew you'd come...	SetTelopTable
+Script/users/E00_4_01a_S120.sx#32	今 この機を逃せば	If we don't act now,	SetTelopTable
+Script/users/E00_4_01a_S120.sx#57	この手で主膳の首をあげる機会は~nなくなるかもしれん	I may never get the chance~nto take Shuzen's head again.	SetTelopTable
+Script/users/E00_4_01a_S120.sx#69	私が狙うは~n主膳の首ただひとつ！	All I can think about, is killing that man!	SetTelopTable
+Script/users/E00_4_01a_S120.sx#94	たとえ信長であろうとも~n奴の首を取らせてなるものか！	No one else shall have that~npleasure, not even Nobunaga!	SetTelopTable
+Script/users/E00_4_01a_S120.sx#119	私は天奈城へ斬り込む	I'll fight my way into the castle.	SetTelopTable
+Script/users/E00_4_01a_S120.sx#144	もとより死地であることは覚悟の上	And accept death should it come.	SetTelopTable
+Script/users/E00_4_01a_S120.sx#156	それでも……	I know...	SetTelopTable
+Script/users/E00_4_01a_S120.sx#168	私は……	I must go.	SetTelopTable
+Script/users/E00_4_01a_S120.sx#193	私の意地を通したい	I have to show him what I'm made of.	SetTelopTable
+Script/users/E00_4_01a_S120.sx#205	死ぬことで貫ける生もあるはずだ	Dying is also part of living!	SetTelopTable
+Script/users/E00_4_01a_S120.sx#242	おまえは どうする？	What will you do?	SetTelopTable
+Script/users/E00_4_01a_S120.sx#544	おまえの最期を見届けよう	I'm with you, until the end.	SetTalkSelect
+Script/users/E00_4_01a_S120.sx#545	犬死にするのは勘弁だ	I don't want to die.	SetTalkSelect
+Script/users/E00_4_01a_S120.sx#563	そうか！	Really?!	SetTelopTable
+Script/users/E00_4_01a_S120.sx#588	ならば 互いの最期を見届けあおう	Then, we have a plan.~nWe shall fight together.	SetTelopTable
+Script/users/E00_4_01a_S120.sx#613	おまえとなら 私は……	Together to the end.	SetTelopTable
+Script/users/E00_4_01a_S120.sx#625	はじめて会った時から おまえは	I've always thought that we were alike,	SetTelopTable
+Script/users/E00_4_01a_S120.sx#650	どこか私に似ていると思っていた……	from the very first moment I met you...	SetTelopTable
+Script/users/E00_4_01a_S120.sx#662	もっと別の時代	In a different time,	SetTelopTable
+Script/users/E00_4_01a_S120.sx#687	別の出逢い方なら	if we met somewhere else,	SetTelopTable
+Script/users/E00_4_01a_S120.sx#699	今とは違う生き方が~nあるのかもしれない	perhaps we'd be living differently now.	SetTelopTable
+Script/users/E00_4_01a_S120.sx#711	でも 今の私たちには~nこれしか選べない……	But this place, is where we are now...	SetTelopTable
+Script/users/E00_4_01a_S120.sx#749	きっと不器用なのだろうな	I guess we'll just have to live~nwith the way things are.	SetTelopTable
+Script/users/E00_4_01a_S120.sx#761	私もおまえも……	Both you and me.	SetTelopTable
+Script/users/E00_4_01a_S120.sx#773	では ともに死ににいくとするか	Anyway, what do you say, we go die?	SetTelopTable
+Script/users/E00_4_01a_S120.sx#798	狙うは主膳の首 ただひとつ！	Shuzen Fujimori! Your head is mine!	SetTelopTable
+Script/users/E00_4_01a_S120.sx#1180	そうか 無理を言ってすまない	Sorry, I'm asking too much.	SetTelopTable
+Script/users/E00_4_01a_S120.sx#1205	私はひとりで戦ってきたんだ……	I've always fought alone...	SetTelopTable
+Script/users/E00_4_01a_S120.sx#1230	死ぬのもひとりが似合いだな	So, I guess I'll die alone.	SetTelopTable
+Script/users/E00_4_01a_S120.sx#1387	必ず主膳を斬る！	Shuzen will die!	SetTalkSelect
+Script/users/E00_4_01a_S120.sx#1388	おまえと心中なんて御免だ	Die with you? No thanks.	SetTalkSelect
+Script/users/E00_4_01a_S120.sx#1389	主膳殿を斬らせるわけにはいかぬ	I can't let you kill Lord Shuzen.	SetTalkSelect
+Script/users/E00_4_01a_S120.sx#1407	気合いが入っているな	I can see you're ready.	SetTelopTable
+Script/users/E00_4_01a_S120.sx#1432	もしかして おまえも……	You might have the same...	SetTelopTable
+Script/users/E00_4_01a_S120.sx#1444	いや 余計な詮索はよそう	No, I shouldn't ask questions.	SetTelopTable
+Script/users/E00_4_01a_S120.sx#1469	古傷は 誰にでもあるものだ	Everyone has old scars.	SetTelopTable
+Script/users/E00_4_01a_S120.sx#1894	私の最期を見届ける というのは~nそういう意味か……	So this is what you meant~nby seeing me, until the end...	SetTelopTable
+Script/users/E00_4_01a_S120.sx#1919	ひとりで戦うのは慣れている……	I'm used to fighting alone...	SetTelopTable
+Script/users/E00_4_01a_S120.sx#1944	今度も そうするだけだ！	This time will be no different!	SetTelopTable
+Script/users/E00_4_01a_S120.sx#2075	おまえ だけは……	I never thought, you...	SetTelopTable
+Script/users/E00_4_01a_S120.sx#2183	な 情けをかけるつもりか……	Are you showing me mercy?	SetTelopTable
+Script/users/E00_4_01a_S120.sx#2208	主膳を殺せないなら~n私が生きている意味などないのに……	If I can't kill Shuzen, then~nthere's no reason to live...	SetTelopTable
+Script/users/E00_4_01a_S120.sx#2258	私は これからどうすれば……	What do I do now?	SetTelopTable
+Script/users/E00_4_01c_S200.sx#7	ほう 妙に城内が騒がしいと思って~n来てみれば……	I heard something inside the castle.	SetTelopTable
+Script/users/E00_4_01c_S200.sx#45	なかなか面白い舞を~n舞っている者がいるではないか	Well, I see you two are adding~nsome entertainment.	SetTelopTable
+Script/users/E00_4_01c_S200.sx#70	藤森主膳！	Shuzen Fujimori!	SetTelopTable
+Script/users/E00_4_01c_S200.sx#95	それにしても	Even so...	SetTelopTable
+Script/users/E00_4_01c_S200.sx#120	たった二匹のアリに~nここまで攻め込まれるとは……	Letting two rats come attack us...	SetTelopTable
+Script/users/E00_4_01c_S200.sx#132	我が兵の不甲斐ないことよ	How disappointing our soldiers are!	SetTelopTable
+Script/users/E00_4_01c_S200.sx#157	おまえたちには見込みがある	You two, however, have impressed me.	SetTelopTable
+Script/users/E00_4_01c_S200.sx#182	どうだ 儂の配下とならんか？	What do you say?~nWill you serve me?	SetTelopTable
+Script/users/E00_4_01c_S200.sx#194	黙れ！	Shut up!	SetTelopTable
+Script/users/E00_4_01c_S200.sx#219	私は おまえを殺すために~n今まで生きてきたんだ！	I've waited my whole life to kill you!	SetTelopTable
+Script/users/E00_4_01c_S200.sx#231	ふん 復讐だと……	A revenge?	SetTelopTable
+Script/users/E00_4_01c_S200.sx#256	つまらん！	Nonsense!	SetTelopTable
+Script/users/E00_4_01c_S200.sx#268	後ろばかり見ている者が~nこの儂を倒せると思うか！	How can someone so tormented~nby the past, defeat me?!	SetTelopTable
+Script/users/E00_4_01c_S200.sx#664	おまえのような者を~nこれまでに何度も屠ってきた……	I've killed many like yourself in the past...	SetTelopTable
+Script/users/E00_4_01c_S200.sx#689	儂に勝てると思うなよッ！	Don't think, that you can best me!	SetTelopTable
+Script/users/Ead_0_00_S030.sx#7	侍ってさぁ……	You know...	SetTelopTable
+Script/users/Ead_0_00_S030.sx#32	おいら もっと~nカッコいいもんだと思ってたんだ	I thought, being samurai would be cool.	SetTelopTable
+Script/users/Ead_0_00_S030.sx#44	でも そうでもないみたいだよな	Looks like, I was wrong, huh?	SetTelopTable
+Script/users/Ead_0_00_S030.sx#69	あんちゃん見てて~nよ～くわかったよ	After watching you, now I know better.	SetTelopTable
+Script/users/Ead_0_00_S030.sx#81	あ～あ もう侍になるの~n止めちまおうかなぁ……	Maybe I won't become~na samurai after all...	SetTelopTable
+Script/users/Ead_0_00_S030.sx#106	ところでさ  あんちゃん	By the way, what exactly,	SetTelopTable
+Script/users/Ead_0_00_S030.sx#131	結局 天奈で~n何がしたかったわけ？	did you want to do in Amana anyway?	SetTelopTable
+Script/users/Ead_0_00_S030.sx#143	ま 別にいいけどさ……	Not that it matters...	SetTelopTable
+Script/users/Ead_0_00_S030.sx#168	こうなったら せめて~n天奈城に攻め込んで	Why don't you fight your way~ninto Castle Amana...	SetTelopTable
+Script/users/Ead_0_00_S030.sx#193	一花咲かせてみたら？	and make a name for yourself?	SetTelopTable
+Script/users/Ead_0_00_S030.sx#452	もちろん そのつもりだった！	That's exactly what I was going to do!	SetTalkSelect
+Script/users/Ead_0_00_S030.sx#453	そんな怖いことできるか！	No way! That's too scary for me!	SetTalkSelect
+Script/users/Ead_0_00_S030.sx#471	へぇ～  本当に？	Huh... oh, really?	SetTelopTable
+Script/users/Ead_0_00_S030.sx#496	あんまり 無理しないほうがいいぜ	Don't push yourself too hard!	SetTelopTable
+Script/users/Ead_0_00_S030.sx#521	足 ふるえてんじゃないの？	I can see your knees shaking!	SetTelopTable
+Script/users/Ead_0_00_S030.sx#533	でも 天奈城に乗りこんで~nあんちゃんが主膳を倒しちゃったら……	But... if you could sneak into the castle,~nand defeat Lord Shuzen...	SetTelopTable
+Script/users/Ead_0_00_S030.sx#558	一気に名も上がるってもんだ	You'd become famous overnight!	SetTelopTable
+Script/users/Ead_0_00_S030.sx#583	まあ がんばってよ	In any case, good luck.	SetTelopTable
+Script/users/Ead_0_00_S030.sx#595	応援してるぜ！	I'm cheering for you!	SetTelopTable
+Script/users/Ead_0_00_S030.sx#836	やっぱりね	Thought so.	SetTelopTable
+Script/users/Ead_0_00_S030.sx#861	あんちゃんなら~nきっとそう言うと思った	I knew that's what you were going to say.	SetTelopTable
+Script/users/Ead_0_00_S030.sx#873	あ～あ  やっぱりおいら~n侍になんか ならなくてもいいや	Now, I'm definitely not going to be a samurai.	SetTelopTable
+Script/users/Ead_0_00_S030.sx#898	あんちゃんみたいに~nなりたくないもんね	I wouldn't want to turn out like you.	SetTelopTable
+Script/users/Ead_0_00_S030.sx#1033	うわぁ 格好悪ぅ……	Wow, that's so not cool!	SetTelopTable
+Script/users/Ead_0_00_S030.sx#1058	子供にしか いばれないのかよ	Are kids the only ones you can bully?	SetTelopTable
+Script/users/Ead_0_00_S030.sx#1070	もういいよ	That's enough.	SetTelopTable
+Script/users/Ead_0_00_S030.sx#1095	あんちゃんに期待した~nおいらが馬鹿だった	I guess I was stupid to have~nexpected so much of you.	SetTelopTable
+Script/users/Ead_0_00_S030.sx#1203	あんちゃん~n格好悪いと思わないのか？	Aren't you... ashamed of yourself?	SetTelopTable
+Script/users/Ead_0_00_S030.sx#1228	子供相手に そんなことしてさ	You know, bullying a kid like that.	SetTelopTable
+Script/users/Ead_2_00_S040.sx#7	見つけたぞ……	I found you...	SetTelopTable
+Script/users/Ead_2_00_S040.sx#32	おせい……	You're the enemy of Osei...	SetTelopTable
+Script/users/Ead_2_00_S040.sx#44	いや 桜井家の御姫君	Princess Shizuru...	SetTelopTable
+Script/users/Ead_2_00_S040.sx#56	静流様の仇め……	You are Sakurai Clan's worst enemy!	SetTelopTable
+Script/users/Ead_2_00_S040.sx#68	お主によって 拙者の夢	Because of you, both my dreams...	SetTelopTable
+Script/users/Ead_2_00_S040.sx#93	この国の命運は絶たれた……	and the fate of Amana are no more.	SetTelopTable
+Script/users/Ead_2_00_S040.sx#105	その罪 万死に値する	Such a crime, is befitting of 10,000 deaths.	SetTelopTable
+Script/users/Ead_2_00_S040.sx#130	潔く拙者の刀の錆となれ！	You shall become but rust on my sword!	SetTelopTable
+Script/users/Ead_2_00_S040.sx#357	静流…様……	Princess... Shizuru...	SetTelopTable
+Script/users/Ead_2_00_S040.sx#382	お許しください	Forgive me...	SetTelopTable
+Script/users/Ead_2_00_S040.sx#394	仇を討つこともできず	I have failed.	SetTelopTable
+Script/users/Ead_2_00_S040.sx#406	拙者は……	I couldn't serve, my Lord...	SetTelopTable
+Script/users/Ead_2_00_S040.sx#519	裏切り者の汚名を着……	Pretending to be a traitor...	SetTelopTable
+Script/users/Ead_2_00_S040.sx#544	泥をすすり……	Accepting disgrace...	SetTelopTable
+Script/users/Ead_2_00_S040.sx#556	それでも 果たせぬというのか……	I still couldn't fulfill my duty...	SetTelopTable
+Script/users/Ead_2_00_S040.sx#593	それを成せなかったのは	My inexperience was the...	SetTelopTable
+Script/users/Ead_2_00_S040.sx#618	拙者が未熟ゆえのこと！	reason that I failed!	SetTelopTable
+Script/users/Ead_2_00_S040.sx#630	梅宮信之助 死してお詫びする	With my death, accept my apology!	SetTelopTable
+Script/users/Ead_2_00_S040.sx#668	静流……	Shizuru...	SetTelopTable
+Script/users/Ead_2_00_S040.sx#979	ふん…… 望むところだ	I couldn't ask for anything more.	SetTelopTable
+Script/users/Ead_2_00_S040.sx#1043	今さら命乞いか！	Begging for your life now?!	SetTelopTable
+Script/users/Ead_2_00_S040.sx#1068	聞く耳など持たぬ！	I'm deaf to your words!	SetTelopTable
+Script/users/F00_0_00_S030.sx#7	信長様が動いて 天奈を取りまく情勢も~n風雲急を告げてきましたねぇ	Ever since my Lord Nobunaga put his forces~non the move, Amana has been in disarray.	SetTelopTable
+Script/users/F00_0_00_S030.sx#32	こうなっては 主膳殿の命も風前の灯火	And now, Shuzen is in a very precarious position.	SetTelopTable
+Script/users/F00_0_00_S030.sx#57	いずれは 信長様に敗れる運命……	Eventually, he will be defeated by Lord Nobunaga...	SetTelopTable
+Script/users/F00_0_00_S030.sx#69	しかし 主膳殿が滅びぬ限り ~n天奈は戦火に包まれ	However, as long as Shuzen holds power,~nAmana will be shrouded in war,	SetTelopTable
+Script/users/F00_0_00_S030.sx#94	民は苦しみ続ける……	and people will continue to suffer...	SetTelopTable
+Script/users/F00_0_00_S030.sx#106	もし どこかの誰かが~n主膳殿の首を取ったなら……	If only someone were to assassinate Shuzen...	SetTelopTable
+Script/users/F00_0_00_S030.sx#131	戦は終わるでしょうにねぇ	The war will come to an end.	SetTelopTable
+Script/users/F00_0_00_S030.sx#143	それに 主膳殿の首を取るような侍なら	And, any samurai who could accomplish that...	SetTelopTable
+Script/users/F00_0_00_S030.sx#168	信長様の覚えもめでたくなるはず……	will certainly be heard by Lord Nobunaga.	SetTelopTable
+Script/users/F00_0_00_S030.sx#180	今すぐ天奈城に乗り込み	If there were only someone who could...	SetTelopTable
+Script/users/F00_0_00_S030.sx#205	主膳殿の首を取る……	fight their way into Castle Amana...	SetTelopTable
+Script/users/F00_0_00_S030.sx#217	何処かに~nそのような猛者がいらっしゃれば	and take the head of Lord Shuzen...	SetTelopTable
+Script/users/F00_0_00_S030.sx#242	すべて解決しますねぇ	all our problems will be taken care of.	SetTelopTable
+Script/users/F00_0_00_S030.sx#582	そういう馬鹿なら ここにいる	You've found your man.	SetTalkSelect
+Script/users/F00_0_00_S030.sx#583	そんな物好きはいないな	I don't think you'll find anyone.	SetTalkSelect
+Script/users/F00_0_00_S030.sx#601	どうやら まだこの国で~n面白いものが見られそうですねぇ	It looks like things in Amana~nare about to get interesting.	SetTelopTable
+Script/users/F00_0_00_S030.sx#626	楽しみにしてますよ	I'm looking forward to it.	SetTelopTable
+Script/users/F00_0_00_S030.sx#709	はて 私の見込みちがいでしたか……	Well then, I suppose I overestimated you...	SetTelopTable
+Script/users/F00_0_00_S030.sx#734	それは残念……	That's unfortunate...	SetTelopTable
+Script/users/F00_0_00_S030.sx#746	では この国が戦火に包まれぬうちに	I suggest you get far, far away from here...	SetTelopTable
+Script/users/F00_0_00_S030.sx#771	せいぜい遠くへお逃げなさい	before Amana is engulfed in war.	SetTelopTable
+Script/users/F00_0_00_S030.sx#903	お願いだ。もう勘弁してくれ	What do you think you're doing?	SetTelopTable
+Script/users/F00_0_00_S030.sx#952	主膳は 俺が殺る	I'll kill Shuzen.	SetTalkSelect
+Script/users/F00_0_00_S030.sx#953	怪しいやつめ……死ね！	I will kill you!	SetTalkSelect
+Script/users/F00_0_00_S030.sx#971	そうですか~nそれは 実に頼もしい	I see. That's nice to hear.	SetTelopTable
+Script/users/F00_0_00_S030.sx#1008	そんなに殺気を~nむき出しにしていては……	Bearing such a thirst for blood...	SetTelopTable
+Script/users/F00_0_00_S030.sx#1033	長生きできませんよ	Your life won't last.	SetTelopTable
+Script/users/F00_0_00_S030.sx#1045	おっと よけいな忠告でしたね……	I'm sorry, that was unnecessary advice.	SetTelopTable
+Script/users/F00_0_00_S030.sx#1070	では あたしはこれで……	I'll take my leave, then...	SetTelopTable
+Script/users/F00_0_00_S030.sx#1222	あたしは ただの商人ですよぉ……！	I... I'm just a simple shop owner!	SetTelopTable
+Script/users/F00_0_00_S030.sx#1247	といったところで~n聞いてはもらえないんでしょうねぇ	I suppose that you... won't listen to me.	SetTelopTable
+Script/users/F00_0_00_S030.sx#1297	こちらも黙ってやられるわけには~nいきませんから	I'm not going to just sit here complacent~nand let you kill me!	SetTelopTable
+Script/users/F00_0_00_S030.sx#1309	ただの商人ですが……	I may be a lowly merchant...	SetTelopTable
+Script/users/F00_0_00_S030.sx#1334	なめてかかると 痛い目にあいますよ	But, you don't want to fool with me.	SetTelopTable
+Script/users/F00_0_00_S030.sx#1529	ここまでの…腕とは……	How can you be so powerful...	SetTelopTable
+Script/users/F00_0_00_S030.sx#1541	やはり……あたしの眼に……	I guess... after all...	SetTelopTable
+Script/users/F00_0_00_S030.sx#1553	狂いはなか……った	I didn't really underestimate you...	SetTelopTable
+Script/users/F00_0_00_S030.sx#1726	な なぜ……	Why...	SetTelopTable
+Script/users/F00_0_00_S030.sx#1751	なぜ 殺さぬ……	Why don't you kill me?	SetTelopTable
+Script/users/F00_0_00_S030.sx#1763	まさか……あなた……	Could it be... are you...	SetTelopTable
+Script/users/F00_0_00_S030.sx#1788	どうやらあたしが思った以上の~n器だったようですねぇ……	It looks like you're far more~nskilled than I had thought.	SetTelopTable
+Script/users/F00_0_00_S030.sx#1813	これから あなたがどう動くか~nとても楽しみです	I'm looking forward to seeing~nwhat you do in the future.	SetTelopTable
+Script/users/F00_0_00_S030.sx#1838	期待していますよ……	Great things, I hope...	SetTelopTable
+Script/users/F00_1_02a_S090.sx#7	やれい！	Do it!	SetTelopTable
+Script/users/F00_1_02a_S090.sx#110	信之助！ 貴様 何用だ？！	Shinnosuke?! What do you want?!	SetTelopTable
+Script/users/F00_1_02a_S090.sx#122	何をする！	What are you doing?!	SetTelopTable
+Script/users/F00_1_02a_S090.sx#134	貴様 やはり~n獅子身中の虫であったか！	I knew it!~nYou treacherous snake!	SetTelopTable
+Script/users/F00_1_02a_S090.sx#146	よい	Leave it.	SetTelopTable
+Script/users/F00_1_02a_S090.sx#158	は？	Huh?	SetTelopTable
+Script/users/F00_1_02a_S090.sx#170	そやつの忠誠が儂ではなく	I knew that his loyalty lay not with me.	SetTelopTable
+Script/users/F00_1_02a_S090.sx#182	桜井に向いておること~nわかっておったわ	But rather with Sakurai Clan.	SetTelopTable
+Script/users/F00_1_02a_S090.sx#194	信之助 今日まで~nよく役にたってくれた	Shinnosuke, you've~nbeen of great use.	SetTelopTable
+Script/users/F00_1_02a_S090.sx#206	礼を言うぞ	For that I thank you	SetTelopTable
+Script/users/F00_1_02a_S090.sx#218	武士の情けだ	So I'll make this quick.	SetTelopTable
+Script/users/F00_1_02a_S090.sx#230	おまえは ここで……	In other words...	SetTelopTable
+Script/users/F00_1_02a_S090.sx#242	討ち取ってくれよう	you die right here.	SetTelopTable
+Script/users/F00_1_02a_S090.sx#266	皆の者 斬れ！ 斬れ！	Kill him! Kill him! Kill him now!	SetTelopTable
+Script/users/F00_1_02a_S090.sx#278	桜井の犬を斬り刻め！	Slice up the dog! Slice up the Sakurai dog!	SetTelopTable
+Script/users/F00_1_02a_S090.sx#1396	信之助殿！ 何事かッ！	Shinnosuke?! What is it?!	SetTelopTable
+Script/users/F00_1_02a_S090.sx#2642	後に残るは 織田信長のみ！	Now only Nobunaga... stands in my way!	SetTelopTable
+Script/users/F00_1_02a_S090.sx#2739	信之助殿 助太刀いたす！	Shinnosuke, I lend you my sword in battle!	SetTalkSelect
+Script/users/F00_1_02a_S090.sx#2740	拙者が出る必要はない	Why should I go out?	SetTalkSelect
+Script/users/F00_1_02a_S090.sx#2741	お侍さん がんばってー！	Good luck, mister samurai!	SetTalkSelect
+Script/users/F00_1_02a_S090.sx#2759	なんと…… この場に~n真の侍がいるとは思わなかった	Well... I certainly didn't expect to~nfind a true samurai here.	SetTelopTable
+Script/users/F00_1_02a_S090.sx#2771	だが今 お主の言葉の真偽を~n確かめている余裕はない	However, I don't have time to find~nout what your true intentions are.	SetTelopTable
+Script/users/F00_1_02a_S090.sx#2783	拙者は 静流様を守るために戦う！	I will fight to protect Princess Shizuru.	SetTelopTable
+Script/users/F00_1_02a_S090.sx#2795	お主の面倒までは見られんぞ！	You had better watch out for yourself!	SetTelopTable
+Script/users/F00_1_02a_S090.sx#2807	この死地においても~nなお儂に逆らうか	You still wish to defy me~nand risk your own life?	SetTelopTable
+Script/users/F00_1_02a_S090.sx#2819	うつけよのぉ……	You're just a fool...	SetTelopTable
+Script/users/F00_1_02a_S090.sx#2843	貴様のような者こそ~n我が片腕にふさわしいのだが……	I could kill the likes of you~nwith my bare hands.	SetTelopTable
+Script/users/F00_1_02a_S090.sx#2855	まあ よい	Why bother...	SetTelopTable
+Script/users/F00_1_02a_S090.sx#2867	しばらくすれば~n気が変わるやもしれぬ	I have vassals to do it for me. 	SetTelopTable
+Script/users/F00_1_02a_S090.sx#2879	やれ！	Kill him!	SetTelopTable
+Script/users/F00_1_02a_S090.sx#3257	こう 敵が多くては……！	There's too many of them...!	SetTelopTable
+Script/users/F00_1_02a_S090.sx#3269	やはり その力惜しいな	It's such a waste to kill you here.	SetTelopTable
+Script/users/F00_1_02a_S090.sx#3281	どうだ 今のことは水に流す	If you give up now I'll forget this.	SetTelopTable
+Script/users/F00_1_02a_S090.sx#3293	儂の家臣とならぬか？	What say you? Will you serve me?	SetTelopTable
+Script/users/F00_1_02a_S090.sx#3305	大殿！ しかし……！	But my Lord...!	SetTelopTable
+Script/users/F00_1_02a_S090.sx#3317	よい こやつの力~n信長との戦いで必ず役に立つ	His power will prove useful~nin my battle with Nobunaga.	SetTelopTable
+Script/users/F00_1_02a_S090.sx#3329	もし反旗を翻すならば~nその時は 殺せばよい	And if he defies me again,~nKill him and be done with it.	SetTelopTable
+Script/users/F00_1_02a_S090.sx#3341	さあ どうだ~nここで犬死など つまらんぞ？	So, what will it be?~nIt'd be a pity to die here like a dog.	SetTelopTable
+Script/users/F00_1_02a_S090.sx#4198	ぜひ家臣にしてください	Please, make me your vassal!	SetTalkSelect
+Script/users/F00_1_02a_S090.sx#4199	ふざけるな！ 断る！	In your dreams!	SetTalkSelect
+Script/users/F00_1_02a_S090.sx#4217	それでよい！	Good!	SetTelopTable
+Script/users/F00_1_02a_S090.sx#4229	では 最初の命を下す	Then here's your first order.	SetTelopTable
+Script/users/F00_1_02a_S090.sx#4241	その男 梅宮信之助を殺せ	Kill that man Shinnosuke Umemiya.	SetTelopTable
+Script/users/F00_1_02a_S090.sx#4253	静流様を救い……	I may have failed...	SetTelopTable
+Script/users/F00_1_02a_S090.sx#4265	桜井家を再興することが~n叶わなかったのは 無念だ……	To rescue Princess Shizuru and~nrebuild Sakurai Clan...	SetTelopTable
+Script/users/F00_1_02a_S090.sx#4277	だが お主は拙者と同じ……	but you and I are one and the same,	SetTelopTable
+Script/users/F00_1_02a_S090.sx#4289	最悪の裏切り者だ	betrayers of the worst kind.	SetTelopTable
+Script/users/F00_1_02a_S090.sx#4301	裏切り者の末路は同じ……	Betrayers face the same fate.	SetTelopTable
+Script/users/F00_1_02a_S090.sx#4313	先に地獄で待っているぞ	I'll be waiting for you in hell.	SetTelopTable
+Script/users/F00_1_02a_S090.sx#4337	これで よい！	Now only Nobunaga stands in my way!	SetTelopTable
+Script/users/F00_1_02a_S090.sx#4920	だが 儂の敵ではないわ！	Your skill could prove useful~nin my battle with Nobunaga, but...	SetTelopTable
+Script/users/F00_1_02a_S090.sx#4932	その腕 信長との戦で~n役に立ちそうだが……	Why bother?	SetTelopTable
+Script/users/F00_1_02a_S090.sx#5077	藤森軍を倒すべし	There were samurai that lived with	SetTelopTable
+Script/users/F00_1_02a_S090.sx#5090	信義に生き 信念に死んだ侍がいた。	loyalty and died with conviction.	SetTelopTable
+Script/users/F00_1_02a_S090.sx#5103	志半ばにして儚くも散っていった	Their lives were short, and they died in vain.	SetTelopTable
+Script/users/F00_1_02a_S090.sx#5116	彼らの無念さ故か	It may be because of their worldly regrets,	SetTelopTable
+Script/users/F00_1_02a_S090.sx#5129	その後 この地に	but it is said that in this land,	SetTelopTable
+Script/users/F00_1_02a_S090.sx#5142	桜の花が咲くことはなくなったという……	cherry blossoms never bloomed again.	SetTelopTable
+Script/users/F00_1_02a_S090.sx#5161	処刑の日	Execution day...	SetTelopTable
+Script/users/Z00_3_01a_S000.sx#7	大殿っ？！	My Lord?!	SetTelopTable
+Script/users/Z00_3_01a_S000.sx#32	そ そんな……	No... no...	SetTelopTable
+Script/users/Z00_3_01a_S000.sx#57	まさか 貴様が大殿を……？！	Did you... Did you do this?!	SetTelopTable
+Script/users/Z00_3_01a_S000.sx#69	ならば……	If so...	SetTelopTable
+Script/users/Z00_3_01a_S000.sx#94	乱世の覇者たる資格を持つは~n歴戦の強者なり！	Then, you are the one who~nwould lead us to victory!	SetTelopTable
+Script/users/Z00_3_01a_S000.sx#119	この桐江正継~nお役にたちますぞ！	I, Masatsugu Kirie,~nam honored to serve you!	SetTelopTable
+Script/users/Z00_3_01a_S000.sx#144	何卒 何卒 よしなに！	Please, It would be my honor!	SetTelopTable
+Script/users/Z00_3_01a_S000.sx#156	大殿！	My Lord!	SetTelopTable
+Script/users/Z00_3_01a_S000.sx#489	もちろん この私も~nお役にたちますぞ！	I am honored to serve you!	SetTelopTable
+Script/users/Z00_3_01a_S000.sx#795	急転直下の暗殺劇。	And so the story of assassination, took a turn.	SetTelopTable
+Script/users/Z00_3_01a_S000.sx#808	藤森主膳が祇州天奈を	While it appeared for an instant,	SetTelopTable
+Script/users/Z00_3_01a_S000.sx#821	平定するかに見えたその一瞬	that Shuzen may conquer Amana,	SetTelopTable
+Script/users/Z00_3_01a_S000.sx#834	名もなき侍が 天奈統一を宣言する。	a nameless samurai now vows to unite this land.	SetTelopTable
+Script/users/Z00_3_01a_S000.sx#847	子が親を殺し	Sons killing fathers, servants becoming lords.	SetTelopTable
+Script/users/Z00_3_01a_S000.sx#860	家臣が主君に成り代わるは戦国の世の常。	Such is common during a Sengoku Period.	SetTelopTable
+Script/users/Z00_3_01a_S000.sx#873	だが そうして成り上がった者に	However, whether or not those that come to power,	SetTelopTable
+Script/users/Z00_3_01a_S000.sx#886	支配者としての器があるかどうかは また別の問題。	have the ability to rule, is another story.	SetTelopTable
+Script/users/Z00_3_01a_S000.sx#899	主膳墜つとの報せを聞いた織田信長は	Nobunaga Oda, having heard of Shuzen's	SetTelopTable
+Script/users/Z00_3_01a_S000.sx#912	ただちに祇州天奈に進軍	death, immediately marched on Amana,	SetTelopTable
+Script/users/Z00_3_01a_S000.sx#925	瞬く間に かの地を制圧。	and conquered it in the blink of an eye.	SetTelopTable
+Script/users/Z00_3_01a_S000.sx#938	そして 地図の上から消えた天奈という地名とともに	And so, Amana's name was erased, and the samurai 	SetTelopTable
+Script/users/Z00_3_01a_S000.sx#951	城主となった侍も消えた。	who had become a castle lord, also disappeared.	SetTelopTable
+Script/users/Z00_3_01a_S000.sx#964	後の世 人々はこれを	People for years to come, would call this,	SetTelopTable
+Script/users/Z00_3_01a_S000.sx#977	天奈の一日天下とよんだのだった――	^The One-night Reign of Amana.^	SetTelopTable
+Script/users/saito4.sx#401	じゃが……	But...	SetTelopTable
+Script/users/saito5.sx#511	　　　　　侍道3~n	　　　　　侍道3~n	SetTelopTable
+Script/users/saito5.sx#525	~n　　　　　　　　　　　　決闘編	~n　　　　　　　　　　　　決闘編	SetTelopTable
+Script/users/saito5.sx#677	　　　やさしい　　　	　　　やさしい　　　	SetTalkSelect
+Script/users/saito5.sx#678	ふつう	ふつう	SetTalkSelect
+Script/users/saito5.sx#679	むずかしい	むずかしい	SetTalkSelect
+Script/users/saito5.sx#1099	武器を選択してください	武器を選択してください	SetTelopTable
+Script/users/saito5.sx#1231	中流刀+なまくら刀+なまくら刀	中流刀+なまくら刀+なまくら刀	SetTalkSelect
+Script/users/saito5.sx#1232	マグロ+ネギ+小枝	マグロ+ネギ+小枝	SetTalkSelect
+Script/users/saito5.sx#1233	竹槍+長ネギ+ホウキ	竹槍+長ネギ+ホウキ	SetTalkSelect
+Script/users/saito5.sx#8244	終	終	SetTelopTable
+Script/users/saito5.sx#8307	~n~n~n~n~n~n~n~n~n　　　　　　　　　　　　　　やさしい	~n~n~n~n~n~n~n~n~n　　　　　　　　　　　　　　やさしい	SetTelopTable
+Script/users/saito5.sx#8333	~n~n~n~n~n~n~n~n~n　　　　　　　　　　　　　　ふつう	~n~n~n~n~n~n~n~n~n　　　　　　　　　　　　　　ふつう	SetTelopTable
+Script/users/saito5.sx#8359	~n~n~n~n~n~n~n~n~n　　　　　　　　　　　　　　むずかしい	~n~n~n~n~n~n~n~n~n　　　　　　　　　　　　　　むずかしい	SetTelopTable
+Script/users/saito5.sx#8375	~n~n~n~n~n~n~n~n~n　　　　　　　　　　　　　　超難しい	~n~n~n~n~n~n~n~n~n　　　　　　　　　　　　　　超難しい	SetTelopTable
+Script/users/saito5.sx#8410	~n~n~n~n~n~n~n~n~n~n~n　　　　　　　　　　　　　　ランク S	~n~n~n~n~n~n~n~n~n~n~n　　　　　　　　　　　　　　ランク S	SetTelopTable
+Script/users/saito5.sx#8448	~n~n~n~n~n~n~n~n~n~n~n　　　　　　　　　　　　　　ランク A	~n~n~n~n~n~n~n~n~n~n~n　　　　　　　　　　　　　　ランク A	SetTelopTable
+Script/users/saito5.sx#8486	~n~n~n~n~n~n~n~n~n~n~n　　　　　　　　　　　　　　ランク B	~n~n~n~n~n~n~n~n~n~n~n　　　　　　　　　　　　　　ランク B	SetTelopTable
+Script/users/saito5.sx#8524	~n~n~n~n~n~n~n~n~n~n~n　　　　　　　　　　　　　　ランク C	~n~n~n~n~n~n~n~n~n~n~n　　　　　　　　　　　　　　ランク C	SetTelopTable
+Script/users/saito5.sx#8562	~n~n~n~n~n~n~n~n~n~n~n　　　　　　　　　　　　　　ランク D	~n~n~n~n~n~n~n~n~n~n~n　　　　　　　　　　　　　　ランク D	SetTelopTable
+Script/users/saito5.sx#8600	~n~n~n~n~n~n~n~n~n~n~n　　　　　　　　　　　　　　ランク E	~n~n~n~n~n~n~n~n~n~n~n　　　　　　　　　　　　　　ランク E	SetTelopTable
+Script/users/saito5.sx#8616	~n~n~n~n~n~n~n~n~n~n~n　　　　　　　　　　　　　　ランク F	~n~n~n~n~n~n~n~n~n~n~n　　　　　　　　　　　　　　ランク F	SetTelopTable
+Script/users/startScript1.sx#33	戦国時代	戦国時代	SetTelopTable
+Script/users/startScript1.sx#45	この地「祇州天奈」も他の地と等しく、土地の支配権をめぐり、紛争を繰り返していた。	この地「祇州天奈」も他の地と等しく、土地の支配権をめぐり、紛争を繰り返していた。	SetTelopTable
+Script/users/startScript1.sx#57	その戦闘に参加し、瀕死の重傷をおった武士がいた。	その戦闘に参加し、瀕死の重傷をおった武士がいた。	SetTelopTable
+Script/users/startScript1.sx#69	物語は、ここより始まる。	物語は、ここより始まる。	SetTelopTable
+Script/users/testScene.sx#7	あああああああああああああああああああああああああああああああああああ	あああああああああああああああああああああああああああああああああああ	SetTelopTable
+Script/users/testScript1.sx#7	……知っているか？	Hey, did you know that...	SetSelif
+Script/users/testScript1.sx#28	むかし、~nここには地蔵とともに~n桜の大木があったのだ	long ago, there used to be a~nlarge cherry tree here with~na bodhisattva statue?	SetSelif
+Script/users/testScript1.sx#49	舞い散る花を、~nお主にも見せて~nやりたかったのだがな……	I wish I could have shown you~nthe flowers as they~ndanced down to the ground...	SetSelif
+Script/users/testScript1.sx#69	花見ならどこででもできる	We can see flowers anywhere.	SetTalkSelect
+Script/users/testScript1.sx#70	桜……桜井か？	Sakura... Sakurai?	SetTalkSelect
+Script/users/testScript1.sx#71	花より団子がいいな	I'd rather eat than watch flowers.	SetTalkSelect
+Script/users/testScript1.sx#89	どこで咲こうと、~n花の美しさは~n変わらんということか……	I see, you mean that flowers~nare beautiful no matter~nwhere they should bloom...	SetSelif
+Script/users/testScript1.sx#110	そうであればいいのだがな	I hope you're right...	SetSelif
+Script/users/testScript1.sx#131	何のことだ？	What do you mean?	SetSelif
+Script/users/testScript1.sx#152	……と、今は言っておこう	...That's all I have to say for now.	SetSelif
+Script/users/testScript1.sx#173	……ふん、お主らしいな	...I should have expected an answer~nlike that from you.	SetSelif
+Script/users/testScript1.sx#194	拙者としたことが~n妙なことを~n口走ってしまったようだ	I think that~nI've said a~nlittle too much.	SetSelif
+Script/users/testScript1.sx#215	すべて忘れてくれ……	Just forget it all...	SetSelif
+Script/users/testScript3.sx#33	よろしい。~n他にみたいものはあるか？	よろしい。~n他にみたいものはあるか？	SetTelopTable
+Script/users/testScript3.sx#57	よろしい。　じっくり見るがよい。~n他にみたいものはあるか？	よろしい。　じっくり見るがよい。~n他にみたいものはあるか？	SetTelopTable
+Script/users/testScript3.sx#71	我は「サンプル神」…~n「サンプルゴット」と呼ぶがいい	我は「サンプル神」…~n「サンプルゴット」と呼ぶがいい	SetTelopTable
+Script/users/testScript3.sx#120	これが「人」だ…~n他にみたいものはあるか？	これが「人」だ…~n他にみたいものはあるか？	SetTelopTable
+Script/users/testScript3.sx#134	これが「人」だ…~nマップの人がサイズチェック用に置いたものだ	これが「人」だ…~nマップの人がサイズチェック用に置いたものだ	SetTelopTable
+Script/users/testScript3.sx#183	死んではいるが「馬」だ…~n他にみたいものはあるか？	死んではいるが「馬」だ…~n他にみたいものはあるか？	SetTelopTable
+Script/users/testScript3.sx#197	これが「馬」だ…　すでに死んでいる…~n他にみたいものはあるか？	これが「馬」だ…　すでに死んでいる…~n他にみたいものはあるか？	SetTelopTable
+Script/users/testScript3.sx#220	我は「サンプル神」…~nお主の望むものを何でも映してやろうぞ！	我は「サンプル神」…~nお主の望むものを何でも映してやろうぞ！	SetTelopTable
+Script/users/testScript3.sx#302	もう一度、神様を見たい	もう一度、神様を見たい	SetTalkSelect
+Script/users/testScript3.sx#303	人に会いたい	人に会いたい	SetTalkSelect
+Script/users/testScript3.sx#304	やっぱ、馬でしょ。　馬…	やっぱ、馬でしょ。　馬…	SetTalkSelect
+Script/users/testScript5.sx#17	そして彼らは歴史の渦へと消えていった。	そして彼らは歴史の渦へと消えていった。	SetTelopTable
+Script/users/testScript5.sx#29	その後の彼らがどうなったか……	その後の彼らがどうなったか……	SetTelopTable
+Script/users/testScript5.sx#41	おそらく生き延びたか……	おそらく生き延びたか……	SetTelopTable
+Script/users/testScript5.sx#53	あるいは道端で力尽きたか……	あるいは道端で力尽きたか……	SetTelopTable
+Script/users/testScript5.sx#65	それを知る者は誰もいない	それを知る者は誰もいない	SetTelopTable
+Script/users/testScript5.sx#82	ええと	ええと	SetTalkSelect
+Script/users/testScript5.sx#83	あの	あの	SetTalkSelect
+Script/users/testScript5.sx#84	その	その	SetTalkSelect
+Script/users/testScript5.sx#120	（かあびい）~nカービー~n何でも吸い込む	（かあびい）~nカービー~n何でも吸い込む	SetTelopTable
+Script/users/testScript5.sx#150	（きんぐ・おぶ・おくやまさん）~nＫｉｎｇ of おくやまさん~nGD部プログラマ~nアクワイアの期待の星	（きんぐ・おぶ・おくやまさん）~nＫｉｎｇ of おくやまさん~nGD部プログラマ~nアクワイアの期待の星	SetTelopTable
+Script/users/yusa.sx#3416	さすがは名無し侍	さすがは名無し侍	SetSelif
+Script/users/yusa.sx#5358	頭なんて下げられてもなぁ。~nまぁ、これやるから帰ってくれや	頭なんて下げられてもなぁ。~nまぁ、これやるから帰ってくれや	SetSelif

@@ -1,0 +1,32 @@
+Script/scenario/p310/C00_2_00_fs.sx#7	……知っているか？	Hey, did you know that...	SetSelif
+Script/scenario/p310/C00_2_00_fs.sx#28	むかし~nここには地蔵とともに~n桜の大木があったのだ	long ago, there used to be a~nlarge cherry tree here with~na bodhisattva statue?	SetSelif
+Script/scenario/p310/C00_2_00_fs.sx#49	舞い散る花を~nお主にも見せて~nやりたかったのだがな……	I wish I could have shown you~nthe flowers as they~ndanced down to the ground...	SetSelif
+Script/scenario/p310/C00_2_00_fs.sx#69	花見ならどこででもできる	We can see flowers anywhere.	SetTalkSelect
+Script/scenario/p310/C00_2_00_fs.sx#70	桜……桜井か？	Sakura... Sakurai?	SetTalkSelect
+Script/scenario/p310/C00_2_00_fs.sx#71	花より団子がいいな	I'd rather eat than watch flowers.	SetTalkSelect
+Script/scenario/p310/C00_2_00_fs.sx#89	どこで咲こうと~n花の美しさは~n変わらんということか……	I see, you mean that flowers~nare beautiful no matter~nwhere they should bloom...	SetSelif
+Script/scenario/p310/C00_2_00_fs.sx#110	そうであればいいのだがな	I hope you're right...	SetSelif
+Script/scenario/p310/C00_2_00_fs.sx#131	何のことだ？	What do you mean?	SetSelif
+Script/scenario/p310/C00_2_00_fs.sx#152	……と 今は言っておこう	...That's all I have to say for now.	SetSelif
+Script/scenario/p310/C00_2_00_fs.sx#173	……ふん お主らしいな	...I should have expected an answer~nlike that from you.	SetSelif
+Script/scenario/p310/C00_2_00_fs.sx#194	拙者としたことが~n妙なことを~n口走ってしまったようだ	I think that~nI've said a~nlittle too much.	SetSelif
+Script/scenario/p310/C00_2_00_fs.sx#215	すべて忘れてくれ……	Just forget it all...	SetSelif
+Script/scenario/p310/Ead_3_00_Before.sx#7	いつ来ても不気味な場所だな	This place is always so creepy.	SetTelopTable
+Script/scenario/p310/Ead_3_00_Before.sx#32	天狗でも出て来そうだ	Wouldn't be surprised~nif a tengu jumped out.	SetTelopTable
+Script/scenario/p310/Ead_3_00_Before.sx#44	くわばら くわばら	Hey, don't jinx us!	SetTelopTable
+Script/scenario/p310/Ead_3_00_Before.sx#69	こんな薄気味悪いところ~nさっさと越えちまおう	Let's just hurry up and get past~nthis dark, dangerous place.	SetTelopTable
+Script/scenario/p310/Ead_3_00_Before.sx#159	よーしぬかるんじゃねぇぞ！	There they are! Now get them!	SetTelopTable
+Script/scenario/p310/Ead_3_00_Before.sx#184	いけ！ いけぇ！	Go, go, go!	SetTelopTable
+Script/scenario/p310/Ead_3_00_Before.sx#196	うわあっ！~nで 出たっ 桜花党だっ！	It's them! The Ouka Clan!	SetTelopTable
+Script/scenario/p310/Ead_3_00_Before.sx#340	藤森の兵糧を守るぞ	I'll protect Fujimori's provisions.	SetTalkSelect
+Script/scenario/p310/Ead_3_00_Before.sx#341	兵糧を奪うのを手伝うぜ	I'll help steal those provisions.	SetTalkSelect
+Script/scenario/p310/Ead_3_00_Before.sx#342	全部敵に見える	They're all enemies!	SetTalkSelect
+Script/scenario/p310/Ead_3_00_Before.sx#360	ひ 退けぇ！ 退けぇ！	Retreat! Retreat!	SetTelopTable
+Script/scenario/p310/Ead_3_00_Before.sx#410	ちくしょう！	Damn it!	SetTelopTable
+Script/scenario/p310/Ead_3_00_Before.sx#521	野武士を追い払うべし	Kill the bandits!	InfoPlate
+Script/scenario/p310/Ead_3_00_Before.sx#536	護衛を全て倒すべし	Kill the guards!	InfoPlate
+Script/scenario/p310/Ead_3_00_Before.sx#551	すべて斬り捨てるべし	Kill them all!	InfoPlate
+Script/scenario/p310/Ead_3_00_Before.sx#566	500文もらった	You got 500 Yen.	InfoPlate
+Script/scenario/p310/Ead_3_00_Before.sx#581	700文手に入れた	You got 700 Yen.	InfoPlate
+Script/scenario/p310/Ead_3_00_Before.sx#596	300文もらった	You got 300 Yen.	InfoPlate
+Script/scenario/p310/Ead_3_00_Before.sx#611	1500文手に入れた	You got 1,500 Yen.	InfoPlate

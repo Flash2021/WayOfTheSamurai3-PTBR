@@ -1,0 +1,348 @@
+Script/scenario/p530/E00_1_04a.sx#7	静流さま~nもはや一刻の猶予もありません！	Your Highness!~nWe don't have a moment to waste!	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#19	今こそ 桜井家の嫡子 桜井静流として~nお家再興を果たす刻です！	It's time for you, Shizuru Sakurai, heir of Sakurai~nClan, to reclaim what is rightfully yours!	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#31	静流……	Shizuru...	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#43	その名は とうに捨てました	I've abandoned that name...	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#55	いまの名は おせい	My name is Osei.	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#67	ひとりの民草として~n生きていくと決めた時につけた名です	It's the name I chose, when I~ndecided to live as a villager.	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#79	な 何を申されます	What, What are you saying?!	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#91	今こそ好機！~n我らが主君 今は亡きお父上の仇を……	This is the time! You must exact revenge~nfor our lord, and your late father!	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#103	わたしは おせいとして~n生きるといいました！	I told you! I live my life as Osei!	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#115	もう争い事は たくさん……	I've had enough fighting...	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#127	わかってください	Please understand.	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#139	わたしは ただ畑を耕し~n土とともに静かに生きたい……	I just... want to live in peace with~nthe land, working in the fields.	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#151	幸太とともにひっそりと……	Quietly, with Kota...	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#163	それだけが望みの女なのです……	That's all I really want...	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#175	し しかし……！	You cannot!	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#187	お主からも何かいってくれ！	Please, say something to her!	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#723	EN:^End the Sakurai bloodline once and for all!^	^End the Sakurai bloodline once and for all!^	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#736	『此度こそ桜井の血筋を根絶やしにせよ！』　	Shuzen, upon discovering Osei's	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#749	村娘 おせいの正体が 桜井家の姫	true identity as the princess of	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#762	静流だと知った主膳は その抹殺に動く	Sakurai Clan, moves to kill her	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#775	天奈をゆるがしかねない	and destroy any slight possibility	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#788	わずかな可能性をも摘み取るために……	of hope for the people of Amana...	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#806	今は桜井家跡取りの力が必要なんだ	We're in dire need of the heir to Sakurai Clan.	SetTalkSelect
+Script/scenario/p530/E00_1_04a.sx#807	主膳を討たねば争いが絶えませぬ	The fighting will only end with Shuzen's defeat.	SetTalkSelect
+Script/scenario/p530/E00_1_04a.sx#808	俺は桜井家再興などやりたくない	I don't want to rebuild Sakurai Clan.	SetTalkSelect
+Script/scenario/p530/E00_1_04a.sx#826	静流様~nこの者の申す通り今こそ好機！	Your Highness, he's right.~nThis is our chance!	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#838	今のままでは主膳の~n気まぐれ一つで村が滅ぼされてしまう	If we do not act quickly, Shuzen~nwill easily destroy the village.	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#850	これまでは なんとか拙者が~n抑えてきましたが いつまで持つか……	So far, I've managed to hold this back,~nbut I can't any longer...	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#862	あなたと同じく 土とともに生きたいと望む~n祇州天奈 すべての民を救うため！	We must do this, to save all the farmers~nof Amana who wish to live in this land!	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#874	どうか力をお貸しください！	Please, lend us your power!	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#886	桜井静流様！	Please, Your Highness!	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#898	わかりました	I understand.	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#910	わたしは再び~n静流の名を名乗りましょう	I shall be Shizuru, and reclaim my true title.	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#922	ありがたき幸せ！	I am most grateful!	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#1329	それは違います	No, you're wrong.	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#1341	主膳を討てば~nまた新たな憎しみの種をまくだけ……	Defeating Shuzen, will only~nspread new seeds of hate...	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#1353	どこかで憎しみの心を捨てねば~n争いはなくならないのです	If you don't, abandon hatred somewhere,~nthe fighting will never stop.	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#1365	それは……そうかもしれません	That... may be true.	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#1377	ですが……姫！	But Your Highness!	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#1389	わたしが静流に戻ったら~nいったいどうなるというの？	What do you expect will happen,~nif I go back to being Shizuru?	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#1401	わたしを旗頭と担ぎ上げ~n桜井家を復興させる？	Will you parade me all around,~nto rebuild Sakurai Clan?	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#1413	それでどうなるというのです？	So, what then?!	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#1425	たくさんの血が流れるだけじゃない！	All it will lead to is bloodshed!	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#1437	し しかし 静流様……	But Your Highness... I...	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#1449	もう たくさん！	That's enough!	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#1461	そんなに殺し合いがしたいなら~n勝手にやって頂戴！	If you want to kill each other~nso much, then do it without me!	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#1473	それとも……	Or maybe...	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#1485	いっそのこと わたしを殺して……	You should... just kill me now...	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#1497	あなたが遺児と名乗ればいいじゃない！	Call yourself heir to Sakurai Clan!	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#1947	あなたなら~nそういってくれると思っていました	That's what... I thought you were going to say.	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#1959	今さら なにをいってるのだ！	What are you talking about?!	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#1971	お主も拙者と同じ考えであろう？	Why don't, why don't you agree with me?	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#2065	どこかで思っていた……	Deep down...	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#2077	これは しょせんは胡蝶の夢と……	I knew this would come...~nOsei is no more...	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#2089	さようなら おせい……	Goodbye, Osei...	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#2106	静流を斬って俺が遺児を名乗る	I'll kill you, Shizuru, and lead Sakurai Clan.	SetTalkSelect
+Script/scenario/p530/E00_1_04a.sx#2107	信之助殿 諦めましょう	Shinnosuke, we should give up.	SetTalkSelect
+Script/scenario/p530/E00_1_04a.sx#2125	姫ッ！	Your Highness!	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#2137	おぬし……	You...	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#2233	やはり かなわぬことなのか……	I thought this, might prove fruitless...	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#2336	もはや隠しだて無用！	There is no use in hiding!	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#2348	おぬしらが桜井家の一粒胤を~nかくまいしこと 明々白々なりッ！	We know that you're hiding someone~nhere in this village, the Sakurai heir!	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#2360	桜井家の嫡子 引き渡してもらおう！	Now, don't wait any longer,~nhand this person over to me!	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#2372	渡さぬ場合は~n主君 藤森主膳の命により……	If you refuse me, we shall do as~nLord Shuzen has ordered...	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#2384	村ごと焼き払うッ！	We'll torch the village!	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#2396	どうだ？！	What'll it be?	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#2547	ここは拙者に任せ おぬしは~n静流様を連れ 祐馬の元へ逃れるのだ	I will handle this. You will take her~nto Yuma, where she will be safe.	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#2559	拙者は 奴らに斬りかかり~n注意を引いて時間をかせぐ！	I'll attack them, and distract their~nattention to buy you some time!	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#2571	あとは任せたぞ！	It's in your hands now!	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#2583	でも……！	Wait!	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#2595	あなたさえいれば 桜井の復興はなる	As long as we have you,~nSakurai Clan will rise again.	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#2607	ならば あなたを守ることこそ我が望み	My only wish then, is to make sure you are safe!	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#2619	心配ご無用	Don't worry about me.	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#2631	この者になら あなたをまかせられる！	I have faith the he can protect you!	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#2643	さあ 早く！！	Now, go!	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#2655	は はい！	Okay.	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#2979	ここで死ぬわけにはいかん	We're not going to die here!	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#2991	二人で切り抜けるぞ！！	We're in this together!	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#3003	いいか おぬしは今や~n桜井家の遺児であることを忘れるな	Listen to me. You must never forget,~nthat you now lead Sakurai Clan.	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#3015	その懐剣を手にしたまま~n死ぬことなど許さんからな！！	I won't forgive you if you die,~nwith that dagger in your hands!	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#3027	いくぞ！	Let's go!	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#3225	来たか……	They're here...	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#3237	わたしのせいで村が……！	This is all my fault!	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#3249	いったい どうすれば……	What do I do?	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#3323	俺が懐剣を持って行く	I'll take the dagger.	SetTalkSelect
+Script/scenario/p530/E00_1_04a.sx#3324	おせいが出て行くしかないな	Osei has to stand before them.	SetTalkSelect
+Script/scenario/p530/E00_1_04a.sx#3369	そ そんな……	No!	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#3400	いや……~nここは この者を信じましょう！	But... You must believe in him!	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#3475	おのれ！　何を言うのだ？！	What! How can you say that?!	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#3487	いいのです…… たしかにそれしか~nみなを救う方策はありません	It's all right... It's the only way,~nthat we can keep everyone safe.	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#3526	なんということだ……	What are you saying?	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#3677	焼き討ちなどしては 桜井家の後継ぎが~n誰なのか わからなくなりますぞ？	If we torch the village, we won't be able~nto tell who the heir to Sakurai Clan is!	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#3689	構わん 桜井の嫡子が出てくれば~n奴らにその罪を問う	I don't care. As long as we have the heir,~nwe can always blame it on them.	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#3701	出てこなければ 皆殺しだ	If no heir, they all die.	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#3713	いずれにせよ 信之助は~nここで始末できるというもの……	In either case, this is where~nwe finish Shinnosuke.	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#3859	ええい 信之助！	Damn, Shinnosuke!	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#3871	藤森を裏切るか……	You betray Lord Shuzen?	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#3910	いや 元から大殿に忠誠を誓ってなど~nいなかったのだな	You never really pledged your~ntrue loyalty to our lord.	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#3941	この桜井の犬め！	You dirty Sakurai dog!	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#3953	皆の者！ 斬れ！ 斬れ！	Everyone, kill them! Kill them all!	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#4187	信之助の働きによって	Thanks to the effort of Shinnosuke,	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#4200	高種村から逃げのびた静流は	Shizuru safely escaped Takatane Village	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#4213	桜花党の祐馬と合流する。	and joined with Yuma of Ouka Clan.	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#4226	一命を賭して桜井の血筋を守ろうとした	Yuma, discovering the true intentions of his	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#4239	兄の真意を知った祐馬は	brother, who risked his life to protect the	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#4252	 己を恥じ 慟哭する。	Sakurai bloodline, laments in his own shame.	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#4265	真の忠臣 信之助を殺させはしないと	Not willing to sacrifice Shinnosuke	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#4278	一同は 処刑場である	and his loyalty, the group makes for 	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#4291	朽葉ヶ原へと急ぐのであった――	Kuchihagahara, a place of executions.	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#4574	おお！ あれはまさしく~n桜井家の家紋！	Look! That's the family crest of Sakurai Clan!	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#4586	なんと こやつが桜井の嫡子か！	So, this is the Sakurai heir!	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#4598	ええい 捕らえろ！	You're mine!	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#4610	これで厄介ごとが~nひとつ片づくというもの	Well, that takes care of one problem.	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#4622	こやつを処刑した後は……	Once they've been executed,	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#4634	奴らにその罪を問うて~n村を滅ぼしてくれる	we'll blame it on them, and destroy the village.	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#4646	拙者は城に戻らねばなりません	I must, get back to the castle.	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#4658	あなたに疑いがかからぬよう	We must avoid any suspicions,	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#4670	あの者を処刑せねばならぬ故……	he will have to die for you to live...	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#4682	そんな……	But, why?	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#4694	それが あの者の選んだ道なのです	That's his fate, the path he has chosen.	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#4706	わかってください……	Understand?	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#5117	そうです わたしこそ~n桜井家の長女 桜井静流です！	That's right. I'm Shizuru, the eldest~ndaughter, of Sakurai Clan!	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#5204	もはや これまでだというのか……？	So this is how it ends?	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#5235	なんのためにこれまで……	But we've come so far...	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#5247	いや……	No...	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#5259	まだ終わってはおらん！	It's not over yet!	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#5998	焼き討ちなどしては桜井家の後継ぎが~n誰なのか わからなくなりますぞ？	If we torch the village, we won't be able~nto tell who the heir to Sakurai Clan is!	SetTelopTable
+Script/scenario/p530/E00_1_04a.sx#6034	この機会に大殿に仇なすものを~nすべて始末してくれるわ	And in either case, we can finish~noff all those against our lord.	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#7	ちっ！！	Ah!	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#32	ここで あなたに会えるなんて！~nよかった……	I'm so glad... to see you here...	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#57	お願い わたしをここから……	Please, take me away from here...	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#82	この国から連れ出してください！	Far away from Amana!	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#190	そう……ですか	Okay, I see...	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#227	無理を言ってごめんなさい	I'm sorry for being stubborn.	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#239	わたしは 村に戻ります	I'll go back to the village now.	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#264	元はといえば~nわたしの問題なのだし……	I suppose, I really only~nhave myself to blame...	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#301	つまらぬことで~n時間を取らせてしまいました	I'm sorry for wasting your~ntime with my selfishness.	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#313	では……	Goodbye, then...	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#511	実は わたしは~n藤森の手の者に追われているんです	The truth is...~nI'm being pursued by Shuzen.	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#536	今も 追っ手がかかって~n藤森の者が もう高種村にまで……	His forces are after me, and~nthey came to Takatane Village.	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#561	これ以上 村のみんなに~n迷惑はかけられない……	I can't place any more burden~non the people of the village...	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#586	だから もう村にはいられません	I... I have to leave.	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#611	訳は これ以上 きかないで……	Please, don't make me explain...	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#636	いずれ 必ずお話しますから……	I promise I'll tell you everything someday...	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#824	わかった。天奈を出よう	Let's leave Amana together.	SetTalkSelect
+Script/scenario/p530/E00_1_05a.sx#825	無理な相談だな	I can't help you.	SetTalkSelect
+Script/scenario/p530/E00_1_05a.sx#843	わたしと一緒にいたら たぶん	If you were to come with me,	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#868	あなたに迷惑をかけてしまう	I'd only be a burden on you.	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#880	それでもいいと言ってくれるなら……	But, if you don't really mind...	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#905	わたしを連れて行ってください……	Then please take me away from here.	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#917	どうか……	Please...	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#942	どうか！	Please!	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#1088	このまま国をでれば	If I actually leave Amana,	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#1113	わたしは~nただの村娘として生きられる……	I could live life as an ordinary girl...	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#1125	そう あなたとともにふたりで……	Yes, together, with you.	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#1150	信之助様？！	Shinnosuke?!	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#1175	あなたを……	I cannot...	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#1200	このまま行かせるわけには ゆかぬ	I cannot let you leave like this.	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#1212	静流姫は 我らが最後の希望	Your Highness, you're our last hope.	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#1237	あなたを失えば~n桜井家は本当に滅びる！	If we lose you...~nSakurai Clan will never rise!	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#1249	さあ 桜井家再興のため	Please, let's rebuild Sakurai Clan!	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#1274	主膳を倒すための旗頭と~nなっていただくため……	With you as our inspiration,~nwe can finally defeat Shuzen.	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#1286	拙者と戻るのです 静流様！	Please come back with me,nplease Your Highness.	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#1311	わたしは 静流なんかじゃない	I am not Shizuru.	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#1336	わたしは……おせい	My name is... Osei.	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#1348	村娘のおせいです……	Osei, a simple villager.	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#1360	わたしは ただ	I just want...	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#1385	この方と一緒に~n静かに暮らしたいだけ……	I just want to live peacefully~nwith this person...	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#1422	世迷い言を！	That is nonsense!	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#1434	ならば 拙者はどうなるのです？！	Then what about all the work I've done?	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#1446	桜井家再興のため	To restore Sakurai Clan,	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#1471	裏切り者の汚名をかぶって~n怨敵 主膳に仕えたこの屈辱は！	I've played the role of a traitor, and endured~nthe disgrace of serving our enemy.	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#1508	わかりました……	I see now...	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#1520	傍らにいるそやつが~n静流様の心を惑わしているのですな	It is all so clear to me...~nThat man at your side is leading your heart astray.	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#1532	この者がいなくなれば	Perhaps if he weren't here,	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#1557	静流様が心を惑わすこともない……	your heart would not be confused...	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#1569	そんな 信之助様！	Wait! Shinnosuke!	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#1594	問答無用！	That's enough!	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#1619	お主を斬り	I'll kill you.	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#1644	その血をもって	And use your blood,	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#1656	桜井再興の礎にしてくれる！	as the foundation of Sakurai Clan!	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#2381	わたしは この道をゆきます	This, is the life I've chosen.	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#2406	二度と 天奈に戻ることはないでしょう	I don't plan on returning to Amana.	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#2418	この先 なにが待っているかは~nわからない	I don't know, what lies ahead of me.	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#2443	でも……	But...	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#2455	あなたと一緒なら わたしは……	I know I'll be fine... with you...	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#2669	よ 寄るな……！	Get, get back!	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#2694	えっ？！	What?	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#2719	武士が果てるときに	When a samurai dies,	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#2744	村娘などに~n最期の姿を見取られたくはない……	he doesn't want his final breath to be~nwitnessed by the eyes of a woman...	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#2756	信之助……様？	Shinnosuke...	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#2806	桜井家の再興を唱えるしか……	My only path in life...	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#2818	敗北した拙者には……	was to rebuild Sakurai Clan...	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#2830	生きる道がなかった	But now that I have fallen...	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#2842	だが…それは………	that... that dream is...	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#2867	結局……	over for me...	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#2891	おぬしなら……	I believe in you...	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#2916	託せ…る	so, take care of...	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#2940	おせいを……	and Osei...	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#2952	たの……む……	Please...	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#3459	見事…だ……	Impressive...	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#3471	信之助様！	Shinnosuke!	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#3546	あなたはもはや~n拙者に用などないはず	I don't believe, you need...~nanything more from me.	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#3571	あなたは……	But, you...	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#3596	あなたの道をいくがいい	You may do as you please.	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#3608	拙者に それを止める術はない	I... I have no way of stopping you.	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#3620	信之助様……	Shinnosuke...	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#3645	お主が 何故とどめを~n刺さないのかは知らぬ	I don't know why you~ndon't just kill me...	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#3670	だが……	However...	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#3682	そのお方に なにかあれば……	Should anything happen to her...	SetTelopTable
+Script/scenario/p530/E00_1_05a.sx#3707	拙者がお主を殺しに行くぞ……！	I shall have your head!	SetTelopTable
+Script/scenario/p530/E00_3_03a.sx#7	梅宮宗近！	Munechika Umemiya!	SetTelopTable
+Script/scenario/p530/E00_3_03a.sx#19	御用検めである！	This is a royal inspection!	SetTelopTable
+Script/scenario/p530/E00_3_03a.sx#31	これはこれは 桐江どの	What has brought you here, Sergeant Kirie?	SetTelopTable
+Script/scenario/p530/E00_3_03a.sx#43	御用検めとはいったい……	What do you mean by royal inspection?	SetTelopTable
+Script/scenario/p530/E00_3_03a.sx#55	この村に 大殿 藤森主膳様に~n反旗を翻がえさんとする者がいる	We know... there is one in this village that~nhas plans to rebel against Lord Shuzen.	SetTelopTable
+Script/scenario/p530/E00_3_03a.sx#67	すみやかに首謀者を引き渡せ	Hand over the ringleader, now.	SetTelopTable
+Script/scenario/p530/E00_3_03a.sx#79	隠しだてすると ためにならんぞ！	Hiding will only make it worse for you.	SetTelopTable
+Script/scenario/p530/E00_3_03a.sx#91	はて これは面妖な~n何のことか わしにはさっぱり……	Well, that is strange. I have no~nidea what you could possibly...	SetTelopTable
+Script/scenario/p530/E00_3_03a.sx#103	黙れ！	Silence!	SetTelopTable
+Script/scenario/p530/E00_3_03a.sx#115	この村で 桜井の家紋を~n見た者がいるのだ！	We have a witness that saw~nthe Sakurai crest here!	SetTelopTable
+Script/scenario/p530/E00_3_03a.sx#127	桜井の家紋が入った懐剣をな！	More specifically,~na dagger with the crest!	SetTelopTable
+Script/scenario/p530/E00_3_03a.sx#151	宗近~nどうやら年貢の納めどきだな	Munechika, this little game is over.	SetTelopTable
+Script/scenario/p530/E00_3_03a.sx#163	桜井の遺児を~nかくまっていたとあらば……	If you're hiding the heir to Sakurai Clan...	SetTelopTable
+Script/scenario/p530/E00_3_03a.sx#175	ただではすまんぞ	you'll pay dearly.	SetTelopTable
+Script/scenario/p530/E00_3_03a.sx#187	どうやら図星のようだな	Looks like I hit the bull's-eye.	SetTelopTable
+Script/scenario/p530/E00_3_03a.sx#199	よし 探せ！	Now, find the heir.	SetTelopTable
+Script/scenario/p530/E00_3_03a.sx#661	御用検めである	This is a royal inspection!	SetTelopTable
+Script/scenario/p530/E00_3_03a.sx#673	代表者 表に出い！	You should get out here now!	SetTelopTable
+Script/scenario/p530/E00_3_03a.sx#685	これはこれは 桐江どの~n御用検めとはいったい……	What brought you here, Sergeant Kirie?~nAnd what do you mean by royal inspection?	SetTelopTable
+Script/scenario/p530/E00_3_03a.sx#781	それは……	Well, I...	SetTelopTable
+Script/scenario/p530/E00_3_03a.sx#793	どうやら年貢の納めどきだな	This little game is over.	SetTelopTable
+Script/scenario/p530/E00_3_03a.sx#805	桜井の遺児を~nかくまっていたとあらば	If you're hiding the heir to Sakurai Clan...	SetTelopTable
+Script/scenario/p530/E00_3_03a.sx#1329	報告	Sir!	SetTelopTable
+Script/scenario/p530/E00_3_03a.sx#1341	この小僧が懐剣を持っていました！	We found this kid with the dagger!	SetTelopTable
+Script/scenario/p530/E00_3_03a.sx#1353	おお そうか	Oh, is that so?	SetTelopTable
+Script/scenario/p530/E00_3_03a.sx#1365	んん？~n貴様が桜井の遺児というわけだな	Hmm? So you're the Sakurai heir, I see.	SetTelopTable
+Script/scenario/p530/E00_3_03a.sx#1377	なんのことだよ！	What are you talking about?!	SetTelopTable
+Script/scenario/p530/E00_3_03a.sx#1389	はなせよっ！	Let me go!	SetTelopTable
+Script/scenario/p530/E00_3_03a.sx#1401	懐剣を持っていたからといって~n桜井の遺児だとは限るまい	Well, just because you had the dagger,~ndoesn't make you the Sakurai heir.	SetTelopTable
+Script/scenario/p530/E00_3_03a.sx#1413	もしかしたら~n自分だけ助かるため この剣を……	Then perhaps, someone gave~nthe dagger to this little child...	SetTelopTable
+Script/scenario/p530/E00_3_03a.sx#1425	ガキに預けたということもある	In an attempt to protect themselves...	SetTelopTable
+Script/scenario/p530/E00_3_03a.sx#1437	だとしたら このガキは……	If that's the case...	SetTelopTable
+Script/scenario/p530/E00_3_03a.sx#1449	そいつのせいで死ぬことになるなぁ	Then this child will die for someone else.	SetTelopTable
+Script/scenario/p530/E00_3_03a.sx#1461	待ってください！	Wait!	SetTelopTable
+Script/scenario/p530/E00_3_03a.sx#1473	その剣は 私のものです	It's mine...	SetTelopTable
+Script/scenario/p530/E00_3_03a.sx#1485	幸太は……~nこの子は関係ありません	Kota... He has nothing to do with it!	SetTelopTable
+Script/scenario/p530/E00_3_03a.sx#1497	あぶり出されて 出てきたか……	So, finally the truth.	SetTelopTable
+Script/scenario/p530/E00_3_03a.sx#1509	よし 引っ捕らえろ！	Now, seize her!	SetTelopTable
+Script/scenario/p530/E00_3_03a.sx#1533	くそっ…… はなせよ！~nはなせったらっ！	Hey... Let me go!~nLet me go, jerk!	SetTelopTable
+Script/scenario/p530/E00_3_03a.sx#1545	ねえちゃん！	Osei!	SetTelopTable
+Script/scenario/p530/E00_3_03a.sx#1557	これで手柄は 俺ひとりのものだ	This is great. I'll get all the credit.	SetTelopTable
+Script/scenario/p530/E00_3_03a.sx#3043	これはこれは……	What has brought you here?	SetTelopTable
+Script/scenario/p530/E00_3_03a.sx#3735	これはこれは……~n御用検めとはいったい……	What brought you here?~nAnd what do you mean by royal inspection?	SetTelopTable
+Script/scenario/p530/E00_3_03a.sx#4520	もしかしたら~n自分だけ助かるため	Perhaps someone gave the~ndagger to this little brat...	SetTelopTable
+Script/scenario/p530/E00_3_03a.sx#4532	この剣を~nガキに預けたということもある	to protect themselves and escape their fate.	SetTelopTable
+Script/scenario/p530/F00_3_01a.sx#34	お おまえ……	You...	SetTelopTable
+Script/scenario/p530/F00_3_01a.sx#59	どうした 小娘？	What's wrong?	SetTelopTable
+Script/scenario/p530/F00_3_01a.sx#84	これで終わりか？	Is that the best you could do?	SetTelopTable
+Script/scenario/p530/F00_3_01a.sx#165	もっと儂を楽しませてみせよ	And I was just beginning to have fun.	SetTelopTable
+Script/scenario/p530/F00_3_01a.sx#202	まずはあいつを倒して~nその後はおまえだ！	First I kill him, and then you're next!	SetTelopTable
+Script/scenario/p530/F00_3_01a.sx#214	藤森主膳！	Shuzen Fujimori!	SetTelopTable
+Script/scenario/p530/F00_3_01a.sx#398	ここまで来たのに……	I've come so far...	SetTelopTable
+Script/scenario/p530/F00_3_01a.sx#475	おっとう……おっかあ……	Father... Mother...	SetTelopTable
+Script/scenario/p530/F00_3_01a.sx#489	ごめんよ……	Mother... Father...	SetTelopTable
+Script/scenario/p530/F00_3_01a.sx#531	みん……な……	I'm sorry...	SetTelopTable
+Script/scenario/p530/F00_3_01a.sx#543	なんて強さだ……	everyone...	SetTelopTable
+Script/scenario/p530/F00_3_01a.sx#709	この世の中で 弱さとは罪！	Such strength...	SetTelopTable
+Script/scenario/p530/F00_3_01a.sx#721	己の弱さを恨むがよい！	Weakness is unforgivable in this world!	SetTelopTable
+Script/scenario/p530/F00_3_01a.sx#746	これから 織田信長と~n一戦やらかそうと言うのだ	You have no one to blame, but yourself!	SetTelopTable
+Script/scenario/p530/F00_3_01a.sx#808	おまえごときに ~n倒される儂ではないわ！	I'm about to go to the war~nagainst Nobunaga.	SetTelopTable
+Script/scenario/p530/F00_3_01a.sx#1077	覚悟！	Prepare yourself!	SetTelopTable
+Script/scenario/p530/F00_3_01a.sx#1127	儂に覚悟を迫るのもよいが	Very well, I shall prepare myself,	SetTelopTable
+Script/scenario/p530/F00_3_01a.sx#1139	己らの背後も確認した方がよいな	but you'd do well to check behind you.	SetTelopTable
+Script/scenario/p530/F00_3_01a.sx#1151	なにッ？！	What?!	SetTelopTable
+Script/scenario/p530/F00_3_01a.sx#1201	いつのまに……	When did he?	SetTelopTable
+Script/scenario/p530/F00_3_01a.sx#1213	貴様らごとき小者~n儂が出るまでもないわ	Pathetic runts like you,~nare not worth my time.	SetTelopTable
+Script/scenario/p530/F00_3_01a.sx#1238	やれい！	Kill them!	SetTelopTable
+Script/scenario/p530/F00_3_01a.sx#1468	儂の背中を預けるにたる者は ~nやはり おまえであったな……	It appears that you are worthy~nof my trust, after all...	SetTelopTable
+Script/scenario/p530/F00_3_01a.sx#1493	見よ この戦場を	Behold this battlefield.	SetTelopTable
+Script/scenario/p530/F00_3_01a.sx#1518	死と そして生とが交錯する場よ	It's a place, where life and death intertwine.	SetTelopTable
+Script/scenario/p530/F00_3_01a.sx#1530	この先 まだまだ血は流れる	There will be much bloodshed to come.	SetTelopTable
+Script/scenario/p530/F00_3_01a.sx#1555	国とは 民の血の上に築くものだ	Countries are built on the blood of their people.	SetTelopTable
+Script/scenario/p530/F00_3_01a.sx#1567	おまえは その手を血にぬらし	Are you ready to cover your hands in blood,	SetTelopTable
+Script/scenario/p530/F00_3_01a.sx#1592	屍の上に立つ覚悟はあるか？	and stand atop the bodies of your countrymen?	SetTelopTable
+Script/scenario/p530/F00_3_01a.sx#1604	儂とともに 天下を取るか？！	Shall we rule this land together?!	SetTelopTable
+Script/scenario/p530/F00_3_01a.sx#1862	仰せのままに……	I will do as you wish...	SetTalkSelect
+Script/scenario/p530/F00_3_01a.sx#1863	天下を取るのは 俺だ！	I shall rule this land, not you!	SetTalkSelect
+Script/scenario/p530/F00_3_01a.sx#1931	なるほど	I knew it.	SetTelopTable
+Script/scenario/p530/F00_3_01a.sx#1956	うつけだとは思うていたが	I thought you were a fool,	SetTelopTable
+Script/scenario/p530/F00_3_01a.sx#1968	ここまでの大うつけであったとはな……	but I didn't think you were this foolish.	SetTelopTable
+Script/scenario/p530/F00_3_01a.sx#1980	儂の目が曇っておったか	Perhaps my judgment was wrong.	SetTelopTable
+Script/scenario/p530/F00_3_01a.sx#2030	天下を担う大うつけは~n儂ひとりでよい	The only one that shall rule~nthis land will be me.	SetTelopTable
+Script/scenario/p530/F00_3_01a.sx#2055	儂の器に~nおまえを呑み込んでやろう！	And now you shall taste~nthe edge of my blade!	SetTelopTable
+Script/scenario/p530/F00_3_01a.sx#2286	なんと……	How...	SetTelopTable
+Script/scenario/p530/F00_3_01a.sx#2311	こんなことが……！	How could this be.	SetTelopTable
+Script/scenario/p530/F00_3_01a.sx#2323	儂が この儂が……！	No... it can't be.	SetTelopTable
+Script/scenario/p530/F00_3_01a.sx#2335	儂を殺さぬのは	Why didn't you kill me?	SetTelopTable
+Script/scenario/p530/F00_3_01a.sx#2360	器ではないことを	Are you trying to show...	SetTelopTable
+Script/scenario/p530/F00_3_01a.sx#2372	この儂に見せつけるためか……	My incompetence?	SetTelopTable
+Script/scenario/p530/F00_3_01a.sx#2384	だが……！	But, no!	SetTelopTable
+Script/scenario/p530/F00_3_01a.sx#2409	この藤森主膳 おまえのような~n雑兵の手にはかからぬ！	I shall not fall to the hands~nof a lowly soldier like you!	SetTelopTable
+Script/scenario/p530/F00_3_01a.sx#2459	おまえが天奈を統一し	I shall watch you from the gates of hell,	SetTelopTable
+Script/scenario/p530/F00_3_01a.sx#2471	信長との戦でどうなるか…	to see if you can unite Amana...	SetTelopTable
+Script/scenario/p530/F00_3_01a.sx#2483	地獄で見ておるぞ……！	and how you fare in war, with Nobunaga...	SetTelopTable
+Script/scenario/p530/F00_3_01a.sx#2858	み…見事……	Impressive...	SetTelopTable
+Script/scenario/p530/F00_3_01a.sx#2883	おまえならば あるいは~n信長を倒せるかも知れぬ	Perhaps, you can defeat Nobunaga.	SetTelopTable
+Script/scenario/p530/F00_3_01a.sx#2895	この儂を越え~n見事天下を取ってみせるか	You have defeated me.~nSo perhaps, you shall rule the land.	SetTelopTable
+Script/scenario/p530/F00_3_01a.sx#2932	ことの行く末……	I shall watch your fate...	SetTelopTable
+Script/scenario/p530/F00_3_01a.sx#2957	地獄で見ておるぞ	from the gates of hell...	SetTelopTable
+Script/scenario/p530/F00_3_01a.sx#3243	それでよい	A fine answer.	SetTelopTable
+Script/scenario/p530/F00_3_01a.sx#3268	我らがおもむくは天！	We reach for the sky!	SetTelopTable
+Script/scenario/p530/F00_3_01a.sx#3293	いざ 駆けのぼろうぞ！	Amana will be mine!	SetTelopTable
+Script/scenario/p530/F00_3_02.sx#7	儂の背中を預けるにたる者は~nやはり おぬしであったか……	It looks like you are the only one,~nthat I can trust after all...	SetTelopTable
+Script/scenario/p530/F00_3_02.sx#19	ご無事でしたか 殿	Are you all right, my Lord?	SetTelopTable
+Script/scenario/p530/F00_3_02.sx#31	危ういところでございましたな	It looks like you had quite a close call.	SetTelopTable
+Script/scenario/p530/F00_3_02.sx#43	この者が間におうて ほんによかった	Thank goodness you came in just in time.	SetTelopTable
+Script/scenario/p530/F00_3_02.sx#55	取るに足らぬ	It's nothing.	SetTelopTable
+Script/scenario/p530/F00_3_02.sx#67	これから信長と~n一戦やらかそうというのだ	We are about to fight Nobunaga.	SetTelopTable
+Script/scenario/p530/F00_3_02.sx#79	大事の前の小事よ！	Calm before the storm!	SetTelopTable
+Script/scenario/p530/F00_3_02.sx#91	これは頼もしゅうございますな	Oh, how reassuring, my Lord!	SetTelopTable
+Script/scenario/p530/F00_3_02.sx#103	さすがは わらわが見こんだお人	I knew you would be the ruler.	SetTelopTable
+Script/scenario/p530/F00_3_02.sx#372	すでに信長軍は 天奈の国境に~n布陣しつつあるとの報が入った	I've received word that Nobunaga's forces~nare preparing for battle at Amana's borders.	SetTelopTable
+Script/scenario/p530/F00_3_02.sx#384	信長め	Nobunaga!	SetTelopTable
+Script/scenario/p530/F00_3_02.sx#396	首を洗ってまっているがよい	Today, I claim your head!	SetTelopTable
+Script/scenario/p530/F00_3_02.sx#408	おぬしも励めよ！	Fight with everything in you!	SetTelopTable
+Script/scenario/p530/F00_3_02.sx#420	鎧をもて！ 出陣じゃッ！	Armor up, and prepare to move out!	SetTelopTable
+Script/scenario/p530/F00_3_02.sx#432	目の前の大戦に~n心うばわれておるのぉ……	Looks like he's completely preoccupied~nwith the great battle that lies ahead...	SetTelopTable
+Script/scenario/p530/F00_3_02.sx#444	これは 好機とは思わんか？	and this is the perfect opportunity,	SetTelopTable
+Script/scenario/p530/F00_3_02.sx#456	どうじゃ？	don't you think?	SetTelopTable
+Script/scenario/p530/F00_3_02.sx#468	意味はわかっておろう？	You know what I'm saying.	SetTelopTable
+Script/scenario/p530/F00_3_02.sx#675	仰せのとおりに	As you wish.	SetTalkSelect
+Script/scenario/p530/F00_3_02.sx#676	主膳様は裏切れませぬ	I cannot betray Lord Shuzen.	SetTalkSelect
+Script/scenario/p530/F00_3_02.sx#706	では 主膳を斬り	Then kill Shuzen,	SetTelopTable
+Script/scenario/p530/F00_3_02.sx#718	天下を手にするだけの器を示せ	and make the country all ours.	SetTelopTable
+Script/scenario/p530/F00_3_02.sx#730	なにをこそこそ話しておる	What are you whispering about?	SetTelopTable
+Script/scenario/p530/F00_3_02.sx#742	早く来い！	Let's go!	SetTelopTable
+Script/scenario/p530/F00_3_02.sx#754	おぬしがおらねば 戦は始まらぬ！	The battle will not start without you!	SetTelopTable
+Script/scenario/p530/F00_3_02.sx#766	貴様！	You!	SetTelopTable
+Script/scenario/p530/F00_3_02.sx#778	乱心したか？！	Have you gone mad?!	SetTelopTable
+Script/scenario/p530/F00_3_02.sx#1018	なんじゃと？ 意気地のない！	What? You coward!	SetTelopTable
+Script/scenario/p530/F00_3_02.sx#1030	主膳を殺し 天下を手にしてみせよ	Kill Shuzen, and make the country ours!	SetTelopTable
+Script/scenario/p530/F00_3_02.sx#1042	わらわの天下への夢が	My dream of ruling Japan	SetTelopTable
+Script/scenario/p530/F00_3_02.sx#1054	これで終わるはずがない……	can't end like this...	SetTelopTable
+Script/scenario/p530/F00_3_02.sx#1066	いや 夢で終わる	It can and it will.	SetTelopTable
+Script/scenario/p530/F00_3_02.sx#1078	使えぬ道具は……	I have no need...	SetTelopTable
+Script/scenario/p530/F00_3_02.sx#1090	捨てるしかない	For useless tools like you.	SetTelopTable
+Script/scenario/p530/F00_3_02.sx#1102	行くぞ！	Move out!	SetTelopTable

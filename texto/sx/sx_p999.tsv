@@ -1,0 +1,321 @@
+Script/scenario/p999/Z00_0_00.sx#17	かつて戦国と呼ばれた時代	かつて戦国と呼ばれた時代	SetTelopTable
+Script/scenario/p999/Z00_0_00.sx#29	あまたの国が生まれ そして消えていった。	あまたの国が生まれ そして消えていった。	SetTelopTable
+Script/scenario/p999/Z00_0_00.sx#41	祇州天奈もまたしかり。	祇州天奈もまたしかり。	SetTelopTable
+Script/scenario/p999/Z00_0_00.sx#53	下克上で支配者となった藤森主膳もまた	下克上で支配者となった藤森主膳もまた	SetTelopTable
+Script/scenario/p999/Z00_0_00.sx#65	あまたの敗戦の将と同じ運命をたどった。	あまたの敗戦の将と同じ運命をたどった。	SetTelopTable
+Script/scenario/p999/Z00_0_00.sx#77	高富 大淀 そして天奈の祇州三国は	高富 大淀 そして天奈の祇州三国は	SetTelopTable
+Script/scenario/p999/Z00_0_00.sx#89	信長の軍勢によって地図の上から消され	信長の軍勢によって地図の上から消され	SetTelopTable
+Script/scenario/p999/Z00_0_00.sx#101	今ではそれを知るものはいない。	今ではそれを知るものはいない。	SetTelopTable
+Script/scenario/p999/Z00_0_00.sx#113	だが そこにも必死に生きた侍たちがいた。	だが そこにも必死に生きた侍たちがいた。	SetTelopTable
+Script/scenario/p999/Z00_0_00.sx#125	ある者は大義に生き ある者は復讐に燃え	ある者は大義に生き ある者は復讐に燃え	SetTelopTable
+Script/scenario/p999/Z00_0_00.sx#137	またある者は欲望のまま弱者をなぶった。	またある者は欲望のまま弱者をなぶった。	SetTelopTable
+Script/scenario/p999/Z00_0_00.sx#149	その侍たちを飲み込み	その侍たちを飲み込み	SetTelopTable
+Script/scenario/p999/Z00_0_00.sx#161	戦乱の波は拡大していく。	戦乱の波は拡大していく。	SetTelopTable
+Script/scenario/p999/Z00_0_00.sx#173	天下統一までの道のりはまだ遠く	天下統一までの道のりはまだ遠く	SetTelopTable
+Script/scenario/p999/Z00_0_00.sx#185	また 平坦ではありえなかった──	また 平坦ではありえなかった──	SetTelopTable
+Script/scenario/p999/Z00_0_01.sx#7	しかし 恐ろしいお人だ……	You're quite formidable...	SetTelopTable
+Script/scenario/p999/Z00_0_01.sx#32	まさか本当に~n主膳の首を取ってくるとは……	I would not have thought you could~nactually assassinate Shuzen...	SetTelopTable
+Script/scenario/p999/Z00_0_01.sx#44	あなたとあの方だけは 死んでも~n敵に回したくないものですねぇ……	I could not imagine having either~none of you as an enemy...	SetTelopTable
+Script/scenario/p999/Z00_0_01.sx#69	さて…… 	In any case...	SetTelopTable
+Script/scenario/p999/Z00_0_01.sx#94	ものは相談なのですが~n次の仕事も受けてもらえませんか？	I've got another job for you.~nDo you think you can handle it?	SetTelopTable
+Script/scenario/p999/Z00_0_01.sx#106	なぁに 楽な仕事ですよ	Come now, it's an easy one.	SetTelopTable
+Script/scenario/p999/Z00_0_01.sx#131	領主を失った国を落とすだけですから……	I just need you to conquer this rulerless land...	SetTelopTable
+Script/scenario/p999/Z00_0_01.sx#330	領主を失った祇州天奈は	And so Amana, having lost its lord,	SetTelopTable
+Script/scenario/p999/Z00_0_01.sx#343	信長軍に飲み込まれ	was swallowed by Nobunaga's forces,	SetTelopTable
+Script/scenario/p999/Z00_0_01.sx#356	歴史からその名を消した。	and erased from history.	SetTelopTable
+Script/scenario/p999/Z00_0_01.sx#369	その戦いには	It is said, however, that the shadow of a	SetTelopTable
+Script/scenario/p999/Z00_0_01.sx#382	一人の侍の影があったという……	lone samurai was present in that battle.	SetTelopTable
+Script/scenario/p999/Z00_1_00.sx#7	二日後	Two days later...	SetTelopTable
+Script/scenario/p999/Z00_1_00.sx#25	申し訳ございません	I'm sorry...	SetTelopTable
+Script/scenario/p999/Z00_1_00.sx#64	殿のみ首を このような所へ……	that your father's head was buried here.	SetTelopTable
+Script/scenario/p999/Z00_1_00.sx#76	いえ 感謝しております	It is... not your fault.	SetTelopTable
+Script/scenario/p999/Z00_1_00.sx#119	おかげで父を~n手厚く葬ることができます……	Now, I can bury my father honorably...	SetTelopTable
+Script/scenario/p999/Z00_1_00.sx#131	ところで お主 考えてくれたか？	May I ask, have you given any thought	SetTelopTable
+Script/scenario/p999/Z00_1_00.sx#143	正式に桜井家に仕官するという話を	about working for Sakurai Clan.	SetTelopTable
+Script/scenario/p999/Z00_1_00.sx#155	私からもお願いいたします	I'd like to ask for your service, as well.	SetTelopTable
+Script/scenario/p999/Z00_1_00.sx#167	これからの祇州天奈には~nあなたのような人が必要なのです	For the future of Amana,~nwe will need people like you.	SetTelopTable
+Script/scenario/p999/Z00_1_00.sx#195	その話 まぜてくださいな	Hey, can I join the conversation?	SetTelopTable
+Script/scenario/p999/Z00_1_00.sx#207	雪園殿…… いや……	Setsuen... I mean...	SetTelopTable
+Script/scenario/p999/Z00_1_00.sx#219	半兵衛様	Hanbei...	SetTelopTable
+Script/scenario/p999/Z00_1_00.sx#231	まあ まあ 雪園でいいですよ~n堅苦しいことはなし なし！	Oh, Setsuen is fine.~nNo need for such formalities!	SetTelopTable
+Script/scenario/p999/Z00_1_00.sx#298	あなたが戻られたということは……	Your coming back must mean...	SetTelopTable
+Script/scenario/p999/Z00_1_00.sx#310	ええ 和睦の話 まとまりましたよ	Yes, the negotiation of a~npeace treaty has gone well.	SetTelopTable
+Script/scenario/p999/Z00_1_00.sx#322	うちの大将が御館様に~n直訴してくれましてね	You see, my general made a~ndirect appeal to our lord...	SetTelopTable
+Script/scenario/p999/Z00_1_00.sx#334	『サル おまえにまかせる！』~nってなもんですよ	^It's your choice, monkey!^~nHe tells me.	SetTelopTable
+Script/scenario/p999/Z00_1_00.sx#346	いや よかったです	But, it all worked out in the end.	SetTelopTable
+Script/scenario/p999/Z00_1_00.sx#374	なにもかも~n雪園殿の口添えによるもの	Everything that has happened,~nis thanks to you.	SetTelopTable
+Script/scenario/p999/Z00_1_00.sx#386	かたじけない……	We could not be more grateful...	SetTelopTable
+Script/scenario/p999/Z00_1_00.sx#398	いや いや なんというか…	No, that's not quite true...	SetTelopTable
+Script/scenario/p999/Z00_1_00.sx#410	静流様の仁愛	Shizuru's benevolence...	SetTelopTable
+Script/scenario/p999/Z00_1_00.sx#422	信之助殿の忠義	Shinnosuke's loyalty...	SetTelopTable
+Script/scenario/p999/Z00_1_00.sx#434	祐馬殿の勇気	Yuma's courage...	SetTelopTable
+Script/scenario/p999/Z00_1_00.sx#446	宗近殿の理知	Munechika's intellect...	SetTelopTable
+Script/scenario/p999/Z00_1_00.sx#458	そして……	and...	SetTelopTable
+Script/scenario/p999/Z00_1_00.sx#470	おまえさんの行動力	Your ability to take action...	SetTelopTable
+Script/scenario/p999/Z00_1_00.sx#482	これがそろえば~n祇州天奈は 天下一の国になる	These things together are what make~nAmana the best place to live.	SetTelopTable
+Script/scenario/p999/Z00_1_00.sx#494	そんなところと 争っても~nうま味や儲けは少ないですからねぇ	There is little to gain...~nby fighting with Amana.	SetTelopTable
+Script/scenario/p999/Z00_1_00.sx#645	たとえ乱世であっても	Even in our troubled times,	SetTelopTable
+Script/scenario/p999/Z00_1_00.sx#657	こんな同盟が~nあってもかまわんでしょう	we can create, an alliance.	SetTelopTable
+Script/scenario/p999/Z00_1_00.sx#669	私たちだけでなく……	Perhaps one day,	SetTelopTable
+Script/scenario/p999/Z00_1_00.sx#681	すべての国が~n仲良くなれればいいのですが……	all countries, will get along,~nnot just our own.	SetTelopTable
+Script/scenario/p999/Z00_1_00.sx#693	夢ですなぁ……	That's a nice dream...	SetTelopTable
+Script/scenario/p999/Z00_1_00.sx#705	だが そんな夢を~n見てみたくなってきましたよ	But, meeting you has made me hopeful.	SetTelopTable
+Script/scenario/p999/Z00_1_00.sx#717	おまえさんに かかわったせいでね	It may come true one day.	SetTelopTable
+Script/scenario/p999/Z00_1_00.sx#745	どうです？ 禄ならはずみますよ	What do you say? The pay is really great!	SetTelopTable
+Script/scenario/p999/Z00_1_00.sx#757	うちの大将と共に働きませんか？	Why don't you work for my Lord!	SetTelopTable
+Script/scenario/p999/Z00_1_00.sx#800	こまります 雪園様！	Don't listen to Setsuen!	SetTelopTable
+Script/scenario/p999/Z00_1_00.sx#812	祇州天奈には~nあなたが必要なのです	Amana still needs... your help!	SetTelopTable
+Script/scenario/p999/Z00_1_00.sx#824	どうか……	Please...	SetTelopTable
+Script/scenario/p999/Z00_1_00.sx#836	そうだよ！ あんちゃん	That's right!	SetTelopTable
+Script/scenario/p999/Z00_1_00.sx#848	今度こそ おいらに剣を教えておくれよ！	And you promised to teach~nme how to sword fight!	SetTelopTable
+Script/scenario/p999/Z00_1_00.sx#860	ともに人々の幸せのために戦おう！	Let's fight for the people together!	SetTelopTable
+Script/scenario/p999/Z00_1_00.sx#872	うむ これよりは お主のような~n侍こそが 人々に求められる	Yes, people will want more~nsamurai like you in the future.	SetTelopTable
+Script/scenario/p999/Z00_1_00.sx#884	その通り！ だから うちに~nおいでなさいよ 歓迎しますって	Exactly! Come work for us!~nYou're more than welcome!	SetTelopTable
+Script/scenario/p999/Z00_1_00.sx#896	いいえ ぜひ天奈で……	No, stay in Amana...	SetTelopTable
+Script/scenario/p999/Z00_1_00.sx#908	必殺剣を教えてくれってばよ！	C'mon, show me some sword moves!	SetTelopTable
+Script/scenario/p999/Z00_1_00.sx#920	たのむよ あんちゃん！	Please!	SetTelopTable
+Script/scenario/p999/Z00_1_00.sx#932	不思議な奴だな お主という侍は……	You're quite the mystery samurai.	SetTelopTable
+Script/scenario/p999/Z00_1_00.sx#944	あっという間にみなの心を~nつかんでしまった……	You have captured the hearts of everyone.	SetTelopTable
+Script/scenario/p999/Z00_1_00.sx#956	その剣 これからなんのために振るう？	What will you use your sword for?	SetTelopTable
+Script/scenario/p999/Z00_1_00.sx#968	侍としてどう生きるつもりだ？	How will you live as a samurai?	SetTelopTable
+Script/scenario/p999/Z00_1_00.sx#2532	侍は生き 戦い 駆けぬけていった。	The samurai lived, fought, and struggled	SetTelopTable
+Script/scenario/p999/Z00_1_00.sx#2545	戦乱の時代を 確かな生命の実感とともに！	through a Sengoku era, a period of great war,	SetTelopTable
+Script/scenario/p999/Z00_1_00.sx#2558	ただひたすらに！	all the while, feeling the excitement of being alive!	SetTelopTable
+Script/scenario/p999/Z00_1_01.sx#17	力こそがすべての乱世において	In this Sengoku era, when power means everything,	SetTelopTable
+Script/scenario/p999/Z00_1_01.sx#30	EN:one samurai gave his life to save a village.	one samurai gave his life to save a village.	SetTelopTable
+Script/scenario/p999/Z00_1_01.sx#43	ひとつの村を救うために散っていった侍。	People passed down tales of that samurai,	SetTelopTable
+Script/scenario/p999/Z00_1_01.sx#56	人々は その侍のことを語り継ぎ	and eventually came to worship him as a guardian.	SetTelopTable
+Script/scenario/p999/Z00_1_01.sx#69	やがて仏として敬い祀った。	All worldly things are transitory,	SetTelopTable
+Script/scenario/p999/Z00_1_01.sx#82	この世は諸行無常。	and the world is in a constant state of flux.	SetTelopTable
+Script/scenario/p999/Z00_1_01.sx#95	流転の理の中にある。	That village, however, saw a change in power	SetTelopTable
+Script/scenario/p999/Z00_1_01.sx#108	だが 侍が守った村は 支配者を変え	that remained through several generations.	SetTelopTable
+Script/scenario/p999/Z00_1_01.sx#121	時代をこえながら ながくこの地にあり	It is said that the guardian	SetTelopTable
+Script/scenario/p999/Z00_1_01.sx#134	かの首なし地蔵は その村を見守り続けたという――	continued to watch over the village.	SetTelopTable
+Script/scenario/p999/Z00_1_02b.sx#17	祇州天奈に咲いた一輪の花。	There was a flower that bloomed in Amana.	SetTelopTable
+Script/scenario/p999/Z00_1_02b.sx#30	人知れずひそやかに咲くこと――	And its hope was to bloom quietly and unrecognized.	SetTelopTable
+Script/scenario/p999/Z00_1_02b.sx#43	だが 天奈の覇権をあらそうものたちにとって 	And to those seeking supremacy over Amana,	SetTelopTable
+Script/scenario/p999/Z00_1_02b.sx#56	一輪の花の望みなど	the hope of a single flower,	SetTelopTable
+Script/scenario/p999/Z00_1_02b.sx#69	一顧だに値しないものであった。	wasn't worth a glance.	SetTelopTable
+Script/scenario/p999/Z00_1_02b.sx#82	そう 世は まさに乱世の極みにある。	The time was at its height of chaos.	SetTelopTable
+Script/scenario/p999/Z00_1_02b.sx#95	人々のささやかな望みやしあわせは	The happiness and hopes of the people	SetTelopTable
+Script/scenario/p999/Z00_1_02b.sx#108	軍馬によって蹴散らされ	were stamped out by the armies,	SetTelopTable
+Script/scenario/p999/Z00_1_02b.sx#121	想いは 槍と刀によって切り払われ	cut away by spear and sword,	SetTelopTable
+Script/scenario/p999/Z00_1_02b.sx#134	すべてを呑み込む戦乱の波は	and the wave of war	SetTelopTable
+Script/scenario/p999/Z00_1_02b.sx#147	さらに大きくなっていくのであった――	continued to spread.	SetTelopTable
+Script/scenario/p999/Z00_1_03.sx#7	ここから先は~nもう天奈ではないのですね……	It seems to me, that Amana,~nends right here...	SetTelopTable
+Script/scenario/p999/Z00_1_03.sx#32	あと一歩進めば~nもう私は 静流ではなくなる……	Just one more step, and~nI'll no longer be, Shizuru...	SetTelopTable
+Script/scenario/p999/Z00_1_03.sx#82	あの日……	That day...	SetTelopTable
+Script/scenario/p999/Z00_1_03.sx#94	桜井が滅びた日	The day Sakurai Clan fell,	SetTelopTable
+Script/scenario/p999/Z00_1_03.sx#106	宗近様は 私に言いました	Munechika said to me,	SetTelopTable
+Script/scenario/p999/Z00_1_03.sx#118	主膳の手が伸びるなら	^Should Shuzen attempt to take you,	SetTelopTable
+Script/scenario/p999/Z00_1_03.sx#143	手の届かない場所に	run away to a place	SetTelopTable
+Script/scenario/p999/Z00_1_03.sx#155	ひとり逃げろと……	where he can't find you.^	SetTelopTable
+Script/scenario/p999/Z00_1_03.sx#167	私は怖かった	I was scared.	SetTelopTable
+Script/scenario/p999/Z00_1_03.sx#192	ひとりで生きていくなんて~n考えられなかった……	There was no way that I could live alone...	SetTelopTable
+Script/scenario/p999/Z00_1_03.sx#229	でも 今はあなたがいる……	But now... I have you.	SetTelopTable
+Script/scenario/p999/Z00_1_03.sx#266	もう 私は何もいらない	I don't need anything else,	SetTelopTable
+Script/scenario/p999/Z00_1_03.sx#278	あなたさえ そばにいてくれたら……	as long as you and I, have each other.	SetTelopTable
+Script/scenario/p999/Z00_1_03.sx#290	行きましょう	Let's go.	SetTelopTable
+Script/scenario/p999/Z00_1_03.sx#315	さようなら	Sayonara...	SetTelopTable
+Script/scenario/p999/Z00_1_03.sx#340	静流……	Shizuru...	SetTelopTable
+Script/scenario/p999/Z00_1_03.sx#771	EN:The princess and the samurai	The princess and the samurai	SetTelopTable
+Script/scenario/p999/Z00_1_03.sx#784	EN:who left everything behind,	who left everything behind,	SetTelopTable
+Script/scenario/p999/Z00_1_03.sx#797	すべてを捨てた 姫と侍。	turned their backs to Amana, in war.	SetTelopTable
+Script/scenario/p999/Z00_1_03.sx#810	戦乱続く祇州天奈に背を向け歩く。	They chose love over honor.	SetTelopTable
+Script/scenario/p999/Z00_1_03.sx#823	義を捨て 愛に生きる。	They chose their own paths.	SetTelopTable
+Script/scenario/p999/Z00_1_03.sx#836	それもまた ひとつの生き方。	Nothing was more important to them,	SetTelopTable
+Script/scenario/p999/Z00_1_03.sx#849	互いの存在以上に 大切なものなどない。	than each other.	SetTelopTable
+Script/scenario/p999/Z00_1_03.sx#862	ふたりが去ったあと 藤森主膳は	After they left, Shuzen Fujimori seized	SetTelopTable
+Script/scenario/p999/Z00_1_03.sx#875	天奈を恐怖によって完全に掌握した。	his control of Amana, with fear.	SetTelopTable
+Script/scenario/p999/Z00_1_03.sx#888	だが その主膳も	However, it is said that Shuzen eventually	SetTelopTable
+Script/scenario/p999/Z00_1_03.sx#901	かの織田信長によって攻め滅ぼされたという。	was taken down, by Nobunaga Oda.	SetTelopTable
+Script/scenario/p999/Z00_1_03.sx#914	しかし それはすでに	But that was another story	SetTelopTable
+Script/scenario/p999/Z00_1_03.sx#927	ふたりには関係のない物語であった――	for the two lovers.	SetTelopTable
+Script/scenario/p999/Z00_2_00.sx#7	数日後	A few days later	SetTelopTable
+Script/scenario/p999/Z00_2_00.sx#25	では どうあっても~n信長公との戦は 避けられないのですね？	So it appears that a battle with~nNobunaga cannot be avoided.	SetTelopTable
+Script/scenario/p999/Z00_2_00.sx#37	はっ	Unfortunately.	SetTelopTable
+Script/scenario/p999/Z00_2_00.sx#49	また 大勢が~n血を流すことになってしまう……	There will be so much bloodshed...	SetTelopTable
+Script/scenario/p999/Z00_2_00.sx#61	それでも 戦わなければなりません	But we have to fight.	SetTelopTable
+Script/scenario/p999/Z00_2_00.sx#73	この祇州天奈を守るために！	To protect Amana!	SetTelopTable
+Script/scenario/p999/Z00_2_00.sx#85	なに これまでの苦難の道を思えば~n信長など恐るるに足りません！	Well, considering what we've already overcome,~nthe likes of Nobunaga doesn't frighten me!	SetTelopTable
+Script/scenario/p999/Z00_2_00.sx#97	それに 我らには~n心強い味方がおります	Besides, we've got a~nstrong ally with us now.	SetTelopTable
+Script/scenario/p999/Z00_2_00.sx#109	また あなたの力を~nお借りすることになりそうです	It appears that we'll~nneed to borrow your strength again...	SetTelopTable
+Script/scenario/p999/Z00_2_00.sx#121	信長の手から~nこの祇州天奈を守るために……	To protect Amana from~nthe hands of Nobunaga…	SetTelopTable
+Script/scenario/p999/Z00_2_00.sx#462	EN:And so, Amana's Sakurai Clan	And so, Amana's Sakurai Clan	SetTelopTable
+Script/scenario/p999/Z00_2_00.sx#475	見事復興なった祇州天奈の桜井家。	was rebuilt in all its splendor.	SetTelopTable
+Script/scenario/p999/Z00_2_00.sx#488	その後 信長の猛攻をうけたこの地が	What fate befell this land with the	SetTelopTable
+Script/scenario/p999/Z00_2_00.sx#501	どのような運命を辿ることになったのか……	ensuing attack by Nobunaga's forces?	SetTelopTable
+Script/scenario/p999/Z00_2_00.sx#514	それは また別の物語となる。	Well, that is another story for another time.	SetTelopTable
+Script/scenario/p999/Z00_2_00.sx#527	ただ 美しき姫と彼女を側で支えた	However, it is said that the story of a	SetTelopTable
+Script/scenario/p999/Z00_2_00.sx#540	勇猛果敢なる侍の話は	courageous samurai that stood beside a	SetTelopTable
+Script/scenario/p999/Z00_2_00.sx#553	今もこの地に住む人々に	beautiful princess is still told to this day	SetTelopTable
+Script/scenario/p999/Z00_2_00.sx#566	広く語り継がれているという――	by those that who call this land their home.	SetTelopTable
+Script/scenario/p999/Z00_2_01.sx#32	こうなった以上~n拙者とお主は一蓮托生	If it's come to this, then I suppose~nwe share the same fate.	SetTelopTable
+Script/scenario/p999/Z00_2_01.sx#44	地獄の底までつきあってもらうぞ！	I'll see you in the depths of hell.	SetTelopTable
+Script/scenario/p999/Z00_2_01.sx#69	聞け 皆の者！	Everyone, listen!	SetTelopTable
+Script/scenario/p999/Z00_2_01.sx#94	ここにおわすお方は ~nこの地を治めるべき 桜井家が嫡子！	The one that shall be ruler of this land,~nis the heir of Sakurai Clan!	SetTelopTable
+Script/scenario/p999/Z00_2_01.sx#106	そして我こそは~n桜井家第一の家臣 梅宮信之助なり！	And I am Shinnosuke Umemiya,~nthe first vassal of Sakurai Clan!	SetTelopTable
+Script/scenario/p999/Z00_2_01.sx#131	今こそ 不忠なる主膳を倒し	Now is the time to defeat the traitor, Shuzen,	SetTelopTable
+Script/scenario/p999/Z00_2_01.sx#156	桜井家を再興する時！	and rebuild Sakurai Clan!	SetTelopTable
+Script/scenario/p999/Z00_2_01.sx#168	行く手を阻む者は	Any who get in our way,	SetTelopTable
+Script/scenario/p999/Z00_2_01.sx#193	血肉の一片たりとも~n残らぬことを覚悟せよ！！	be prepared to meet your fate by~nthe power of our swords!	SetTelopTable
+Script/scenario/p999/Z00_2_01.sx#501	EN:Two samurai rushed through Amana.	Two samurai rushed through Amana.	SetTelopTable
+Script/scenario/p999/Z00_2_01.sx#514	祇州天奈を二匹の鬼が駆け抜ける。	What destiny awaited them,	SetTelopTable
+Script/scenario/p999/Z00_2_01.sx#527	血塗られた道を進むことを決めた彼らが	and their decision to follow	SetTelopTable
+Script/scenario/p999/Z00_2_01.sx#540	その後 どのような運命を辿ったのか――	a path bathed in blood?	SetTelopTable
+Script/scenario/p999/Z00_2_01.sx#553	今では それを知るものはいない	No one knows anymore.	SetTelopTable
+Script/scenario/p999/Z00_3_00a.sx#17	国境に陣を張る織田信長の軍勢に対し	Shuzen Fujimori, brought all the might of his	SetTelopTable
+Script/scenario/p999/Z00_3_00a.sx#30	藤森主膳は全力をもって戦いを仕掛けた。	forces, to battle with Nobunaga's army.	SetTelopTable
+Script/scenario/p999/Z00_3_00a.sx#43	まさに竜虎相打つ決戦である。	It was a battle of the dragon against the tiger.	SetTelopTable
+Script/scenario/p999/Z00_3_00a.sx#56	この戦の勝者こそが 天下を手中とするのだ。	The victor would rule over the land.	SetTelopTable
+Script/scenario/p999/Z00_3_00a.sx#69	悲壮な決意で進軍する軍の中	Shuzen Fujimori, atop his steed, sneered	SetTelopTable
+Script/scenario/p999/Z00_3_00a.sx#82	馬上で嗤う藤森主膳。	as his army heroically pushed forward.	SetTelopTable
+Script/scenario/p999/Z00_3_00a.sx#95	そして 傍らをゆくひとりの侍。	At his side, fought a single samurai.	SetTelopTable
+Script/scenario/p999/Z00_3_00a.sx#108	彼らにとっては	To them, battles were	SetTelopTable
+Script/scenario/p999/Z00_3_00a.sx#121	戦いこそが生きるということであった――	the equivalent of living.	SetTelopTable
+Script/scenario/p999/Z00_3_00c.sx#7	梅宮信之助が死に	Shinnosuke Umemiya is dead,	SetTelopTable
+Script/scenario/p999/Z00_3_00c.sx#19	我が軍は脆弱になった	and my army has become frail.	SetTelopTable
+Script/scenario/p999/Z00_3_00c.sx#31	だが 儂には……	But...	SetTelopTable
+Script/scenario/p999/Z00_3_00c.sx#43	おまえがいる	I still have you.	SetTelopTable
+Script/scenario/p999/Z00_3_00c.sx#55	最後まで儂についてこい！	Follow me until the end!	SetTelopTable
+Script/scenario/p999/Z00_3_01a.sx#7	大殿っ？！	My Lord?!	SetTelopTable
+Script/scenario/p999/Z00_3_01a.sx#32	そ そんな……	No... no...	SetTelopTable
+Script/scenario/p999/Z00_3_01a.sx#57	まさか 貴様が大殿を……？！	Did you... Did you do this?!	SetTelopTable
+Script/scenario/p999/Z00_3_01a.sx#69	ならば……	If so...	SetTelopTable
+Script/scenario/p999/Z00_3_01a.sx#94	乱世の覇者たる資格を持つは~n歴戦の強者なり！	Then, you are the one who~nwould lead us to victory!	SetTelopTable
+Script/scenario/p999/Z00_3_01a.sx#119	この桐江正継~nお役にたちますぞ！	I, Masatsugu Kirie,~nam honored to serve you!	SetTelopTable
+Script/scenario/p999/Z00_3_01a.sx#144	何卒 何卒 よしなに！	Please, It would be my honor!	SetTelopTable
+Script/scenario/p999/Z00_3_01a.sx#156	大殿！	My Lord!	SetTelopTable
+Script/scenario/p999/Z00_3_01a.sx#489	もちろん この私も~nお役にたちますぞ！	I am honored to serve you!	SetTelopTable
+Script/scenario/p999/Z00_3_01a.sx#795	急転直下の暗殺劇。	And so the story of assassination, took a turn.	SetTelopTable
+Script/scenario/p999/Z00_3_01a.sx#808	藤森主膳が祇州天奈を	While it appeared for an instant,	SetTelopTable
+Script/scenario/p999/Z00_3_01a.sx#821	平定するかに見えたその一瞬	that Shuzen may conquer Amana,	SetTelopTable
+Script/scenario/p999/Z00_3_01a.sx#834	名もなき侍が 天奈統一を宣言する。	a nameless samurai now vows to unite this land.	SetTelopTable
+Script/scenario/p999/Z00_3_01a.sx#847	子が親を殺し	Sons killing fathers, servants becoming lords.	SetTelopTable
+Script/scenario/p999/Z00_3_01a.sx#860	家臣が主君に成り代わるは戦国の世の常。	Such is common during a Sengoku Period.	SetTelopTable
+Script/scenario/p999/Z00_3_01a.sx#873	だが そうして成り上がった者に	However, whether or not those that come to power,	SetTelopTable
+Script/scenario/p999/Z00_3_01a.sx#886	支配者としての器があるかどうかは また別の問題。	have the ability to rule, is another story.	SetTelopTable
+Script/scenario/p999/Z00_3_01a.sx#899	主膳墜つとの報せを聞いた織田信長は	Nobunaga Oda, having heard of Shuzen's	SetTelopTable
+Script/scenario/p999/Z00_3_01a.sx#912	ただちに祇州天奈に進軍	death, immediately marched on Amana,	SetTelopTable
+Script/scenario/p999/Z00_3_01a.sx#925	瞬く間に かの地を制圧。	and conquered it in the blink of an eye.	SetTelopTable
+Script/scenario/p999/Z00_3_01a.sx#938	そして 地図の上から消えた天奈という地名とともに	And so, Amana's name was erased, and the samurai 	SetTelopTable
+Script/scenario/p999/Z00_3_01a.sx#951	城主となった侍も消えた。	who had become a castle lord, also disappeared.	SetTelopTable
+Script/scenario/p999/Z00_3_01a.sx#964	後の世 人々はこれを	People for years to come, would call this,	SetTelopTable
+Script/scenario/p999/Z00_3_01a.sx#977	天奈の一日天下とよんだのだった――	^The One-night Reign of Amana.^	SetTelopTable
+Script/scenario/p999/Z00_3_02a.sx#7	ああ 大殿  おいたわしや	Oh, my Lord, how pitiful.	SetTelopTable
+Script/scenario/p999/Z00_3_02a.sx#19	そのようにたくさんの血を流されて……	You have lost so much blood...	SetTelopTable
+Script/scenario/p999/Z00_3_02a.sx#31	でも 面白いこと	But this is interesting.	SetTelopTable
+Script/scenario/p999/Z00_3_02a.sx#43	乱世の梟雄の血も~nこれこのように 赤いなんて	Who would have thought...~nsuch a villain could have red blood.	SetTelopTable
+Script/scenario/p999/Z00_3_02a.sx#55	わらわは てっきり大殿の血は~nまっ黒だと思っておりました	Oh silly me, I assumed your~nblood to be pitch black.	SetTelopTable
+Script/scenario/p999/Z00_3_02a.sx#94	おのれ……	You...	SetTelopTable
+Script/scenario/p999/Z00_3_02a.sx#125	いい気味じゃ！	You got what you deserved!	SetTelopTable
+Script/scenario/p999/Z00_3_02a.sx#137	天下人の子を授けてくれると思うて~n身をまかしていたが……	I had given myself to you in hope that~nI could bear the child of Japan's ruler...	SetTelopTable
+Script/scenario/p999/Z00_3_02a.sx#165	もはやこれまで	But now look at you...	SetTelopTable
+Script/scenario/p999/Z00_3_02a.sx#177	強き者こそが正義~nそう申したのは……	You were the one that said,~n^He with the most power	SetTelopTable
+Script/scenario/p999/Z00_3_02a.sx#189	主膳 おまえじゃ！	is the most righteous.^	SetTelopTable
+Script/scenario/p999/Z00_3_02a.sx#244	さあ 次なるは織田信長じゃ	Now the one we need to kill is Nobunaga Oda.	SetTelopTable
+Script/scenario/p999/Z00_3_02a.sx#256	いや 信玄 義昭……	No, it must surely be Shingen…~nOr maybe Yoshiaki...	SetTelopTable
+Script/scenario/p999/Z00_3_02a.sx#268	あるいは家康か……	Or perhaps even Ieyasu...	SetTelopTable
+Script/scenario/p999/Z00_3_02a.sx#280	敵はいくらでもおる	There are many enemies.	SetTelopTable
+Script/scenario/p999/Z00_3_02a.sx#292	わらわは 強い男が好きじゃ	I like strong men.	SetTelopTable
+Script/scenario/p999/Z00_3_02a.sx#304	さあ わらわを楽しませておくれ	So I trust you'll keep me entertained.	SetTelopTable
+Script/scenario/p999/Z00_3_02a.sx#1148	真に時代を作るものは	It is not men that make eras, but rather	SetTelopTable
+Script/scenario/p999/Z00_3_02a.sx#1161	男ではなくそれを陰からあやつる女である。	the women that control them in the shadows.	SetTelopTable
+Script/scenario/p999/Z00_3_02a.sx#1174	蘭姫の掌の上で転がされる侍。	Princess Araragi had this samurai	SetTelopTable
+Script/scenario/p999/Z00_3_02a.sx#1187	そう 彼女に見初められた上は	in the palm of her hand.	SetTelopTable
+Script/scenario/p999/Z00_3_02a.sx#1200	蘭姫が望むものを手に入れるため	Those that fell in love with her were	SetTelopTable
+Script/scenario/p999/Z00_3_02a.sx#1213	戦い続けなければならない。	destined to continue fighting so that	SetTelopTable
+Script/scenario/p999/Z00_3_02a.sx#1226	それをやめたとき	she may have whatever she desired.	SetTelopTable
+Script/scenario/p999/Z00_3_02a.sx#1239	妖艶な女は危険な爪を研ぐことになる。	The moment anyone refused to do so,	SetTelopTable
+Script/scenario/p999/Z00_3_02a.sx#1252	まるでからくり人形のように	she would show them no mercy.	SetTelopTable
+Script/scenario/p999/Z00_3_02a.sx#1265	戦い続けることを宿命づけられた	This was the beginning of the story of	SetTelopTable
+Script/scenario/p999/Z00_3_02a.sx#1278	強く哀れな侍の物語は	a powerful, yet pitiful, samurai whose	SetTelopTable
+Script/scenario/p999/Z00_3_02a.sx#1291	これからはじまるのであった――	destiny would be to continue fighting	SetTelopTable
+Script/scenario/p999/Z00_3_02a.sx#1304	EN:controlled like a marionette.	controlled like a marionette.	SetTelopTable
+Script/scenario/p999/Z00_3_02b.sx#7	どうしたのじゃ？	What's wrong?	SetTelopTable
+Script/scenario/p999/Z00_3_02b.sx#19	なぜ 殺さぬ！	Kill him!	SetTelopTable
+Script/scenario/p999/Z00_3_02b.sx#31	鬼神のごとき強さを持ちながら……	While he may have the strength of a beast...	SetTelopTable
+Script/scenario/p999/Z00_3_02b.sx#43	非情に徹し切れぬが こ奴の性よ……	His nature prevents him from killing ruthlessly...	SetTelopTable
+Script/scenario/p999/Z00_3_02b.sx#55	見誤ったな 蘭……	You misjudged him, Araragi...	SetTelopTable
+Script/scenario/p999/Z00_3_02b.sx#67	そうかえ……	I see...	SetTelopTable
+Script/scenario/p999/Z00_3_02b.sx#79	知れば知るほど 愛い奴よのぉ……	The more I get to know you, the~nmore attractive you've become.	SetTelopTable
+Script/scenario/p999/Z00_3_02b.sx#91	しかし わらわには……	But I...	SetTelopTable
+Script/scenario/p999/Z00_3_02b.sx#103	不用じゃ	Don't need you!	SetTelopTable
+Script/scenario/p999/Z00_3_02b.sx#115	そのように甘いことで~n天下が取れると思うてか！	Did you really think you could~nrule Japan, being so weak?	SetTelopTable
+Script/scenario/p999/Z00_3_02b.sx#127	がっかりさせてくれる	You let me down.	SetTelopTable
+Script/scenario/p999/Z00_3_02b.sx#139	幻滅じゃ	How disappointing.	SetTelopTable
+Script/scenario/p999/Z00_3_02b.sx#151	そう おまえもじゃ！	And you, you did, too!	SetTelopTable
+Script/scenario/p999/Z00_3_02b.sx#163	さて  わらわは また探すとしよう	Oh well, I suppose~nI'll just find someone else.	SetTelopTable
+Script/scenario/p999/Z00_3_02b.sx#175	おぬしらよりも強い者を！	Someone stronger than both of you!	SetTelopTable
+Script/scenario/p999/Z00_3_02b.sx#187	天下の覇者となる者をの！	With the power to become ruler of all!	SetTelopTable
+Script/scenario/p999/Z00_4_00.sx#7	なんて数だ……！	There are so many of them!	SetTelopTable
+Script/scenario/p999/Z00_4_00.sx#32	お頭~nどうやらここまでのようですぜ……	Sir, it looks like this is the end for us...	SetTelopTable
+Script/scenario/p999/Z00_4_00.sx#57	最後の意地 見せてやりましょう！	Let's give them, all the fight we have left!	SetTelopTable
+Script/scenario/p999/Z00_4_00.sx#302	そしてひとりの侍が	And so, a nameless samurai	SetTelopTable
+Script/scenario/p999/Z00_4_00.sx#315	あまたの雑兵と同じく	disappeared into history,	SetTelopTable
+Script/scenario/p999/Z00_4_00.sx#328	歴史の流れの中へと消えていった。	like so many soldiers before him.	SetTelopTable
+Script/scenario/p999/Z00_4_00.sx#341	だが 自らの心のおもむくまま	However, it is said that he died heroically,	SetTelopTable
+Script/scenario/p999/Z00_4_00.sx#354	壮絶に散ったその侍の死に顔には	with a smile upon his face, knowing	SetTelopTable
+Script/scenario/p999/Z00_4_00.sx#367	微笑みすら浮かんでいたという。	that he had followed his heart completely.	SetTelopTable
+Script/scenario/p999/Z00_4_00.sx#380	あるいは これこそが	Perhaps, the only way in which	SetTelopTable
+Script/scenario/p999/Z00_4_00.sx#393	この乱世において取り得るただひとつの	one's life couldn't be shackled	SetTelopTable
+Script/scenario/p999/Z00_4_00.sx#406	なにものにも束縛されぬ	by anyone or anything	SetTelopTable
+Script/scenario/p999/Z00_4_00.sx#419	生き方であったのかもしれない――	in these times of chaos.	SetTelopTable
+Script/scenario/p999/Z00_4_01.sx#57	み 見事だ……	I'm... impressed...	SetTelopTable
+Script/scenario/p999/Z00_4_01.sx#69	覇王たるこの儂を倒すとは……	that you... could best me...	SetTelopTable
+Script/scenario/p999/Z00_4_01.sx#108	おっとう……	Father...	SetTelopTable
+Script/scenario/p999/Z00_4_01.sx#133	おっかあ……	Mother...	SetTelopTable
+Script/scenario/p999/Z00_4_01.sx#189	やった…よ……！	I've done it!	SetTelopTable
+Script/scenario/p999/Z00_4_01.sx#226	こ…… これで終わりではないぞ……	This isn't over... yet...	SetTelopTable
+Script/scenario/p999/Z00_4_01.sx#251	お… 織田…… 信長は~n黙っては… おるまい……	Nobunaga will come, upon my death...	SetTelopTable
+Script/scenario/p999/Z00_4_01.sx#276	おまえは……~n戦い続け…… ねばならん……	You must... keep fighting!	SetTelopTable
+Script/scenario/p999/Z00_4_01.sx#301	儂の代わりに……な……	And... take my place...	SetTelopTable
+Script/scenario/p999/Z00_4_01.sx#911	名も知れぬふたりの野武士の襲撃により	And so, Shuzen Fujimori was defeated	SetTelopTable
+Script/scenario/p999/Z00_4_01.sx#924	藤森主膳は倒れた――	through an attack by two unknown samurai.	SetTelopTable
+Script/scenario/p999/Z00_4_01.sx#937	時がすぎ この地の古老が語る説話がある。	Time passed, and elders told this story of this land.	SetTelopTable
+Script/scenario/p999/Z00_4_01.sx#950	燃えさかる天奈城の上を	They spoke of two white herons,	SetTelopTable
+Script/scenario/p999/Z00_4_01.sx#963	二羽の白鷺が舞い 	dancing above Castle Amana, in flames,	SetTelopTable
+Script/scenario/p999/Z00_4_01.sx#976	そして すべてが灰燼に帰した後	and once everything had turned to ashes,	SetTelopTable
+Script/scenario/p999/Z00_4_01.sx#989	白鷺たちは明けの明星へと消えていったと。	the herons disappeared toward the morning star.	SetTelopTable
+Script/scenario/p999/Z00_4_01.sx#1002	それが 自らの命と引き替えに思いを遂げた	Were the herons really the samurai,	SetTelopTable
+Script/scenario/p999/Z00_4_01.sx#1015	野武士たちの姿であったか	who gave their own lives	SetTelopTable
+Script/scenario/p999/Z00_4_01.sx#1028	その問いに答える者は いまはもう誰もいない――	to realize their desires?	SetTelopTable
+Script/scenario/p999/Z00_4_01.sx#1041	EN:No one really knows...	No one really knows...	SetTelopTable
+Script/scenario/p999/Z00_4_03.sx#7	これまでか……	Is this the end?	SetTelopTable
+Script/scenario/p999/Z00_4_03.sx#32	おいあっちだ！	Hey, this way!	SetTelopTable
+Script/scenario/p999/Z00_4_03.sx#57	逃げたぞ！	They're getting away!	SetTelopTable
+Script/scenario/p999/Z00_4_03.sx#82	追え 追えー！	Get them! Get them!	SetTelopTable
+Script/scenario/p999/Z00_4_03.sx#199	己の欲に身を任せた鼠が二匹。	Two rats that gave into their greed.	SetTelopTable
+Script/scenario/p999/Z00_4_03.sx#212	多くの命を見捨て	They had foresaken many lives,	SetTelopTable
+Script/scenario/p999/Z00_4_03.sx#225	結果 彼らは何を得たのか。	but for what? For new greed?	SetTelopTable
+Script/scenario/p999/Z00_4_03.sx#238	新たな欲か 死という安息か。	Or the eternal rest of death?	SetTelopTable
+Script/scenario/p999/Z00_4_03.sx#251	どちらにせよ	Whichever it was, the lingering scent of	SetTelopTable
+Script/scenario/p999/Z00_4_03.sx#264	この日 桜井の残り香は霧消するに至った。	Sakurai Clan, vanished on that day.	SetTelopTable
+Script/scenario/p999/Z00_5_00.sx#17	この地には 今も一匹の侍の姿をした	In this land, they still speak of a beast	SetTelopTable
+Script/scenario/p999/Z00_5_00.sx#30	鬼の伝説が語り継がれている。	that existed in the form of a samurai.	SetTelopTable
+Script/scenario/p999/Z00_5_00.sx#43	その鬼は たった一匹で	It is said that the beast single-handedly	SetTelopTable
+Script/scenario/p999/Z00_5_00.sx#56	小国の民を喰らい尽くし	devoured the people of the land,	SetTelopTable
+Script/scenario/p999/Z00_5_00.sx#69	鬼を退治しにきた大勢の兵たちをも	and devoured hoards of soldiers who	SetTelopTable
+Script/scenario/p999/Z00_5_00.sx#82	喰らってしまったといわれている。	came, to try to exterminate him.	SetTelopTable
+Script/scenario/p999/Z00_5_00.sx#95	その後 鬼が どうなったかは	While there are many stories, 	SetTelopTable
+Script/scenario/p999/Z00_5_00.sx#108	諸説あり定かではない――	no one knows what happened to the beast.	SetTelopTable
+Script/scenario/p999/Z00_5_01.sx#17	侍として名を馳せる千載一遇の好機。	It is said that there was a man 	SetTelopTable
+Script/scenario/p999/Z00_5_01.sx#30	EN:who had a golden opportunity,	who had a golden opportunity,	SetTelopTable
+Script/scenario/p999/Z00_5_01.sx#43	EN:to become a famous samurai,	to become a famous samurai,	SetTelopTable
+Script/scenario/p999/Z00_5_01.sx#56	それをものにするどころか	but let it disastrously slip away.	SetTelopTable
+Script/scenario/p999/Z00_5_01.sx#69	最悪の形で失った者がいる。	He lost the honor of 	SetTelopTable
+Script/scenario/p999/Z00_5_01.sx#82	その者 もはや侍にあらず。	becoming an honored warrior.	SetTelopTable
+Script/scenario/p999/Z00_5_01.sx#95	かつて侍を名乗った道化のことなど	And history speaks nothing	SetTelopTable
+Script/scenario/p999/Z00_5_01.sx#108	歴史はなにも語ってはいない……	of this man, as a samurai.	SetTelopTable
+Script/scenario/p999/Zad_1_02.sx#17	賊臣によって奪われた国を取り戻すことを	There was a samurai who charged himself with	SetTelopTable
+Script/scenario/p999/Zad_1_02.sx#30	己に課した侍がいた。	taking back a country, stolen by a rogue vassal.	SetTelopTable
+Script/scenario/p999/Zad_1_02.sx#43	その侍は 裏切り者の汚名を着て	That samurai, played the role of a traitor,	SetTelopTable
+Script/scenario/p999/Zad_1_02.sx#56	かつての主君を殺した敵に仕え	served the enemy that killed his former lord,	SetTelopTable
+Script/scenario/p999/Zad_1_02.sx#69	ただひたすら機を待ち続けた。	and waited, patiently, for his opportunity.	SetTelopTable
+Script/scenario/p999/Zad_1_02.sx#82	だが その思いは達成されることなく	However, his desire was 	SetTelopTable
+Script/scenario/p999/Zad_1_02.sx#95	別の侍によって砕かれてしまった……	crushed by another samurai...	SetTelopTable
+Script/scenario/p999/Zad_1_02.sx#108	最後の希望であった静流姫を殺され	Princess Shizuru, his last hope, was killed,	SetTelopTable
+Script/scenario/p999/Zad_1_02.sx#121	その仇を討とうとして返り討ちにあった	and he himself, failed to avenge her death.	SetTelopTable
+Script/scenario/p999/Zad_1_02.sx#134	梅宮信之助という侍の胸中が	No one knows anymore, what	SetTelopTable
+Script/scenario/p999/Zad_1_02.sx#147	いかなるものであったか 	Shinnosuke Umemiya felt of himself,	SetTelopTable
+Script/scenario/p999/Zad_1_02.sx#160	今となっては知る者はいない……	or of his failure to protect her.	SetTelopTable

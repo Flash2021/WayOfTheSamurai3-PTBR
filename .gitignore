@@ -1,0 +1,11 @@
+backup/
+orig/
+saida/
+saida_extra/
+saida_img/
+fonte/
+venv/
+teste/
+instalador/arquivos/
+instalador/saida/
+__pycache__/

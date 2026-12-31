@@ -1,0 +1,258 @@
+0#0	テスト	テスト
+0#1	テスト	テスト
+1#0	きつね面	Fox Mask
+1#1	子供が使っていた狐のお面。極稀に、人の目を欺くためにも使用される。	A playful mask resembling a fox and often worn by children.
+2#0	天狗面	Tengu Mask
+2#1	鼻が高く真っ赤な顔をした天狗の面。天狗の気持ちになることができる。	A red mask with a long nose designed to resemble a tengu.
+3#0	般若面	Hannya Mask
+3#1	口が大きく裂け、2本の角を持った女性の面。この面を見た相手は、恐怖に陥る。	A female mask with two horns and a ripped mouth. Those who witness this mask are struck with fear.
+4#0	能面	Noh Mask
+4#1	一つの面で喜怒哀楽を表現できる【能】で使用される面。これさえあれば相手に気持ちを伝えるのは容易である。	A Noh play mask. The emotions of delight, anger, sorrow and pleasure can all be expressed with this accessory. This mask can easily help you express your emotions.
+5#0	ひょっとこ面	Hyottoko Mask
+5#1	口をとがらせ目を見開いているこっけいな男性の面。神楽の道化役として使用される。	A male mask with a funny face, pointy mouth and widely opened eyes. It’s used to resemble a clown in Shinto music and dance.
+6#0	ねこしっぽ	Cat Tail
+6#1	猫の尻尾をかたどった猫好きの猫好きによる猫好きのための装飾品。ふわふわとしたその尻尾は大人気だ。	A fluffy tail designed to resemble a cat. This accessory is a favorite.
+7#0	おかめ面	Okame Mask
+7#1	おたふくのような顔の面。【狂言】で使用される。顔は全体的にふっくらしている。これであなたもお笑いの天才？	A mask from Kyogen designed to resemble their natives. You can use this accessory to appear as a woman from Kyogen.
+8#0	申面	Monkey Mask
+8#1	サルの顔を模した面。舞台で使用されたり子供が被って遊んだりされる。稀に人の目を欺くためにも使用される。	A mask designed to resemble a monkey. It’s used mainly on stage or worn by kids for fun.
+9#0	独眼流眼帯	Eyepatch
+9#1	戦国武将愛用の眼帯。人間は両目で立体を捉えるため、遠近感がとれなくなることもしばしば。	An eye patch worn by warlords during a war era. However, since humans use both eyes to capture objects, this might give you a hard time to grasp distance.
+10#0	琵琶	Biwa
+10#1	茄子のような形をしている木製の弦楽器。雅楽に用いられたり、引き語りに使用される。	A stringed instrument crafted from wood in the shape of an egg plant. It’s used to play an ancient Japanese music called Gagaku or Minstrelsy.
+11#0	番傘	Bangasa
+11#1	和傘の一種。太い竹の骨に厚い油紙を張った、とても防水性に優れた一品。しかし、少々重い……。	A Japanese style umbrella created from bamboo and oil-paper. A superb umbrella, but a bit heavy.
+12#0	巨大手裏剣	Ninja Star
+12#1	破壊力のみを追求して製造された、超重量の大型手裏剣。どうやって投げるの？	A huge ninja star said to destroy anything in its path. If only it was possible to throw it.
+13#0	綾蘭笠	Ayaigasa
+13#1	い草を綾織に編み、裏に絹などを張った笠。流鏑馬などで着用する。	A hat woven from rush-grass with silk patched on the back.\nMainly used in Japanese archery on horseback called Yabusame.
+14#0	三度笠	Sandogasa
+14#1	三度飛脚が被っていたところからその名が付いた笠。顔が深く覆われている。	Named after, Sando-Bikyaku the foot messengers who ran three times a month. This accessory covers most of the face.
+15#0	鉢金	Hachigane
+15#1	鉄製の板が入っている帯状のもの。白兵戦において頭部保護に役立つが、槍や弓からの攻撃には弱い。	A headband with a metal plate used to protect your head from melee attacks, but weak against spears and arrows.
+16#0	高楊枝	Takayouji
+16#1	楊枝をゆうゆうとくわえているその姿は、余裕すら感じられる。剣に自信のある者は必ず使いたくなる一品。	Stick this in your mouth to look cool and relaxed. A must have item for a true samurai.
+17#0	武士の兜	Samurai Helm (Black)
+17#1	頭部を守るために作られた鉄製の防具。侍はこれを被り、合戦に出ていた。	An iron helmet use to protect your head. A samurai will use this during a time of war.
+18#0	兜飾り・角	Helm Ornament (Horn)
+18#1	豪華な兜は持ち主の権力の象徴。これをつければどんな安い兜でもたちまち豪華に見える。	The helmet is a symbol of power. This accessory transforms any helmet into a superb helmet.
+19#0	武士の肩当て・右	Shoulder Guard
+19#1	戦の時に使用する両肩を保護する装備。これを装備することにより、武者気分が味わえる。右肩用。	Equipment used in battle to protect the right shoulder.
+20#0	武士の肩当て・左	Shoulder Guard
+20#1	戦の時に使用する両肩を保護する装備。これを装備することにより、武者気分が味わえる。左肩用。	Equipment used in battle to protect the left shoulder.
+21#0	武士の篭手・右	Gauntlet
+21#1	腕につける小具足。手首から肘にかけて安心感が高まる。合戦では是非とも欲しい一品。右腕用。	Equipment used in battle to protect the right arm.
+22#0	武士の篭手・左	Gauntlet
+22#1	腕につける小具足。手首から肘にかけて安心感が高まる。合戦では是非とも欲しい一品。左腕用。	Equipment used in battle to protect the left arm.
+23#0	天蓋	Tengai Hat
+23#1	虚無僧が被るい草で作った深編み笠。これを被って修行に励もう！	A deep fitted hat weaved from rush grass. It’s commonly worn by Komuso. Head out for an ascetic training with this hat!
+24#0	鉢巻	Cloth Headband
+24#1	額や後頭部などに布でまく物。見た目にもすっきりしてていい。	A simple headband that protects the forehead and back of the head.
+25#0	キセル	Pipe
+25#1	刻み煙草を吸う道具。ちょっと一服吸うのに便利だ。	A pipe used to smoke flake tobacco.
+26#0	酒瓶	Sake Bottle
+26#1	酒の入った小ビン。どこでも持ち歩ける便利な物だが、人前で飲むのは遠慮しよう。	A small bottle designed to use while traveling.
+27#0	ひょうたん	Gourd
+27#1	ウリ科の一年草。果実の中身をくりぬいて乾燥させたもの。	A cucurbitaceous plant harvested, dried, and used as a bottle.
+28#0	弓矢	Longbow
+28#1	遠くの敵を攻撃するために作られた武器。侍は刀で勝負するが、戦ともなればそうも言っていられない。	A weapon used for long-range attacks. A samurai normally fights with a sword.
+29#0	矢筒	Quiver
+29#1	遠くの敵を攻撃するために作られた武器。これであの人のハートも鷲掴みだ！	An item to store arrows and used with a bow.
+30#0	日本一	Nippon-Ichi
+30#1	【日本一】と記されている旗。\n主張してはいるものの、本当に日本一かどうかは持つ者次第である。	A flag with the word "Nippon-Ichi" written on it, the word means nothing unless the flag holder is truly the best in Japan.
+31#0	天下無双	Tenka-Muso
+31#1	【天下無双】と記されている旗。掲げるだけでこの世に敵無しと思える。	A flag with the word "Tenka-Muso" written on it, you will feel invincible by just carrying it.
+32#0	アフロ	Afro Hair (Black)
+32#1	フサフサと柔らかく黒い物質。身につけることで陽気な気分となり、何故だか土曜の夜が待ち遠しくなる。	Wearing this hair accessory is exciting and for some reason, you cannot wait for Saturday night to come.
+33#0	リーゼント	Crazy Hair (Black)
+33#1	髪を澱粉のりで固めた奇抜な髪型。見た者を圧倒させる力がある。あと数百年後には流行っているはずだ。	An odd hairstyle made with lots of glue. It has the mystic power to persuade others. The hairdo will be fashionable one day.
+34#0	悪魔の角	Demon Horns (White)
+34#1	神々と悪魔が戦った時に切り落とされた角。禍々しい気を放っている。	Horns cut off from a demon lord during a great war against the gods. These horns radiate a dark aura.
+35#0	悪魔の羽	Demon Wings
+35#1	かつて一人の英雄が切り落としたとされる羽。聖剣により切り落とされたため、本来の力は失われている。	A legendary hero used a holy sword to cut these wings off a demon lord, which diminished their powers.
+36#0	悪魔のしっぽ	Demon Tail
+36#1	悪魔から引き抜かれたといわれる尻尾。邪悪というよりは、少しかわいらしい。	A tail ripped off from a demon lord.
+37#0	天使の翼	Angel Wings (White)
+37#1	純白の翼。かつて神々から贈られてきた物だが、すでに使用されているため、飛行能力はない。	Pure white wings received as a gift from the ancient gods, but since they have already been used, they no longer possess the ability to fly.
+38#0	天使の輪	Halo
+38#1	心を癒す天使の輪。この幸せを誰かに分け与えたくなる。	This halo warms a cold heart. You will wish to share your happiness with others.
+39#0	熱血眼(右)	熱血眼(右)
+39#1	熱い闘志がみなぎってくる。攻撃力＋１００…のような気がする。右眼用。	熱い闘志がみなぎってくる。攻撃力＋１００…のような気がする。右眼用。
+40#0	無表情な面	Mask
+40#1	とある異国の紳士がつけていた面。なんでも、あまりにもおぞましい形相だった為、身につけていたとか……。	A mask worn by a strange foreigner. Rumor says that he wore it to hide his hideous appearance.
+41#0	美白鳥	Swan Toy
+41#1	どこかで誰かが付けていたような一品。これでハイキングに行きませんか?	People will notice you from a mile away, and will stay away from you. Good luck on making friends with this accessory.
+42#0	バレリーナ帽	Tiara
+42#1	異国の踊りで踊り子が被っていた帽子。ちょこんとのった被り物がなんとも愛らしい。	A decorative headpiece worn by foreign princesses.
+43#0	達人のサングラス	Sunglasses
+43#1	達人は、相手の目を見れば次の一手が見える。ならば、いっそ目を隠してしまえばわからない！？	It is said that an enemy can look at the eyes of their opponent to read their next move. This accessory is handy to cover the eyes.
+44#0	異国のサングラス	Tinted Glasses
+44#1	黄色いレンズのサングラス。これを掛けるだけで、何故か異国の人になった気分だ。色眼鏡と名づけよう。	Wearing these will make you look sophisticated and well-traveled, and\nmake everyone else look… well, yellow.
+45#0	飛んできた矢	Gag Arrow
+45#1	これで君も落ち武者!落ち武者必須の変装道具。	Perfect for those occasions where you need to look dead.
+46#0	刺さった矢	Trick Arrows
+46#1	体に刺さった矢。まだ生きているのが不思議なほど深く刺さっている……ように見える変装道具！	This provides the wearer with all the benefits normally associated with being used for target practice.
+47#0	面頬	Face Guard
+47#1	顔面に細い鉄の格子がある頭部保護の練習用品。	A face guard crafted from a thin sheet of iron. It’s used in combat training to protect the face.
+48#0	雷神太鼓	Raijin Drums
+48#1	かつて雷神が使っていたとされる太鼓。その太鼓の音は空をも突き抜ける。	A drum carried by Raijin, the god of thunder. The sound of it will pierce the sky.
+49#0	王将	Mark of the King
+49#1	将棋の駒。守るべき者がいる時に身に付けるもの。でも、何故だかお腹がすいてくる。	An accessory designed to resemble a shogi piece. Equip this when you wish to protect someone.
+50#0	捻り鉢巻き	Festive Headband
+50#1	手ぬぐいを捻って頭に巻く物。主に祭りの時に使用される。	A twisted head band that is popular at festivals.
+51#0	猫足・右	Cat Boot
+51#1	古流武術などに見られる転身自在な【猫足立ち】の構え。これを履けば自然と構えが身につくかも。右足用。	A "Cat-Style" combat book designed for the right foot. It’s often seen in ancient martial arts. Wear this and you will naturally master the style.
+52#0	猫足・左	Cat Boot
+52#1	古流武術などに見られる転身自在な【猫足立ち】の構え。これを履けば自然と構えが身につくかも。左足用。	A "Cat-Style" combat book designed for the left foot. It’s often seen in ancient martial arts. Wear this and you will naturally master the style.
+53#0	武士の脛当て・右	Greave
+53#1	鉄や皮でできた具足の一つ。これを履けば、足下に安心感がみなぎる。右足用。	A type of armor crafted from iron and leather. Equip this to protect your right leg.
+54#0	武士の脛当て・左	Greave
+54#1	鉄や皮でできた具足の一つ。これを履けば、足下に安心感がみなぎる。左足用。	A type of armor crafted from iron and leather. Equip this to protect your left leg.
+55#0	マムルの腰飾り	Mamuru Charm
+55#1	大きな尻尾が特徴のかわいらしい腰飾り。　ぴょんぴょんと跳ね回っていたと伝えられている伝説の生き物。	A cute waist band with a large tail, designed after a legendary animal.
+56#0	コサージュ	Flower
+56#1	侍たる者、常に周りの目線には気にしておかなくてはいけない。	A true samurai must always be cautious of how they’re seen by others.
+57#0	釣り竿	Fishing Pole
+57#1	釣りをする時には必須の道具。これで太公望にも近づける？	A must-have item for fishing.
+58#0	魚篭	Creel
+58#1	釣った魚を入れるかご。これがなければどこに魚を入れればいいのやら。	A basket used for the fish you catch. Otherwise where would you put them in?
+59#0	たぬきしっぽ	Raccoon Tail
+59#1	たぬきの尻尾を模した物。気分はたぬき！　このモフモフ感がたまらない。	An imitation of a Japanese raccoon tail. Feel how soft it is. You’ll never get enough of it.
+60#0	白い鷹	White Falcon
+60#1	珍しい白い鷹。何か幸運を運んでくれそうな予感。鷹匠気分を味わおう！	A very unique falcon that is said to bring luck, but it just sleeps and poops on your shoulder.
+61#0	ピアス	Tribal Earrings
+61#1	ある部族で使われているという伝統的な耳飾。侍はこういうちょっとしたところでもおしゃれをする。	Traditional earrings worn by a spiritual tribe. A samurai must never forget to be fashionable even on the ears.
+62#0	どこかの看板	Store Sign
+62#1	「あくわいあ」と読む。異国の人間が日本語を習得して開いていた寺小屋の名前だとか何とか……。	It reads "Acquire". Some say it is the name of a temple school that was established by a foreigner who had acquired Japanese.
+63#0	風呂敷	Furoshiki
+63#1	青色の大きな袋。この旅に託された夢と希望がつまっている。	A blue cloth designed to carry things. It will carry your dreams and hopes during your journey.
+64#0	数珠のネックレス	Bead Necklace
+64#1	数珠がネックレスになり、常に身につけることで加護を得る事が出来るといわれている。	A necklace made from beads. Those who wear it will earn special protection.
+65#0	額当て	Forehead Protector
+65#1	頭を守るために鉄製の板が入っている帯状のもの。忍びの者の愛用品。	A headband infused with an iron plate to protect the head. Often used by ninjas.
+66#0	結袈裟	Yuigesa
+66#1	修験道の山伏がつける袈裟。所々にある、菊綴じのような飾りが特徴的。	Worn by the Yamabushi’s a group of hermits who live in the mountain. Its\nChrysanthemum-like design is unique.
+67#0	忍び隠し	Tool Set
+67#1	忍者必須のアイテム。中に手裏剣、鉤縄などを入れることが出来る。しかし、最近は村の若者にも人気の一品。	A mandatory accessory for all ninjas. It can include the ninja star, grappling hook and other tools. It is becoming popular among the young generation.
+68#0	がま口財布	Purse
+68#1	大きく口が開いた財布はお金がたくさん入る。しかし、そんなに持ち合わせてはいない。	A high-quality leather purse with a large opening. It’s used to carry money.
+69#0	忍巻物	Ninja Scroll
+69#1	頭領しか中を見ることが許されていない、忍者の里に伝わる秘伝の巻物。数々の暗殺術が書き込まれている。	Only the ninja chief is allowed to read this scroll that has been passed down for many generations. It states various assassination methods.
+70#0	市女笠	Ichime-Gasa
+70#1	てっぺんに高い巾子（こじ）がある笠。雨の時にとても役に立つ。	A hat designed with a pointy tip. It’s very handy for rainy days.
+71#0	浪人笠	Ronin-Gasa (Brown)
+71#1	浪人がかぶる笠で、い草で作られている。深くかぶるが、前が見えるようになっている。	A hat made from rush grass and worn by a samurai without a master. It covers the face from view, but you can still see out the front.
+72#0	陣笠	Soldier Hat
+72#1	陣中で武士が兜の変わりに被っていたもの。黒い漆の色が美しい。	A beautifully blackened hat used for samurai on the fields.
+73#0	卒塔婆	Sotoba
+73#1	供養のため、お墓などに立てる細長い板。よその墓から持ち出せば、いずれ罰が当たるかも？	A long board used as a marker for graves. Remove it and bad karma will follow you.
+74#0	大仏の頭	Buddha Head
+74#1	大仏様の頭。大仏様の頭を持ち出すとは、何と罰当たりな！（和尚より）	The big Buddha head from the ancient monument. How dare you remove the Buddha head!
+75#0	千手観音・右	Senju-Kannon
+75#1	六観音の一人の手を模した装備品。これを身につけることにより慈愛の心が目覚める。右肩用。	A shoulder item from one of the six Deities of Mercy. Equip this to learn love. It’s designed for the right shoulder.
+76#0	千手観音・左	Senju-Kannon
+76#1	六観音の一人の手を模した装備品。これを身につけることにより慈愛の心が目覚める。左肩用。	A shoulder item from one of the six Deities of Mercy. Equip this to learn love. It’s designed for the left shoulder.
+77#0	かんざし	Hair Pin
+77#1	女性が髪を結う時に使う装身具。男性が付けてはいけない、という決まりはない……はず。	A hairpin used by women. There’s no rule stating men aren’t allowed to use it, but it’s not recommended.
+78#0	神楽笛	Kagurabue
+78#1	日本古来の横笛。雅楽で使用される竜笛よりも音色が低い。	A traditional Japanese flute. It has a lower tone than the Ryuteki and used in Japanese music called Gagaku.
+79#0	尺八	Shakuhachi
+79#1	虚無僧が使用する竹製の縦笛。天蓋を被れば立派な虚無僧！後は尺八を吹いて米銭を色々な人から頂こう！	A vertical flute made from bamboo. Accessorize yourself with a tengai and you'll make a perfect Komuso.
+80#0	熱血眼(左)	熱血眼(左)
+80#1	熱い闘志がみなぎってくる。攻撃力＋１００……のような気がする。左眼用。	熱い闘志がみなぎってくる。攻撃力＋１００……のような気がする。左眼用。
+81#0	未来メガネ(黒)	Futuristic Glasses (Black)
+81#1	暗闇でも敵をはっきりと捉えることの出来る未来の忍者の装備品。あとは己の腕次第である。	Futuristic glasses designed for a ninja. They were made to clearly see an enemy in the dark, clearly they need improvement.
+82#0	未来メガネ(シルバー)	Anachronistic Glasses
+82#1	すべての未来眼鏡を凌駕する高画質。その気になれば未来予知も出来る……？	It features a high image quality beyond any futuristic glasses. You might even see the future...
+86#0	猫みみ	Cat Ears (Black)
+86#1	説明の必要がないほど有名なもの。街娘に大人気！	Cute and fluffy ears! This accessory is extremely popular with the ladies.
+87#0	猫手・左	Cat Glove
+87#1	ぷにぷにした肉球が特徴。猫の手を借りたくなったときはこれを。左手用。	A unique soft paw designed for the left hand. Use this if you need a "hand"!
+88#0	猫手・右	Cat Glove
+88#1	ぷにぷにした肉球が特徴。猫の手を借りたくなったときはこれを。右手用。	A unique soft paw designed for the right hand. Use this if you need a "hand"!
+89#0	兜飾り・愛	Helm Ornament (Love)
+89#1	侍に愛などいらない。しかし心の奥底には情熱に満ちた愛がきらめいている。愛を具現化した兜飾り。	It’s said samurai don't need love, but deep inside they’re very passionate. This accessory symbolizes that love.
+90#0	兜飾り・月	Helm Ornament (Moon)
+90#1	月のゆりかごにも似た立派な上弦の月の兜飾り。	A beautifully decorative piece designed to symbolizes the moon.
+91#0	未来メガネ	Futuristic Glasses (White)
+91#1	暗闇でもはっきりと見えるようになる未来のめがね。暗闇だと少し目立つ？	Futuristic glasses designed for night vision, but it doesn’t work.
+200#0	桂巻	桂巻
+200#1	※ NPC アクセサリ ※	※ NPC アクセサリ ※
+201#0	村人・女帽子	村人・女帽子
+201#1	※ NPC アクセサリ ※	※ NPC アクセサリ ※
+202#0	はっぷり	はっぷり
+202#1	※ NPC アクセサリ ※	※ NPC アクセサリ ※
+203#0	籠	籠
+203#1	※ NPC アクセサリ ※	※ NPC アクセサリ ※
+204#0	ワラ笠	ワラ笠
+204#1	※ NPC アクセサリ ※	※ NPC アクセサリ ※
+205#0	赤子	赤子
+205#1	※ NPC アクセサリ ※	※ NPC アクセサリ ※
+206#0	陣笠（家紋無し）	陣笠（家紋無し）
+206#1	※ NPC アクセサリ ※	※ NPC アクセサリ ※
+83#0	丸眼鏡	Glasses
+83#1	宣教師によって伝えられた視力を矯正する道具。おしゃれ道具の一つでもある。もはや顔の一部。	A pair of ordinary glasses used to correct vision. They were crafted by a missionary and often used as a fashion accessory.
+207#0	桂巻	桂巻
+207#1	※ NPC アクセサリ ※	※ NPC アクセサリ ※
+208#0	村人・女帽子	村人・女帽子
+208#1	※ NPC アクセサリ ※	※ NPC アクセサリ ※
+209#0	はっぷり	はっぷり
+209#1	※ NPC アクセサリ ※	※ NPC アクセサリ ※
+210#0	籠	籠
+210#1	※ NPC アクセサリ ※	※ NPC アクセサリ ※
+211#0	ワラ笠	ワラ笠
+211#1	※ NPC アクセサリ ※	※ NPC アクセサリ ※
+84#0	74式	Type 74
+84#1	ななよんしき。遥か未来の侍が使っている兵器の一部。土下座戦車、出動せよ！	A weapon part used by a futuristic samurai. Start kneeling and move like a tank!
+92#0	タイガークロー・右	Tiger Claw
+92#1	ひっかいたり、つきさしたり、えぐったり、見せびらかしたりする鉄の爪。右手用。	An iron claw crafted to slash, impale and disembowel. It’s designed for the right hand.
+93#0	タイガークロー・左	Tiger Claw
+93#1	ひっかいたり、つきさしたり、えぐったり、見せびらかしたりする鉄の爪。左手用。	An iron claw crafted to slash, impale and disembowel. It’s designed for the left hand.
+94#0	髑髏	Lost Skull
+94#1	しゃれこうべ。とある高名なお坊さんの頭の骨。かぶると少し生臭い。	The skull of a famous monk. Smells somewhat musty when worn, but the odor doesn’t take long to become use to it.
+85#0	マント	Lama Cloak
+85#1	遥か古代、羅馬帝国で作られた格好いいマント。	A high-quality cloak, crafted during the days of the ancient Lama Empire.
+95#0	盾	Lama Shield
+95#1	遥か古代、羅馬帝国で造られた格好いい盾。	A high-quality shield, crafted during the days of the ancient Lama Empire.
+96#0	鉄兜	Lama Helm
+96#1	遥か古代、羅馬帝国で造られた格好いい兜。	A high-quality helm, crafted during the days of the ancient Lama Empire.
+97#0	ドリル	Drill
+97#1	円すい型ドリル。こういう形状のドリルには穴をあける性能など無いに等しい。	A head gear designed to resemble a conical drill. Don’t get any bright ideas. It lacks the ability to drill holes.
+98#0	浪人かつら	Ronin Wig
+98#1	浪人の身だしなみ。長時間の着用でも蒸れずに優しい付け心地。	A requisite for any properly groomed ronin. It’s ergonomically designed for maximum comfort during extended usage.
+99#0	天狗面（黒）	Tengu Mask (Black)
+99#1	焼け落ちた民家から発見された天狗面。炭化してなお高い霊力を放っている。	A tengu mask discovered from a burned-down home. Though charred and damaged, it radiates a dark power.
+100#0	浪人笠（黒）	Ronin-Gasa (Black)
+100#1	物語に影を落とす謎の浪人とかが持っていそうな、黒い浪人笠。	A black grass hat, similar to the ones often worn by the staple mysterious dark ronin featured in various samurai stories.
+101#0	猫みみ（白）	Cat Ears (White)
+101#1	大人気の猫みみに、白バージョン登場！町娘も狂喜乱舞です。	The white variation of the extremely popular headgear. A wonderful gift for any townswoman!
+102#0	アフロ（金）	Afro Hair (Gold)
+102#1	金色に輝く幻のアフロ。こんな頭をしている奴には、勝てる気がしない。	A long lost afro wig glittering with a golden sheen. Imagine facing someone wearing this. You'll definitely runaway screaming.
+103#0	悪魔の角（黒）	Demon Horns (Black)
+103#1	もともと白っぽいものだったが、不注意で墨汁をこぼしたため黒くなってしまった角。	Originally white, but stained black due to an accidental tainting with writing ink.
+104#0	天使の羽（黒）	Angel Wings (Black)
+104#1	牛若丸に剣術を教えたという伝説の烏天狗の翼。	Wings of a legendary crow Tengu said to have tutored Ushiwaka-Maru (Prince Yoshitsune Miyamoto during his youth) in the art of sword fighting.
+105#0	天使の羽（黄色）	Angel Wings (Gold)
+105#1	かつて魔王が最上位の天使だった頃に使っていたという、黄金に光り輝く翼。	Wings with a golden hue and said to have belonged to a renowned demon lord, when he used to be a top-ranking angel.
+106#0	美白鳥（黄）	Swan Toy (Gold)
+106#1	この色、この輝き、これぞまさしく伝説の鳥、不死鳥に違いない。	Exquisite in color and shine, this could be no other than the legendary Swan Toy!
+107#0	リーゼント（金）	Crazy Hair (Gold)
+107#1	金色に輝く幻のリーゼント。こんな頭をしている奴には、勝てる気がしない。	A wig worn long ago and glitters with a golden sheen. It’s almost impossible to face someone wearing this. You'll simply die from laughter.
+108#0	異国のサングラス（ジョーク）	Gag Glasses
+108#1	描かれたリアルすぎる目。眠っていても絶対に気づかれない。	Realistic eyes on the lenses should allow lazy guards to snooze without getting caught.
+109#0	草ヘッド	Ghillie Hat
+109#1	天然の植物をあしらった頭巾。草木にまぎれて敵を討て！	Skullcap adorned with natural flora. Sneak up and pounce on the enemy!
+110#0	ダンボール	Cardboard Box
+110#1	見たことも聞いたこともない得体の知れない箱。十中八九、身に付けるものだ。	A mysterious box previously undiscovered. Its size and space strongly suggest it’s intended as a garment.
+111#0	刀	Divine Sword
+111#1	浮き世に現出せし神々しき魂の叫び。汝の名は侍、道を駆ける陽炎。うたい文句が立派な、こけおどし刀。	The cry of a divine spirit and born unto this world. Used by a samurai, who defeated his opponent’s from the blade’s reflection. Actually, it’s a mediocre sword with an overblown hype.
+112#0	野太刀	Blessed Nodachi
+112#1	封ぜられたし古の煌めき。深淵の闇を滅する神仏の加護。うたい文句が立派な、こけおどし野太刀。	An ancient blade blessed with the tears of a god. It’s destined to purge the darkness from the world. Actually, it’s a mediocre great sword with an overblown hype.
+113#0	小太刀	Nature Sword
+113#1	鋭きこと牙の如く、冷たきこと氷の如く、憎きこと死霊の如し。うたい文句が立派な、こけおどし小太刀。	Sharp as a razor fang, cold as the northland ice and vicious as a beast. Actually, it’s a mediocre short sword with an overblown hype.
+114#0	武士の肩当て・右（銀）	Shoulder Pad
+114#1	神代の頃に活躍した伝説の侍が使っていたという、ありがたい肩当て。右肩用。	A valuable piece of armor said to have been used by a legendary samurai during the time of the gods. This armor is designed for the right shoulder.
+115#0	武士の肩当て・左（銀）	Shoulder Pad
+115#1	神代の頃に活躍した伝説の侍が使っていたという、ありがたい肩当て。左肩用。	A valuable piece of armor said to have been used by a legendary samurai during the time of the gods. This armor is designed for the left shoulder.
+116#0	武士の兜（銀）	Samurai Helm (Silver)
+116#1	神代の頃に活躍した伝説の侍が使っていたという、ありがたい兜。	A valuable helm said to have been used by a legendary samurai during the time of the gods. This armor is designed for the head.

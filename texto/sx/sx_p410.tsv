@@ -1,0 +1,169 @@
+Script/scenario/p410/C00_4_02.sx#86	ここにいる奴らは 青瓢箪よ	These guys are just a bunch pathetic fools.	SetTelopTable
+Script/scenario/p410/C00_4_02.sx#111	理想や大義で メシが~n喰えるかってんだ	Having morals won't make you rich and happy.	SetTelopTable
+Script/scenario/p410/C00_4_02.sx#123	俺は おまえに目を~nかけてるんだぜ	I see... some potential in you, though.	SetTelopTable
+Script/scenario/p410/C00_4_02.sx#148	おまえは ここにいる奴らとは違う	You're not like these other fools here.	SetTelopTable
+Script/scenario/p410/C00_4_02.sx#160	もちろん俺もな	Well, I suppose I'm not, either.	SetTelopTable
+Script/scenario/p410/C00_4_02.sx#185	おいしいとこは しっかりいただくぜ	I get everything I want, no matter the cost.	SetTelopTable
+Script/scenario/p410/C00_4_02.sx#197	なあ兄弟？	Got that, brother?	SetTelopTable
+Script/scenario/p410/C00_4_02.sx#477	その通りだよ アニキ！	Got it, brother!	SetTalkSelect
+Script/scenario/p410/C00_4_02.sx#478	理想のために戦うのも生き方だ	Fighting for a purpose is a way of life, too!	SetTalkSelect
+Script/scenario/p410/C00_4_02.sx#479	なあ弟よ？	You can look up to me as a mentor.	SetTalkSelect
+Script/scenario/p410/C00_4_02.sx#497	やっぱり 俺が見こんだ通りだ	I knew I saw something in you, brother.	SetTelopTable
+Script/scenario/p410/C00_4_02.sx#522	話の早いヤツは好きだぜ	I like those that get straight to business.	SetTelopTable
+Script/scenario/p410/C00_4_02.sx#534	世の中には二種類の人間がいる	There are two kinds of people in the world.	SetTelopTable
+Script/scenario/p410/C00_4_02.sx#559	利用する者とされる者……	Those that use, and those that are used...	SetTelopTable
+Script/scenario/p410/C00_4_02.sx#571	おめえは ~nいつせや祐馬とは違う	You're different than Itsuse and Yuma.	SetTelopTable
+Script/scenario/p410/C00_4_02.sx#596	これからも 頼りにしてるぜ！	Don't let me down, brother!	SetTelopTable
+Script/scenario/p410/C00_4_02.sx#728	ほう……おまえの口から ~nそんな言葉が出るとはなぁ	I see... Well I certainly didn't expect~nan answer like that from you...	SetTelopTable
+Script/scenario/p410/C00_4_02.sx#753	いや おみそれしやした！	So, I guess I was wrong about you.	SetTelopTable
+Script/scenario/p410/C00_4_02.sx#778	じゃあ 勝手に他の連中と~n死んでくれて構わんぜ	Fine then. Do as you please.~nYou can die with all the rest of them.	SetTelopTable
+Script/scenario/p410/C00_4_02.sx#912	こりゃあ１本取られたぜ！	Quite witty, I see! Very witty	SetTelopTable
+Script/scenario/p410/C00_4_02.sx#924	おう 今度 手下の前で~nそんな軽口叩きやがったら……	But... if you really think you can~ntalk to me like that again...	SetTelopTable
+Script/scenario/p410/C00_4_02.sx#949	首から上が~n胴からおさらばするぜ ああん？	Your head will be bidding farewell~nto the rest of your body. Got it?	SetTelopTable
+Script/scenario/p410/D00_0_00.sx#7	命が惜しくばおとなしくしていろ	Stop, if you value your life.	SetTelopTable
+Script/scenario/p410/D00_0_00.sx#32	余計なことに~n首を突っ込まぬ方が身のためだ	For your own sake, I'd keep your~nnose out of others' business.	SetTelopTable
+Script/scenario/p410/D00_0_00.sx#57	次は斬る！	Or I'll kill you!	SetTelopTable
+Script/scenario/p410/D00_0_00.sx#144	いきなり何しやがる！	What did you do that for?!	SetTalkSelect
+Script/scenario/p410/D00_0_00.sx#145	どうした？ それで終りか？	What? Is it over already?	SetTalkSelect
+Script/scenario/p410/D00_0_00.sx#146	お前ザジだろ！	You're Zaji, right?!	SetTalkSelect
+Script/scenario/p410/D00_0_00.sx#164	ほう……~n口だけは一人前のようだ……	It appears you have a mouth...	SetTelopTable
+Script/scenario/p410/D00_0_00.sx#189	だが忠告しておくぞ	But I warn you now.	SetTelopTable
+Script/scenario/p410/D00_0_00.sx#214	これ以上の深入りはやめておけ	Now, that you've been warned,~nget out of Amana!	SetTelopTable
+Script/scenario/p410/D00_0_00.sx#352	だから何だ！	So what?	SetTelopTable
+Script/scenario/p410/D00_0_00.sx#377	これ以上の探りは~nやめろと言っている！！	I'm telling you to stop your~nsnooping around!	SetTelopTable
+Script/scenario/p410/D00_0_00.sx#402	わかったら~n早々にこの地から立ち去れ！	Now, that you've been warned,~nget out of Amana!	SetTelopTable
+Script/scenario/p410/D00_0_00.sx#553	ふん	Hmph.	SetTelopTable
+Script/scenario/p410/D00_0_00.sx#578	これ以上の探りはやめた方がいいな	Stop putting your nose~nwhere it does not belong.	SetTelopTable
+Script/scenario/p410/D00_0_00.sx#590	貴様には関わりの無いことだ	This has nothing to do with you.	SetTelopTable
+Script/scenario/p410/D00_1_02.sx#7	わたし 以前は 自分の手でなにかを~n成し遂げたことなんてなかった……	I've never, accomplished anything~non my own, in the past.	SetTelopTable
+Script/scenario/p410/D00_1_02.sx#19	でも 今はこうやって畑を耕し~n明日への希望を育てることができる……	But here, I am, plowing fields able to~nnurture some hope for tomorrow...	SetTelopTable
+Script/scenario/p410/D00_1_02.sx#31	わたし 今……	Right now... I'm...	SetTelopTable
+Script/scenario/p410/D00_1_02.sx#43	とても幸せです	I'm happy.	SetTelopTable
+Script/scenario/p410/D00_1_02.sx#55	あっ いけない もうこんな刻限！	Oh, it's getting late!	SetTelopTable
+Script/scenario/p410/D00_1_02.sx#67	今日の分をはやく耕さないと……	I need to finish my work for the day...	SetTelopTable
+Script/scenario/p410/D00_1_02.sx#302	ふたりなら 二倍 耕せる	Together, we could plow twice as much.	SetTalkSelect
+Script/scenario/p410/D00_1_02.sx#303	教えてくれ 土と生きる方法を	Show me how to live with the land.	SetTalkSelect
+Script/scenario/p410/D00_1_02.sx#321	は はい……	Yes...	SetTelopTable
+Script/scenario/p410/D00_1_02.sx#333	そうね……	I suppose so.	SetTelopTable
+Script/scenario/p410/D00_1_02.sx#345	あなたとふたりなら きっとできる	And with you, at my side...	SetTelopTable
+Script/scenario/p410/D00_1_02.sx#357	どんなことでも……	we could do anything...	SetTelopTable
+Script/scenario/p410/D00_1_02.sx#496	ありがとう……	Thank you...	SetTelopTable
+Script/scenario/p410/D00_1_02.sx#508	時代の流れを止めることなんて~n誰にもできないのかもしれない……	No one can change, what~nis going to happen...	SetTelopTable
+Script/scenario/p410/D00_1_02.sx#520	でも あなたとわたしだけでも~nあらがえたら……	But I'd, be willing to give~nit a try, with you.	SetTelopTable
+Script/scenario/p410/D00_1_02.sx#532	そうしたら きっと……	Then maybe...	SetTelopTable
+Script/scenario/p410/D00_1_02.sx#716	姉ちゃん～！ 姉ちゃん～！	Osei! Osei!	SetTelopTable
+Script/scenario/p410/D00_1_02.sx#728	おいら 腹へったよぉ！	I'm starving, y'know!	SetTelopTable
+Script/scenario/p410/D00_1_02.sx#740	あっ？！	Wha?!	SetTelopTable
+Script/scenario/p410/D00_1_02.sx#752	およよ～ 姉ちゃん~nおいら おじゃましちゃったぁ？	Oh, am I interrupting something, Osei?	SetTelopTable
+Script/scenario/p410/D00_1_02.sx#764	な なにいってるの！ もう！	Don't be silly! Kota!	SetTelopTable
+Script/scenario/p410/D00_1_02.sx#776	さあ もう帰って お食事にしましょう	Well, we should go home~nand get your dinner!	SetTelopTable
+Script/scenario/p410/D00_1_02.sx#788	では また……	See you again...	SetTelopTable
+Script/scenario/p410/D00_1_02.sx#800	夕焼け小焼けでまっ赤か～~n姉ちゃんのお顔も真っ赤っか～！	You know, your face is almost~nas red as the sky at sunset!	SetTelopTable
+Script/scenario/p410/D00_1_02.sx#812	もう！	Kota!	SetTelopTable
+Script/scenario/p410/D00_2_00_S060.sx#7	ここは夢の跡だ……	These are the remains of a dream...	SetTelopTable
+Script/scenario/p410/D00_2_00_S060.sx#32	かつて ここで咲き誇った桜は	The cherry blossoms...~nthat bloomed here long ago...	SetTelopTable
+Script/scenario/p410/D00_2_00_S060.sx#57	もう二度と咲くことはあるまい……	shall never bloom again...	SetTelopTable
+Script/scenario/p410/D00_2_00_S060.sx#69	もう二度と な……	Never again...	SetTelopTable
+Script/scenario/p410/D00_2_00_S060.sx#195	しかるべき ご供養もできず	I can't even hold a proper burial...	SetTelopTable
+Script/scenario/p410/D00_2_00_S060.sx#220	かようなところに隠さねばならぬ……	I must hide in a place like this...	SetTelopTable
+Script/scenario/p410/D00_2_00_S060.sx#232	なんとおいたわしいことか	It breaks my heart.	SetTelopTable
+Script/scenario/p410/D00_2_00_S060.sx#257	自分の無力を恥じ入るばかりだ……	I'm ashamed of my helplessness...	SetTelopTable
+Script/scenario/p410/D00_2_00_S060.sx#269	もうお主も気づいているだろう……	You must already know...	SetTelopTable
+Script/scenario/p410/D00_2_00_S060.sx#294	そうだ~nここには 拙者の真の主君	Yes, this is where the head of my true lord,	SetTelopTable
+Script/scenario/p410/D00_2_00_S060.sx#319	桜井家の先代様の御首が埋まっている	the former leader of Sakurai Clan, is buried.	SetTelopTable
+Script/scenario/p410/D00_2_00_S060.sx#331	拙者は 桜井滅亡のおり	When, Sakurai Clan fell...	SetTelopTable
+Script/scenario/p410/D00_2_00_S060.sx#356	首だけは主膳に渡すなという~n主君の命に従った	I followed my Lord's order and did~nnot give his head to Shuzen...	SetTelopTable
+Script/scenario/p410/D00_2_00_S060.sx#368	そして 密かに主膳の包囲をやぶり	And keeping my word...	SetTelopTable
+Script/scenario/p410/D00_2_00_S060.sx#420	ここに しばしお隠れいただいたのだ	I buried his head here.	SetTelopTable
+Script/scenario/p410/D00_2_00_S060.sx#451	梅宮信之助~n再び殿にお誓い申す	I, Shinnosuke Umemiya,~nuphold my vow to my Lord.	SetTelopTable
+Script/scenario/p410/D00_2_00_S060.sx#476	この身 悪鬼羅刹に成りはてようとも~n殿のご無念をお晴らしすると！	Even should it mean my own life,~nI shall avenge my Lord!	SetTelopTable
+Script/scenario/p410/D00_2_00_S060.sx#501	殿 いましばらくのご辛抱を……	My Lord, I feel the time is near...	SetTelopTable
+Script/scenario/p410/D00_2_00_S060.sx#526	お主を 拙者の背中を預けるにたる侍と~n見込んで すべてを打ち明けた……	I've told you this, because I believe you to~nbe a samurai I can trust, to have my back.	SetTelopTable
+Script/scenario/p410/D00_2_00_S060.sx#551	もはや拙者ひとりの力では~n主膳を倒すことはかなわぬ……	There is nothing more that I~nalone can do to defeat Shuzen...	SetTelopTable
+Script/scenario/p410/D00_2_00_S060.sx#576	だが お主とともに戦うのならば~n勝機はある	But, with you fighting by my side,~nwe may have a chance.	SetTelopTable
+Script/scenario/p410/D00_2_00_S060.sx#601	もはや猶予はない	There's no more time to waste.	SetTelopTable
+Script/scenario/p410/D00_2_00_S060.sx#626	拙者に……	Will you...	SetTelopTable
+Script/scenario/p410/D00_2_00_S060.sx#651	力を貸してもらえるだろうか？	lend me your strength?	SetTelopTable
+Script/scenario/p410/D00_2_00_S060.sx#1328	わかった	Of course.	SetTalkSelect
+Script/scenario/p410/D00_2_00_S060.sx#1329	断る	No, thanks.	SetTalkSelect
+Script/scenario/p410/D00_2_00_S060.sx#1347	かたじけない！	I thank you.	SetTelopTable
+Script/scenario/p410/D00_2_00_S060.sx#1372	お主なら そういってくれると~n信じていたぞ！	I knew it. I knew, you would~nagree to help me!	SetTelopTable
+Script/scenario/p410/D00_2_00_S060.sx#1397	主膳に刃向かうは 蟷螂の斧を~n振るうようなものかもしれん……	Fighting against Shuzen, may~nseem impossible at this point.	SetTelopTable
+Script/scenario/p410/D00_2_00_S060.sx#1422	だが 拙者 武士の一分は通したい	But, even so, I will show him a real samurai...	SetTelopTable
+Script/scenario/p410/D00_2_00_S060.sx#1447	亡き殿のためにもな……	To honor my Lord...	SetTelopTable
+Script/scenario/p410/D00_2_00_S060.sx#1459	なに お主が力を貸してくれるのだ	So, if you are lending me your strength...	SetTelopTable
+Script/scenario/p410/D00_2_00_S060.sx#1484	勝機は必ずある	Then I believe...	SetTelopTable
+Script/scenario/p410/D00_2_00_S060.sx#1496	そう信じている	we may just prevail.	SetTelopTable
+Script/scenario/p410/D00_2_00_S060.sx#1742	お主とは 何か通ずる物があると~n思っていたのだがな……	I was wrong. I thought we may~nhave had something in common...	SetTelopTable
+Script/scenario/p410/D00_2_00_S060.sx#1767	拙者の目が~n節穴であったということか……	But, it appears that my~neyes have deceived me...	SetTelopTable
+Script/scenario/p410/D00_2_00_S060.sx#1792	だが 藤森への背信を知られたからには~nこのままで済ますわけにはいかん	I cannot allow you to inform Shuzen of my~nintentions. I'm afraid you must die here.	SetTelopTable
+Script/scenario/p410/D00_2_00_S060.sx#1962	と 殿……	My Lord...	SetTelopTable
+Script/scenario/p410/D00_2_00_S060.sx#1987	無念で…ございま……	I have... failed...	SetTelopTable
+Script/scenario/p410/D00_2_00_S060.sx#2150	なぜ斬らん？	Why didn't you kill me?	SetTelopTable
+Script/scenario/p410/D00_2_00_S060.sx#2162	お主 迷っているのか？	Are you hesitating?	SetTelopTable
+Script/scenario/p410/D00_2_00_S060.sx#2187	ならば いま一度考えてくれ	If you are, then listen to me...	SetTelopTable
+Script/scenario/p410/D00_2_00_S060.sx#2199	藤森主膳こそ争いの元凶	Shuzen is the cause of all this fighting.	SetTelopTable
+Script/scenario/p410/D00_2_00_S060.sx#2224	これを倒さねば 国の未来はない！	If he's not killed, Amana has no future!	SetTelopTable
+Script/scenario/p410/D00_2_00_S060.sx#2431	やはり無理だ	Sorry, I can't do that.	SetTalkSelect
+Script/scenario/p410/D00_2_00_S060.sx#2449	すまん 礼を言う	I'm sorry. Thank you.	SetTelopTable
+Script/scenario/p410/D00_2_00_S060.sx#2825	そうか……	I see...	SetTelopTable
+Script/scenario/p410/D00_2_00_S060.sx#2837	ならば これ以上~n生き恥をさらしていても致し方ない……	There is... no point to living a~nlife filled with such shame...	SetTelopTable
+Script/scenario/p410/D00_2_00_S060.sx#2862	斬れ！	Kill me!	SetTelopTable
+Script/scenario/p410/D00_3_01.sx#7	よくきたな	Oh, there you are.	SetTelopTable
+Script/scenario/p410/D00_3_01.sx#19	どうした？	What's wrong?	SetTelopTable
+Script/scenario/p410/D00_3_01.sx#31	遠慮はいらぬ	No need to be reserved.	SetTelopTable
+Script/scenario/p410/D00_3_01.sx#43	ちこうよれ	Come close.	SetTelopTable
+Script/scenario/p410/D00_3_01.sx#55	わらわは 天下に~n一番近い男の側にはべる	I serve the man who is closest~nto becoming the ruler of Japan.	SetTelopTable
+Script/scenario/p410/D00_3_01.sx#67	その男の子をなすために……	I want to bear his son.	SetTelopTable
+Script/scenario/p410/D00_3_01.sx#79	今 天下にもっとも近きは 藤森主膳	Shuzen Fujimori may be in~nthat position, right now...	SetTelopTable
+Script/scenario/p410/D00_3_01.sx#91	じゃが あの男は わらわは……	But he's not the one for me...	SetTelopTable
+Script/scenario/p410/D00_3_01.sx#365	どうじゃ おぬしも天下を目指すか？	Do you want the land of Japan for your own?	SetTelopTable
+Script/scenario/p410/D00_3_01.sx#377	わらわの高貴な血があれば……	If you have my noble blood line,	SetTelopTable
+Script/scenario/p410/D00_3_01.sx#389	あながち夢ではあるまいぞ？	it may not be just a dream.	SetTelopTable
+Script/scenario/p410/D00_3_01.sx#401	じゃが……	But...	SetTelopTable
+Script/scenario/p410/D00_3_01.sx#413	そのためには おぬしにも~n命をかけてもらわねばのお	in order to do that, you'd~nhave to risk your own life.	SetTelopTable
+Script/scenario/p410/D00_3_01.sx#425	どうするか	So, what say you?	SetTelopTable
+Script/scenario/p410/D00_3_01.sx#437	とくと考えてみることじゃ	Think about that carefully.	SetTelopTable
+Script/scenario/p410/D00_3_01.sx#449	わらわが…… 	If you want me...	SetTelopTable
+Script/scenario/p410/D00_3_01.sx#461	天下が欲しければ	If you want the land of Japan for your own,	SetTelopTable
+Script/scenario/p410/D00_3_01.sx#473	信長も主膳もみな殺せ	then kill Nobunaga, Shuzen, and everyone!	SetTelopTable
+Script/scenario/p410/D00_3_01.sx#485	そして わらわに~n天下を献げるがいい	And bestow the nation upon me.	SetTelopTable
+Script/scenario/p410/D00_3_01.sx#877	臆病な男じゃな	You're such a cowardly man.	SetTelopTable
+Script/scenario/p410/D00_3_01.sx#889	そんなにわらわが怖いか？	Am I really that frightening?	SetTelopTable
+Script/scenario/p410/D00_3_01.sx#901	それとも 予想以上の剛の者か	Or perhaps, you are better than I thought.	SetTelopTable
+Script/scenario/p410/D00_3_01.sx#913	見極めねばなるまいな	I would have to determine what you're after.	SetTelopTable
+Script/scenario/p410/D00_3_01.sx#925	見てのとおり	As you can see...	SetTelopTable
+Script/scenario/p410/D00_3_01.sx#937	わらわを守るものはなにもない	I have no one to protect me.	SetTelopTable
+Script/scenario/p410/D00_3_01.sx#949	ここでわらわを殺し~n主膳への忠誠をまっとうするか	Would you kill me here, and~nfulfill your loyalty to Shuzen?	SetTelopTable
+Script/scenario/p410/D00_3_01.sx#961	それとも……	Or perhaps...	SetTelopTable
+Script/scenario/p410/D00_3_01.sx#1234	大殿に仇なす者は殺す！	Any enemy of my Lord must die!	SetTalkSelect
+Script/scenario/p410/D00_3_01.sx#1235	あなたに興味がある	You've piqued my interest.	SetTalkSelect
+Script/scenario/p410/D00_3_01.sx#1253	なんじゃと？~nおぬし 本気で言うておるのか？	What? Do you really mean that?	SetTelopTable
+Script/scenario/p410/D00_3_01.sx#1265	主膳などについていっても~n天下を獲ることはできぬ	No power will come to those~nthat follow the likes of Shuzen.	SetTelopTable
+Script/scenario/p410/D00_3_01.sx#1277	あの男を間近で見ていた~nわらわが言うのじゃ	I know, I've been closer~nto him than anyone.	SetTelopTable
+Script/scenario/p410/D00_3_01.sx#1289	間違いはないぞ	Trust me!	SetTelopTable
+Script/scenario/p410/D00_3_01.sx#1301	ま 待て わらわを殺せば~n主膳が黙っては……！	Wait! Think about it. If you kill me,~nShuzen will have your head!	SetTelopTable
+Script/scenario/p410/D00_3_01.sx#1313	お おのれ 口惜しや……	You'll regret this...	SetTelopTable
+Script/scenario/p410/D00_3_01.sx#1325	わらわの……	My...	SetTelopTable
+Script/scenario/p410/D00_3_01.sx#1337	わらわの夢が……	My dream...	SetTelopTable
+Script/scenario/p410/D00_3_01.sx#1349	女狐がなにを考えていたか~nおおかたの察しはつくわ	I was fairly sure what that cunning~nvixen was thinking all along.	SetTelopTable
+Script/scenario/p410/D00_3_01.sx#1361	よい このような事態を~n想定していなかったわけではない	Well, I presumed that something~nlike this may happen.	SetTelopTable
+Script/scenario/p410/D00_3_01.sx#1373	引き続き 儂に尽くせ！	Now, your devotion is to me!	SetTelopTable
+Script/scenario/p410/D00_3_01.sx#1878	よう言うた	Very good choice.	SetTelopTable
+Script/scenario/p410/D00_3_01.sx#1890	腕と胆を備えた男よのぉ	You're a bold man, with great skill.	SetTelopTable
+Script/scenario/p410/D00_3_01.sx#1902	では わらわも~nおぬしに賭けてみようぞ	Then I, too, shall take a chance on you.	SetTelopTable
+Script/scenario/p410/D00_3_01.sx#1914	わらわが……天下が欲しければ	If you want me... If you want this land,	SetTelopTable
+Script/scenario/p410/D00_3_01.sx#1938	そして わらわに天下を献げるがいい	And bestow, the nation, upon me.	SetTelopTable
+Script/scenario/p410/D00_4_01.sx#7	主膳は 私の両親と弟妹たちの仇……	Shuzen, will pay for what~nhe did to my family...	SetTelopTable
+Script/scenario/p410/D00_4_01.sx#32	ただ畑を耕して~n暮らしていただけなのに	We were just hard working farmers.	SetTelopTable
+Script/scenario/p410/D00_4_01.sx#57	おっとうも おっかあも……	My mother and father...	SetTelopTable
+Script/scenario/p410/D00_4_01.sx#69	やっと五つになった弟も	My brother, who had just turned five,	SetTelopTable
+Script/scenario/p410/D00_4_01.sx#94	生まれたばかりの妹も……	and my newborn sister...	SetTelopTable
+Script/scenario/p410/D00_4_01.sx#106	みんな あいつに……	Shuzen killed them all...	SetTelopTable
+Script/scenario/p410/D00_4_01.sx#118	私は ただ戦って戦って戦い抜いて	The only choice I have is to keep fighting...	SetTelopTable
+Script/scenario/p410/D00_4_01.sx#143	必ず主膳の首を取る	I'll have Shuzen's head!	SetTelopTable
+Script/scenario/p410/D00_4_01.sx#155	それだけだ！	I must!	SetTelopTable
+Script/scenario/p410/D00_4_01.sx#167	おまえに この話を聞いて~nもらいたかった	I just... felt the need to tell you this.	SetTelopTable
+Script/scenario/p410/D00_4_01.sx#192	どうしてだろう……？	I don't know why...	SetTelopTable
+Script/scenario/p410/D00_4_01.sx#204	たぶん おまえと私は~n似ているんだ……	I guess I just feel like we are... similar...	SetTelopTable
+Script/scenario/p410/D00_4_01.sx#229	どこか な……	You and I, somehow...	SetTelopTable

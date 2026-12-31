@@ -1,0 +1,61 @@
+Script/shop/Shop00.sx#7	どうしますか？	What'll it be?	SetSelif
+Script/shop/Shop00.sx#28	何にいたしやしょうか、旦那？	Can I help you, sir?	SetSelif
+Script/shop/Shop00.sx#49	毎度～	Thanks!	SetSelif
+Script/shop/Shop00.sx#70	何を売ってくださるんで？	What do you want to sell me?	SetSelif
+Script/shop/Shop00.sx#91	どうも～	Thank you.	SetSelif
+Script/shop/Shop00.sx#112	っっっうぉ！！	Whoa!	SetSelif
+Script/shop/Shop00.sx#133	うわっ！	Hyaaa!	SetSelif
+Script/shop/Shop00.sx#153	すまん、手が滑った	Sorry, my hand slipped.	SetTalkSelect
+Script/shop/Shop00.sx#154	金をかえせ	Give me my money back.	SetTalkSelect
+Script/shop/Shop00.sx#171	すまん、足が滑った	Sorry, my foot slipped.	SetTalkSelect
+Script/shop/Shop00.sx#172	頼む、何か恵んでくれ	Could you please give me something?	SetTalkSelect
+Script/shop/Shop00.sx#190	私達も困ってるんですけどねぇ~n仕方ない、じゃあこれを	Well, we're not really well-off ourselves,~nbut I suppose you can have this.	SetSelif
+Script/shop/Shop00.sx#211	もうタダであげられるもんなんて、~n何もありゃしませんよ！！	There's nothing else that~nI can give you for free!	SetSelif
+Script/shop/Shop01.sx#7	どうしましょう？	How can I help you?	SetSelif
+Script/shop/Shop01.sx#28	ご購入ですか？	Do you want to buy something?	SetSelif
+Script/shop/Shop01.sx#49	まいど～	Thank you.	SetSelif
+Script/shop/Shop01.sx#70	お売りものですね？	Oh, you'd like to sell.	SetSelif
+Script/shop/Shop01.sx#91	ありがとうございます～	Thanks so much.	SetSelif
+Script/shop/Shop01.sx#112	ひっ！！	Hey!	SetSelif
+Script/shop/Shop01.sx#133	ええっ！！	Oooh!	SetSelif
+Script/shop/Shop01.sx#190	ん～、しょうがない~nこれでも持っていきな！	Well, I suppose I could, for you.~nHere, take this.	SetSelif
+Script/shop/Shop01.sx#211	あんた、~nいつまでも甘えてんじゃないよ！！	Come now,~nstop acting like a spoiled child!	SetSelif
+Script/shop/Shop02.sx#190	ふう～~nこれ以上はあげませんよ	Hmmm...~nYou can have this, but that's all.	SetSelif
+Script/shop/Shop02.sx#211	何度も言わせないでください！	Stop pestering me!	SetSelif
+Script/shop/Shop03.sx#190	土下座ですか？~nしょうがない……これを恵んであげましょう	Are you begging me?~nOh, fine... Here, you can have this.	SetSelif
+Script/shop/Shop03.sx#211	侍が何度も頭を下げる~nものではないですよ！	You know, samurai shouldn't~nbeg so much!	SetSelif
+Script/shop/Shop04.sx#190	これをやるんで、顔をあげてくだせぇ	You can have this if you get up.	SetSelif
+Script/shop/Shop04.sx#211	そんな事をするより、~n地道に稼ぐのが一番の近道ですよ	Instead of that, you should try working~nhonestly to make an honest living.	SetSelif
+Script/shop/Shop05.sx#28	何にしますか？	What can I get for you?	SetSelif
+Script/shop/Shop05.sx#49	ありがとうございます	Always a pleasure!	SetSelif
+Script/shop/Shop05.sx#91	毎度ありがとうございます	Thank you!	SetSelif
+Script/shop/Shop05.sx#112	っ！！	Whoa!	SetSelif
+Script/shop/Shop05.sx#190	いきなりそんな、頭下げられても……~n仕方ないな、これ差し上げますよ	Well, I can't refuse a man that begs like~nthat, can I? Here, take this.	SetSelif
+Script/shop/Shop05.sx#211	あまり調子に乗らない方が身のためですよ	I wouldn't push your luck.	SetSelif
+Script/shop/Shop06.sx#7	どうする？	Whatcha need?	SetSelif
+Script/shop/Shop06.sx#28	好きなものを選べ	See anything ya like?	SetSelif
+Script/shop/Shop06.sx#49	毎度	Thanks.	SetSelif
+Script/shop/Shop06.sx#91	ふんっ！	Great!	SetSelif
+Script/shop/Shop06.sx#190	頭なんて下げられてもなぁ~nまぁ、これやるから帰ってくれや	Well, if you're going to beg like that...~nHere, just take this and leave, then.	SetSelif
+Script/shop/Shop06.sx#211	おい、お前、調子に乗るなよ	Don't push your luck.	SetSelif
+Script/shop/ShopKajiya.sx#7	今日はどうするんだ？	What can I do for you today?	SetSelif
+Script/shop/ShopKajiya.sx#28	刀か、それとも槍か？	You want swords or spears?	SetSelif
+Script/shop/ShopKajiya.sx#49	どう、鍛えたいんだ？	How do you wanna forge that?	SetSelif
+Script/shop/ShopKajiya.sx#70	質の限界は~n五回までなら超えられるぞ~n...高く付くけど	I can forge this sword beyond~nits quality limit up to 5 times.~nIt'll cost ya, though.	SetSelif
+Script/shop/ShopKajiya.sx#91	これ以上精錬出来ない	This can't be forged anymore.	SetSelif
+Script/shop/ShopKajiya.sx#112	鑑定結果を反映させるには~n代金を頂くぞ	You're going to have to pay me if~nyou want these appraisal results applied.	SetSelif
+Script/shop/ShopKajiya.sx#133	この刀に相応しい鑑定結果は~nこれのみのようだ	It looks like these are the only~nappraisal results suitable for this sword.	SetSelif
+Script/shop/ShopKajiya.sx#154	ちっ！！	Ah!	SetSelif
+Script/shop/ShopKajiya.sx#274	うむ	Hmmm...	SetSelif
+Script/shop/ShopKajiya.sx#295	なるほど	I see...	SetSelif
+Script/shop/ShopKajiya.sx#316	お貞、おまえと天下を取る	...	SetSelif
+Script/shop/ShopKajiya2.sx#7	今日はどのようにしましょう？	What can I do for you today?	SetSelif
+Script/shop/ShopKajiya2.sx#28	刀ですか、それとも槍ですか？	Shall it be swords? Or maybe spears?	SetSelif
+Script/shop/ShopKajiya2.sx#49	どのように鍛えますか？	How would you like to forge that?	SetSelif
+Script/shop/ShopKajiya2.sx#70	質の限界は、~n五回までなら超えられます。~n多少、高額になります。	I can forge this sword beyond~nits limit up to 5 times.~nIt'll cost a bit more, though.	SetSelif
+Script/shop/ShopKajiya2.sx#91	これ以上は、精錬出来ません	This can't be forged anymore.	SetSelif
+Script/shop/ShopKajiya2.sx#112	鑑定結果を反映させるには~n代金を頂きます	I'll need some money to apply the~nappraisal results.	SetSelif
+Script/shop/ShopKajiya2.sx#133	この刀に相応しい鑑定結果は~nこれだけのようです	It looks like these are the only~nappraisal results suitable for this sword.	SetSelif
+Script/shop/ShopKajiya2.sx#154	あっ！！	Ah!	SetSelif
+Script/shop/ShopKajiya2.sx#175	えっ！！	Hey!	SetSelif
+Script/shop/ShopKajiya2.sx#295	うーん	Hmmm.	SetSelif

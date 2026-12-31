@@ -1,0 +1,63 @@
+Script/scenario/p100/A00_0_01.sx#17	昔日の強豪が 一敗し屍をさらす。	The powers of old have lost and lie dead.	SetTelopTable
+Script/scenario/p100/A00_0_01.sx#30	EN:A simple servant has risen to become a general.	A simple servant has risen to become a general.	SetTelopTable
+Script/scenario/p100/A00_0_01.sx#43	EN:War breeds war, fields are rampaged, 	War breeds war, fields are rampaged, 	SetTelopTable
+Script/scenario/p100/A00_0_01.sx#56	EN:and hearts are in confusion.	and hearts are in confusion.	SetTelopTable
+Script/scenario/p100/A00_0_01.sx#69	一介の草履取りが 立身出世し大将となる。	The world is at war with no end in sight,	SetTelopTable
+Script/scenario/p100/A00_0_01.sx#82	戦は戦をよび 田畑は荒れ 人心は乱れる。	and notorious warlords battle to rule the 	SetTelopTable
+Script/scenario/p100/A00_0_01.sx#95	尾張の織田信長をはじめ	world, including Owari's Nobunaga Oda.	SetTelopTable
+Script/scenario/p100/A00_0_01.sx#108	名だたる武将が 天下を奪い合い	Here in Amana, the honor of the former	SetTelopTable
+Script/scenario/p100/A00_0_01.sx#121	いつ果てるともなく戦い続ける戦国の世。	Sakurai Clan is now but a dream, and	SetTelopTable
+Script/scenario/p100/A00_0_01.sx#134	ここ祇州天奈の地でも	Shuzen Fujimori, a mastermind of chaos	SetTelopTable
+Script/scenario/p100/A00_0_01.sx#147	名門 桜井家の栄光は既往が夢となり	who came to power by supplanting	SetTelopTable
+Script/scenario/p100/A00_0_01.sx#160	下克上により権勢をふるう乱世の英傑	 his lord, vies to become its ruler.	SetTelopTable
+Script/scenario/p100/A00_0_01.sx#173	藤森主膳が天下をうかがう。	Shuzen's sole desire is for a stronger,	SetTelopTable
+Script/scenario/p100/A00_0_01.sx#186	強く ただひたすら強く。	more powerful Amana. However,	SetTelopTable
+Script/scenario/p100/A00_0_01.sx#199	それが主膳が求める国の有り様。	in his drive to accomplish his goals,	SetTelopTable
+Script/scenario/p100/A00_0_01.sx#212	だが そのために 天奈の民草は	the people of Amana struggle to survive.	SetTelopTable
+Script/scenario/p100/A00_0_01.sx#225	ひたすら重苦にあえぐ。	For in Amana, war is incessant.	SetTelopTable
+Script/scenario/p100/A00_0_01.sx#238	そう 戦が たえることはない。	In fact, one battle has just ended,	SetTelopTable
+Script/scenario/p100/A00_0_01.sx#251	いまもひとつの戦が終わった。	but the only souls to cast off the	SetTelopTable
+Script/scenario/p100/A00_0_01.sx#264	だが 累々と横たわる屍たちだけが	woes of war are those that lie dead,	SetTelopTable
+Script/scenario/p100/A00_0_01.sx#277	戦いを終えることができる。	heaped on the ground.	SetTelopTable
+Script/scenario/p100/A00_0_01.sx#290	合戦場をさまようものにとって 地獄とは	To those that wander the battlefield,	SetTelopTable
+Script/scenario/p100/A00_0_01.sx#303	あの世か それともこの世か……	is hell our world or the one beyond?	SetTelopTable
+Script/scenario/p100/A00_0_01.sx#316	それを知るものは誰もいない――	No one knows for sure...	SetTelopTable
+Script/scenario/p100/A00_1_00.sx#7	たまげた！~nあの大戦で生き残ったヤツがおるとはな！	Oh damn! Someone's alive!~nThey actually survived? Who is it?	SetTelopTable
+Script/scenario/p100/A00_1_00.sx#19	おい　おめえ様　大丈夫かよ？	Hey, who are you?~nAre you okay?	SetTelopTable
+Script/scenario/p100/A00_1_00.sx#131	大丈夫 とはいえないな……	I've been better...	SetTalkSelect
+Script/scenario/p100/A00_1_00.sx#132	三途の川が見えてきました……	I can see the river of death...	SetTalkSelect
+Script/scenario/p100/A00_1_00.sx#133	俺にかかわるな！	Leave me alone!	SetTalkSelect
+Script/scenario/p100/A00_1_00.sx#151	おお？　どうした？	Hey! What's wrong?	SetTelopTable
+Script/scenario/p100/A00_1_00.sx#163	おい　おめえ様！　おめえ様よぉ！	Are you all right?~nDid he just die!?	SetTelopTable
+Script/scenario/p100/A00_1_00.sx#175	どうする？	What should we do?	SetTelopTable
+Script/scenario/p100/A00_1_00.sx#187	どうするって……	What do you mean,~n^What should we do?^	SetTelopTable
+Script/scenario/p100/A00_1_00.sx#199	しかたない~n村へ連れていくしかねえな	We don't have a choice.~nWe've got to get him to the village.	SetTelopTable
+Script/scenario/p100/A00_1_00.sx#364	なんだと！？ せっかく人が~n親切に声をかけてやったのに！	What did you say? We don't have to help you!~nWe were just trying to do what's right.	SetTelopTable
+Script/scenario/p100/A00_1_00.sx#376	やめとけ！	Forget him.	SetTelopTable
+Script/scenario/p100/A00_1_00.sx#388	わしらのことを落ち武者狩りか~nなにかと思うておるのよ	He thinks we're some pillagers ~nthat steal from fallen samurai.	SetTelopTable
+Script/scenario/p100/A00_1_00.sx#427	ふん！　勝手に死にさらせ！	Die, then. See if I care!	SetTelopTable
+Script/scenario/p100/A00_1_00.sx#458	ケッ！	Humph!	SetTelopTable
+Script/scenario/p100/A00_2_00a.sx#7	藤森主膳~nやはり乱世の梟雄か 	Shuzen Fujimori.~nHe's... the root of all evil.	SetTelopTable
+Script/scenario/p100/A00_2_00a.sx#32	だが……	Bastard...	SetTelopTable
+Script/scenario/p100/A00_2_00a.sx#44	ほお　お主　あの戦を生きのびたか	Oh, look at you.~nYou survived the battle.	SetTelopTable
+Script/scenario/p100/A00_2_00a.sx#69	だが 死ねなかった者のほうが~n地獄へと近づくということもある	However, I bet your soul did not. You're now~ncloser to hell than those who perished.	SetTelopTable
+Script/scenario/p100/A00_2_00a.sx#94	より多くのものを背負ってな	You carry a heavy burden...	SetTelopTable
+Script/scenario/p100/A00_2_00a.sx#334	戦は終わった~n今さら争う必要などない	The battle is over.~nThere is no need to continue fighting.	SetTelopTable
+Script/scenario/p100/A00_2_00a.sx#359	だが~n拙者もお主にとっては敵のひとり	Listen! I don't know who~nyou are, and I don’t care.	SetTelopTable
+Script/scenario/p100/A00_2_00a.sx#384	どうしてもやるというのなら~n相手をしよう	But, If you insist...~nThen, I will fight you.	SetTelopTable
+Script/scenario/p100/A00_2_00a.sx#529	む 無念…だ……！	No...	SetTelopTable
+Script/scenario/p100/A00_2_00a.sx#617	もう終わりだ	It's over...	SetTelopTable
+Script/scenario/p100/A00_2_00a.sx#642	せっかく拾った命 無駄に使うな	Don't waste your life...~nGet out of here.	SetTelopTable
+Script/scenario/p100/A00_2_00a.sx#654	いいな！	Do you understand?	SetTelopTable
+Script/scenario/p100/A00_2_00a.sx#773	斬らんのか？	You're not going to kill me?	SetTelopTable
+Script/scenario/p100/A00_2_00a.sx#785	お主 いったいなにを考えている	Are you sure? Why would you let me live?	SetTelopTable
+Script/scenario/p100/A00_2_00a.sx#797	ふん 不思議な男だな お主は……	You... you are very different aren’t you?	SetTelopTable
+Script/scenario/p100/A00_2_00a.sx#822	お主 もしや拙者と同じような……	Or perhaps, we are the same.	SetTelopTable
+Script/scenario/p100/A00_2_00a.sx#847	いや 言っても詮無きことだ	But that does not matter now.	SetTelopTable
+Script/scenario/p100/A00_2_00a.sx#872	今日のところは 退いておく	With that, than I shall leave.	SetTelopTable
+Script/scenario/p100/A00_2_00a.sx#897	縁あれば また会おう	May we meet again!	SetTelopTable
+Script/scenario/p100/A00_2_00a.sx#1152	信之助め	Shinnosuke...	SetTelopTable
+Script/scenario/p100/A00_2_00a.sx#1177	みすみす敵を逃すとは~n頼りにならん奴だ	How could he let the enemy~nget away like that?	SetTelopTable
+Script/scenario/p100/A00_2_00a.sx#1189	奴は桜井の元家臣	He's a former vassal of the Sakurai Clan.	SetTelopTable
+Script/scenario/p100/A00_2_00a.sx#1214	やはり信頼はおけんな	I knew he couldn't be trusted.	SetTelopTable
+Script/scenario/p100/A00_2_00a.sx#1226	いずれ 尻尾をつかんでやるぞ……	I'll expose him soon enough...	SetTelopTable

@@ -1,0 +1,584 @@
+AsOsei_01#0	%s様……	%s!\nIt’s nice to see you.	
+AsOsei_01#1	いや！	No!	
+AsOsei_01#2	頭など下げて\n頂かなくても結構です	Please stop!\nYou're making me uncomfortable.	
+AsOsei_01#3	争いはやめて！	Stop the fighting!	
+AsOsei_01#4	どうしてあなたたち\n侍は争わないでは\nいられないの？	Why must you samurai\nalways have to fight?	
+AsOsei_01#5	私達を暴力の渦に\n巻きこまないで！	Stop causing trouble!	
+AsOsei_01#6	もう村には\n来ないでください！	Don't ever come back here!	
+AsOsei_01#7	そんな物騒なもの\nしまってください！	That's dangerous!\nPlease put it away!	
+AsOsei_01#8	そんなものを\n振り回すのは\nやめてください！	Stop swinging that thing!	
+AsOsei_01#9	刀なんて持つから\n人を傷つけることに\nなるんだわ！	It's because you have a weapon\nthat you keep hurting people!	
+AsOsei_01#10	侍なんて\nただの人殺しじゃない！	Samurai are nothing but murderers!	
+AsOsei_01#11	な、なにをするんですか！！	What are you doing?!	
+AsOsei_01#12	いたっ……！	Ouch!	
+AsOsei_01#13	いた……い…………	It hurts...	
+AsOsei_01#14	なんの娯楽もないこの村に\nあなたは足しげく通ってくださるのね	This place is so boring.\nWhy do you even bother\ncoming around here?	
+AsOsei_01#15	とっても嬉しいけど……\n少し……ほんの少しだけ切ない	I'm happy here, but even\nI dream for bigger things.	
+AsOsei_01#16	楽しい時間は\n長くは続かない……	I can't remember the last time\nI was genuinely happy.	
+AsOsei_01#17	あなたか私……	I'll pray for us...	
+AsOsei_01#18	どちらかが、いつか\n手の届かない場所へ\n行ってしまいそうだから……	Maybe in time, one of us will\ntravel to a far off, exciting place.	
+AsOsei_01#19	いつか手の届かない場所へ\n行ってしまいそうだから……	One day, I would like to travel.	
+AsOsei_02#20	あなたがどこの国から\n天奈へ来たかは聞きません	I'm not concerned about\nwhere you came from.	
+AsOsei_02#21	事情も知ろうとは思わないわ	Or, what you have\ndone in the past.	
+AsOsei_02#22	でも、忘れないでください	What matters most...	
+AsOsei_02#23	いまは、この高種村が\nあなたの故郷だということを……	Is that you're welcomed\nin Takatane Village.	
+AsOsei_02#24	忘れないで……	Don't forget that...	
+AsOsei_02#25	他の侍たちが、みんな\nあなたみたいな人だったら\nよかったのに……	I wish the others were like you.	
+AsOsei_02#26	そうしたら、きっと\n戦なんてなくなる	I believe if they were, it would\nput a stop to all these wars.	
+AsOsei_02#27	悲しむ人たちも……	All the sadness and deaths...	
+AsOsei_02#28	そう思えて\nならないんです……	I wish it was gone.	
+AsOsei_02#29	今度、戦がはじまったら\nやっぱり、あなたも\n戦うのでしょうか……？	If there is another war,\nwill you be going as well?	
+AsOsei_02#30	戦は嫌い	I hate war.	
+AsOsei_02#31	私の大事なものを\nぜんぶ奪っていく……\n父や母、そして……	War has robbed me of everyone\nI've ever loved. My entire family...	
+AsOsei_02#32	約束してください	Please promise me.	
+AsOsei_02#33	決して犬死にはしないと	Promise me you won't die!	
+AsOsei_02#34	お願い……	Please...	
+AsOsei_03#35	実利城の桜花党も\n藤森の侍も、結局は同じ	Fujimori Clan and Ouka Clan\nare one in the same.	
+AsOsei_03#36	やっていることは\n無理やり米を奪ったりと\n農民を苦しめることばかり……	All they do is steal our rice\nand make everyone suffer.	
+AsOsei_03#37	でも、あなたは\nそんな侍とは違う	But you're different.	
+AsOsei_03#38	もっと大きな目的を\n持っているの？	What drives you?	
+AsOsei_03#39	大きな目的を\n持っているの？	What do you want out of life?	
+AsOsei_03#40	今は、宗近様が\n藤森を押さえてくださるから\nなんとかやっていけています	With Munechika in control,\nthings are better.	
+AsOsei_03#41	でも、それでも村の暮らしは\nギリギリなんです……	But, we're barely making\nenough to survive here.	
+AsOsei_03#42	あっ、ごめんなさい	Oh, never mind.	
+AsOsei_03#43	こんな話は\n退屈ですよね……	Our problems are not your concern.	
+AsOsei_03#44	退屈ですよね……	Forgive me...	
+AsOsei_03#45	侍というのは\nどれだけ血を流せば\n気がすむの……	How much blood must a\nsamurai spill to be satisfied?	
+AsOsei_03#46	陰で泣いている\n私達のことなんか\nどうでもいいの……	I find it disgusting that they have\nno respect for human life.	
+AsOsei_03#47	あ、いえ\nあなたのことでは\nないのだけれど……	I don't know about you though...	
+AsOsei_03#48	あなたのことでは\nないのだけれど……	I can only hope that you're different.	
+AsOsei_04#49	桜井と藤森の戦いは\n藤森主膳が勝って\n決着がついたはずなのに……	I thought the turmoil was over\nafter Lord Fujimori won the war.	
+AsOsei_04#50	この天奈が\n平和になる気配は\nいっこうにありません	But, I don't see any signs that\nCastle Amana will remain peaceful.	
+AsOsei_04#51	こんなことが\nいつまで続くの……	How long will it last?	
+AsOsei_04#52	いつまで続くの……	I'm worried.\nHow long will this peace last?	
+AsOsei_04#53	藤森の侍たちは\n村で取れた米をほとんど全部\n持っていってしまうのです	Lord Fujimori's vassals steal\nmost of the rice we cultivate.	
+AsOsei_04#54	もうこれ以上\nみんなを苦しめないで\nほしいのに……	I really hope they'll stop soon.	
+AsOsei_04#55	これ以上\n苦しめないでほしいのに……	Why do they keep torturing us?	
+AsOsei_05#56	村に、何の御用でしょう？	What do you want from us?	
+AsOsei_05#57	用がないなら\n早々に立ち去って\nくれませんか？	There is nothing for you here.\nIt would be best for everyone if\nyou just turn around and leave.	
+AsOsei_05#58	子供たちが怖がると\nいけませんから……	Come on. You're going\nto scare the children.	
+AsOsei_05#59	怖がるといけませんから……	Please, leave us alone!	
+AsOsei_05#60	戦なんて、侍なんて\n大っ嫌い	I hate wars and the samurai\nwho fight them.	
+AsOsei_05#61	殺しあうことしか\nできないなんて……	All they think about is death.	
+AsOsei_06#62	高種村では、毎年、秋になったら\nそんなに盛大ではないけれど\nお祭りがあるんです	Every fall, Takatane village\nhas a small festival.	
+AsOsei_06#63	みんな楽しみにしているのですが\nでも今年はお祭りは\nできそうもありません……	The entire village looks forward to it\nall year. But this year, I don't think\nit's going to happen.	
+AsOsei_06#64	戦も近いという話ですし\n年貢の取り立てもきびしくて\n祭りどころではありませんから……	War is upon us and land taxes\nare high. We can't afford to\nhave a festival this year.	
+AsOsei_06#65	ただ生きるのに必死な時代\nそれが今なのですね……	We'll be lucky to survive the fall...	
+AsOsei_06#66	だからこそ、祭りをやるべきだ\n今は、浮かれている時ではない\n戦が終われば、祭りもできる	That's exactly why you need the festival.\nThis isn't the time to be festive.\nEnjoy your festival after the war is over.	
+AsOsei_06#67	だからこそ、祭りをやるべきだ	That's exactly why you need a festival.	
+AsOsei_06#68	そ、そうですよね！	You're right!	
+AsOsei_06#69	私もそう思っていました	That's what I was thinking too!	
+AsOsei_06#70	今は、浮かれている時ではない	That's right, there's no time to be festive.	
+AsOsei_06#71	あなたの言いたいこと\nよく分かります	I guess you're right.	
+AsOsei_06#72	今は、生きていられるだけで\n感謝しなければいけない時勢\nなのかもしれません	We should be thankful that we're still\nalive. That's really all we can ask for.	
+AsOsei_06#73	でも、年に一度くらいは\n楽しいことがあっても\nいいかなって思うんです	I'm going to miss our\nhappy festival though.	
+AsOsei_06#74	戦が終われば、祭りもできる	Enjoy your festival after the war is over.	
+AsOsei_06#75	それは、よく分かります	That's probably the wisest idea.	
+AsOsei_06#76	宗近様も同じことを\n言っておられました	Munechika was saying the same thing.	
+AsOsei_06#77	今は苦しくとも\nその先には必ず安息がある\nだから今は耐えるのだ……と	There is always a light at the end\nof the tunnel. That's why we must\nremain strong...	
+AsOsei_06#78	ただ……こういう時だからこそ\n息をつく時間が必要だとも\n思うのです	Although, I don't think a little fun\nand relaxation would be so wrong.	
+AsOsei_06#79	将来に希望が持てず\n暗い気持ちで暮らしていくのは\nつらいですから……	It's hard to live your life every day\nwith nothing to look forward to...	
+AsOsei_06#80	苦しくて不安だらけだけど\nだからこそ、村の平穏と\n来年の豊作を祈るべきですよね	With life being so hard now,\nI guess all we can do is pray\nfor peace and bountiful crops.	
+AsOsei_06#81	それが人々の絆となる\n祭りだと酒が飲めるからな\n祈っても無意味だけどな	Praying brings people together.\nBut, at a festival we can drink.\nPraying won't change anything.	
+AsOsei_06#82	それが人々の絆となる	That's what brings people together.	
+AsOsei_06#83	そこまで考えてくれて\nいたのですね	Said like a true leader.	
+AsOsei_06#84	……ありがとう	Thank you for your wisdom.	
+AsOsei_06#85	祭りだと酒が飲めるからな	During a festival you can drink.	
+AsOsei_06#86	ふふふっ	Heh, heh, heh...	
+AsOsei_06#87	なんだ\nそれが目当てだったんですか？	Is that why you want a festival?	
+AsOsei_06#88	でも、やっぱり\n息抜きは必要ですよね	You're right though.\nWe could all use a drink or two.	
+AsOsei_06#89	祈っても無意味だけどな	Praying won't change anything.	
+AsOsei_06#90	こんな時ですから\nみんな何かに\nすがりたいのです	Maybe you don’t think so,\nbut I need some hope to cling on to.	
+AsOsei_06#91	よりどころを求めるのは\n必ずしも悪いとは\n思えないのですが……	I don’t think that is\nnecessarily a bad thing.	
+AsOsei_06#92	あなたは\n不思議な人ですね	There's something really\nintriguing about you.	
+AsOsei_06#93	いつのまにか、みんなにとって\nかけがえのない人になって……	You came out of nowhere, and now\nyou're such an important part of our\nvillage.	
+AsOsei_06#94	もちろん\n私にとっても……	Not just for everyone,\nbut especially for me.	
+AsOsei_06#95	俺もだ\nそうか	I feel the same way.\nReally?	
+AsOsei_06#96	俺もだ	I was thinking the same.	
+AsOsei_06#97	あ、あの……\nありがとう……	That's nice to hear.	
+AsOsei_06#98	ふふ、お祭り\n楽しみですね	Heh, heh. I'm looking\nforward to the festival.	
+AsOsei_06#99	母の形見の着物が\n一着だけ残してあるんです	I have been searching for a\ngood reason to wear my\nmother's antique kimono.	
+AsOsei_06#100	それを着て\nあなたと行きたい	It would be nice if\nyou could take me.	
+AsOsei_06#101	みんなの笑顔があふれる\n村祭りへ……	Oh, what a wonderful thought.	
+AsOsei_06#102	貧しい村ですから\n年に一度のお祭りを、みんな\n何よりも楽しみにしてるんです	This village is poor. Our festival\nis the only thing exciting that ever\nhappens here.	
+AsOsei_06#103	あなたにも一度\n見てもらいたいなあ……	I'd love for you to come\nand experience it with us.	
+AsOsei_06#104	あなたと村祭りへ……	I can't wait 'til we go to the festival!	
+AsOsei_06#105	見てもらいたいなあ……	You should really go to the festival.	
+AsOsei_06#106	やっぱり息抜きは\n必要ですよね	I deserve a little fun.	
+AsOsei_06#107	よりどころを求めるのは\n悪いとは思えないのですが……	I'm praying for peace and prosperity.	
+AsOsei_06#108	楽しいことがあっても\nいいかなって思うんです	I think we could use\nsomething to cheer us up.	
+AsOsei_06#109	希望が持てず\n暮らしていくのは\nつらいですから……	Life is so hard when you\nhave nothing to hope for.	
+AsOsei_07#110	そのうちに\n藤森と織田の間で戦になると\n宗近様がおっしゃっていました	Munechika said that eventually,\na war would break out between\nLord Fujimori and Nobunaga.	
+AsOsei_07#111	もしも戦になったら\nやはりあなたも戦いに\n赴くのですか…？	If there is a war,\nwill you fight too?	
+AsOsei_07#112	もちろんだ\n戦いたくはない\n理由がなければ戦わない	Of course.\nI don't want to fight.\nIf there were no reason to fight, I wouldn't.	
+AsOsei_07#113	できれば、あなたには\n戦ってほしくないのですが……	I wish you didn't have to go.	
+AsOsei_07#114	たぶん、私が言っても\n駄目でしょうね……	I know I could never\nconvince you to stay...	
+AsOsei_07#115	戦いたくはない	I don't want to fight.	
+AsOsei_07#116	あなたがそう言うと\nなんだか、ほっとします	I am so relieved to hear that.	
+AsOsei_07#117	戦いたくないのは\n侍だって一緒ですよね……	I know, deep down, that no\nman really wants to fight.	
+AsOsei_07#118	理由がなければ戦わない	If there were no reason to fight, I wouldn't.	
+AsOsei_07#119	理由……	Reasons? What reasons?	
+AsOsei_07#120	次の戦であなたが戦う理由は\nいったいなんなのですか？	Why exactly do you want to fight?	
+AsOsei_07#121	それは秘密だ\n死なせたくない者を守るため\n名を上げるため	I can't tell you.\nTo protect someone from dying.\nTo make a name for myself.	
+AsOsei_07#122	それは秘密だ	I can't tell you.	
+AsOsei_07#123	ふふっ、そうですか	I understand.	
+AsOsei_07#124	では、私も聞きません	I won't ask again.	
+AsOsei_07#125	……ちょっと気になりますけど	Although, I am quite curious.	
+AsOsei_07#126	あなたのことですし\nおかしな理由ではないと\n思いますから	But, I trust that it is noble reason.	
+AsOsei_07#127	死なせたくない者を守るため	To protect someone I don't want to see die.	
+AsOsei_07#128	……大勢いる侍の中で\nなぜかあなたのことが\nずっと気がかりでした	Out of all the samurai I've met,\nyou were the one that lingered\nin my mind.	
+AsOsei_07#129	あなたは、藤森家の侍とも\n実利城の桜花党とも違っていた	You're different than Lord\nFujimori's warriors and Ouka Clan.	
+AsOsei_07#130	その理由が\nやっとわかったような\n気がします……	I think I finally figured it out.	
+AsOsei_07#131	あなたは、いつも\n他者のために戦うのですね	You fight for others.	
+AsOsei_07#132	私利私欲ではなく……	Not just for your own benefit.	
+AsOsei_07#133	……お願い\n私と約束してください	Please, promise me something...	
+AsOsei_07#134	決して、犬死にはしないと……	Do not die in vain.	
+AsOsei_07#135	名を上げるため	To make a name for myself.	
+AsOsei_07#136	人を殺して上げた名に\nどんな意味があると？	Why would anyone\nwant to kill for fame?	
+AsOsei_07#137	あなたは\nそんな、くだらない売名行為に\n興味はないと思っていたけど……	That is such a disgusting\nway to live ones life.	
+AsOsei_07#138	私が言っても\n駄目でしょうね……	I wish that I could\nconvince you to stay...	
+AsOsei_07#139	戦いたくないのは\n一緒ですよね……	I'm so happy that you\ndon't want to fight.	
+AsOsei_07#140	おかしな理由ではないと\n思いますから	Hmm, I'm so curious...	
+AsOsei_07#141	犬死にはしないと……	I will pray for your safety.	
+AsOsei_07#142	あなたは売名行為に\n興味はないと\n思っていたけど……	I think I'm going to be sick.	
+AsOsei_07#143	あら……\nいらっしゃい	Oh... Welcome.	
+AsOsei_07#144	今日は、どうしたんです？	Did you need something?	
+AsOsei_07#145	幸太に剣の稽古をつけに\nおまえと話をしにきた	I'm here to teach Kota sword fighting.\nI'm here to talk to you.	
+AsOsei_07#146	幸太に剣の稽古をつけに	I'm here to teach Kota sword fighting.	
+AsOsei_07#147	また、そんなことを言って！	No way!	
+AsOsei_07#148	あの子は侍なんかに\nしませんよ	He's not going to be a samurai.	
+AsOsei_07#149	絶対に！	Not in a million years!	
+AsOsei_07#150	おまえと話をしにきた	I'm here to talk to you.	
+AsOsei_07#151	それで、どんな話を\n聞かせてくれるの？	What do you want to talk about?	
+AsOsei_07#152	天奈の話でも……\n天気の話でも……\n色の話でも……	About Amana...\nAbout the weather...\nAbout getting naked...	
+AsOsei_07#153	天奈の話でも……	About Amana...	
+AsOsei_07#154	そういえばあなたは\n他の国から来たんですよね？	I can tell that you are\nfrom a far away land.	
+AsOsei_07#155	天奈のことなら\nなんでも私に聞いてください	Ask me anything you want.	
+AsOsei_07#156	天気の話でも……	About the weather...	
+AsOsei_07#157	天気かあ……	The weather, huh?	
+AsOsei_07#158	今年は、少し雨が\n少ないですね	Well, we haven't had\nmuch rain this year.	
+AsOsei_07#159	このままだと\n作物に影響が出るかも\nしれませんね……	If it continues this way,\nour crops might not make it.	
+AsOsei_07#160	色の話でも……	Something dirty...	
+AsOsei_07#161	なっ……！	What?!	
+AsOsei_07#162	もう、なんて人なの！	What's wrong with you?	
+AsOsei_07#163	そういう話がしたいなら\nよそでしてください！	If that's what you're looking for,\nthen go look somewhere else!	
+AsOsei_07#164	私は、絶対にお断りです！	I refuse to talk anymore about it.	
+AsOsei_07#165	何を聞きたいですか？	What would you like to ask me?	
+AsOsei_07#166	桜井家について聞こう\n好いている男はいるか？\n農作物の具合はどうだ？	I'd like to ask about Sakurai Clan.\nDo you have a man?\nHow are the crops?	
+AsOsei_07#167	桜井家について聞こう	I'd like to ask about House Sakurai.	
+AsOsei_07#168	桜井家、ですか……	Sakurai Clan?	
+AsOsei_07#169	かつて、あの藤森主膳をも従え\n祇州最大の勢力を誇ってました	They were the most powerful\nfamily in Amana. Even Lord\nFujimori bowed before them.	
+AsOsei_07#170	ですが、配下の中で\n最も信頼していた\n主膳の謀反にあい……	However, Sakurai Clan's trust in Lord\nFujimori turned out to be their downfall.	
+AsOsei_07#171	わずか一夜で\n滅び去ってしまった	Sakurai Clan was quickly\noverthrown one day.	
+AsOsei_07#172	たとえどんなに力を持っていても\n滅びる時は、あっけないものですね	It just goes to show that no\nmatter how powerful you are,\nit can all be over in an instant.	
+AsOsei_07#173	好いている男はいるか？	Is there someone you like?	
+AsOsei_07#174	な、なんですかそれ！	What? A man?	
+AsOsei_07#175	天奈の話と、全然\n関係ないじゃないですか！	What does that have\nto do with Amana?	
+AsOsei_07#176	農作物の具合はどうだ？	How's the crop?	
+AsOsei_07#177	んー……	Not well...	
+AsOsei_07#178	今年は、少し雨が\n少ないような気がしますね	We haven't had much\nrain this year.	
+AsOsei_07#179	このままだと収穫に\n影響が出るかもしれません	If it continues this way,\nour crops might not make it.	
+AsOsei_07#180	わかった！	Never mind.	
+AsOsei_07#181	あなた、私のこと\nからかってるんでしょう！？	You're making fun of me,\naren't you?!	
+AsOsei_07#182	その通り！\n怒った顔も可愛いな	That's right!\nYou're sexy when you are angry.	
+AsOsei_07#183	知らない！	Go away!	
+AsOsei_07#184	怒った顔も可愛いな	You're cute even when you get angry.	
+AsOsei_07#185	な、なにを……？	What?	
+AsOsei_07#186	おかしなこと言うから\n怒れなくなっちゃったじゃない	Great! Now, I can't get mad at\nyou. You'll just like me more!	
+AsOsei_07#187	ほんとに、おかしな人	You're strange.	
+AsOsei_07#188	ふふっ……	Heh, heh...	
+AsOsei_07#189	作物に影響が\n出るかもしれませんね……	I hope we get more rain soon.	
+AsOsei_07#190	絶対にお断りです！	Go be perverted somewhere else.	
+AsOsei_07#191	滅びる時は\nあっけないものですね	It doesn't matter how\npowerful you are.	
+AsOsei_07#192	収穫に影響が\n出るかもしれません	I hope we get more rain soon.	
+AsOsei_07#193	私、この村の風景が好き	I enjoy this village's landscape.	
+AsOsei_07#194	みんなが力を合わせて\n頑張っている、高種の風景……	Here in Takatane, we all work\ntogether like a big family.	
+AsOsei_07#195	それを分かってもらえない人も\n中にはいるみたいですけど……	A village, such as ours,\nisn't for everyone.	
+AsOsei_07#196	こういう風景にこそ\n国の本当の姿が\nあるのかなって思います	But, I think that you truly get\na feeling for the country's\nessence in a place like this.	
+AsOsei_07#197	俺も、そう思う\nそうかなあ……\n御幹町の風景の方が好きだな	I think so too.\nHm, I don't know...\nI prefer Omiki town.	
+AsOsei_07#198	俺も、そう思う	I think so too.	
+AsOsei_07#199	でしょう？	I'm correct, aren't I?	
+AsOsei_07#200	国中がこういう風景になれば\nいいのになって思うんです	I wish everywhere could be\nas special as Takatane.	
+AsOsei_07#201	少なくとも\n戦場の殺伐とした風景より\nよほどいいと思いますよ	Well, at least I know it's much\nbetter than the savage landscape\nof a battlefield.	
+AsOsei_07#202	あなたなら\n分かってくれるかなって\n思ったんですが……	I would hope that you,\nof all people, would agree\nwith me on that.	
+AsOsei_07#203	違ったみたいですね	Maybe I'm wrong though.	
+AsOsei_07#204	御幹町の風景の方が好きだな	I prefer the landscape of Omiki town.	
+AsOsei_07#205	たしかに、御幹町みたいな\n華やかさとは無縁の場所ですね	You are entitled to your own opinion.\nTakatane is nothing like Omiki.	
+AsOsei_07#206	でも、こういう風景も\n守っていかないと\nいけないと思うんです	But, I know villages like Takatane\nare worth protecting.	
+AsOsei_07#207	あなたには\n分かってもらいたい……	I hope that you would\nagree with me.	
+AsOsei_07#208	でも、あなたにとっては\n退屈だったり刺激がなかったり\nしませんか？	You don't think it's too boring here, do you?	
+AsOsei_07#209	この村の風景は好きだぞ\nたしかに、刺激はないな	I like the landscape of this village.\nYes, it is boring here.	
+AsOsei_07#210	この村の風景は好きだぞ	I like the landscape of this village.	
+AsOsei_07#211	本当ですか？	Really?	
+AsOsei_07#212	そう言ってもらえると\n私も嬉しいです	I'm happy to hear that.	
+AsOsei_07#213	たしかに、刺激はないな	It is uninspiring though.	
+AsOsei_07#214	ふふ、刺激は\nたしかにないですね	Heh, heh. Maybe you're right.	
+AsOsei_07#215	でも、のどかに暮らしていければ\n一番幸せではないですか？	But, aren't we happiest when\nwe can live our lives in peace?	
+AsOsei_07#216	最近では、この村にも\n戦乱の波が押しよせて\nきますが……	Right now, even this village is in\ndanger of being dragged into war.	
+AsOsei_07#217	この光景がずっと続いたら\nいいなって思います	I can only hope that our\nvillage remains unchanged.	
+AsOsei_07#218	でも、この村の風景のどこを\n好きになってくれたのですか？	What exactly do like about it?	
+AsOsei_07#219	この風景に、命の息吹を感じる\n働く女の、躍動する尻がいい\nのどかな田園風景かな	I feel more alive here.\nThe firm butts of working women.\nThe peaceful pastoral landscape.	
+AsOsei_07#220	この風景に、命の息吹を感じる	I feel a sliver of life in this landscape.	
+AsOsei_07#221	……本当に不思議な人	You're an intriguing person.	
+AsOsei_07#222	お侍さんの言葉とは思えません	I can't believe a samurai\njust said that.	
+AsOsei_07#223	本当にそう思うなら\nお侍さんなんかやめて\nここで暮らしたらどうですか？	If you really feel that way,\nwhy don't you quit fighting\nand just live here?	
+AsOsei_07#224	きっと気に入ると思いますよ	I'm sure you would love it.	
+AsOsei_07#225	働く女の、躍動する尻がいい	I like the moving butts of working women.	
+AsOsei_07#226	そ、そんな目で\n見てたんですか！！	Oh, my!\nIs that how you think?!	
+AsOsei_07#227	なんて不浄な……！	How rude!	
+AsOsei_07#228	もう、あっちへ行ってください！	I don't want anything to\ndo with you! Go away!	
+AsOsei_07#229	のどかな田園風景かな	I like the peaceful pastoral landscape.	
+AsOsei_07#230	あ、私と同じですね	Same here.	
+AsOsei_07#231	私も、以前は\n慌ただしい場所にいたから\nわかります	I once lived in a busy town,\nso I appreciate the beauty here.	
+AsOsei_07#232	静かな田園を、そっと風が\n吹いていくのを見るだけで\n心が癒されますよね	Just watching a gentle breeze\nblow across the quiet countryside\ngives me inner peace.	
+AsOsei_07#233	あっちへ行ってください！	I said, go away!	
+AsOsei_07#234	見るだけで\n心が癒されますよね	Don't you feel peaceful here?	
+AsOsei_08#235	私はこれまで\nたくさんのお侍さんを\n見てきました	I've seen many samurai in my life.	
+AsOsei_08#236	みんな、血走った目で\n理想だとか大義だとかを\n追い求めていたわ	They go on about their ideals\nand causes, but I know it's not\nhonor they seek.	
+AsOsei_08#237	私には、わからない	I just don't understand it.	
+AsOsei_08#238	どうしてあなた方が\n戦うのかが……	What is so great about fighting?	
+AsOsei_08#239	戦う理由があるからだ\n巻きこまれ、仕方なく戦っている\n別に、理由などない	There are reasons to fight.\nWe don't have a choice.\nWe fight for the sake of fighting.	
+AsOsei_08#240	戦う理由があるからだ	Because there is a reason to fight.	
+AsOsei_08#241	戦う理由……	Reasons to fight, huh?	
+AsOsei_08#242	そんなものが\nあるのですか？	I think that is just more\nsamurai nonsense.	
+AsOsei_08#243	巻きこまれ、仕方なく戦っている	We don't have a choice.	
+AsOsei_08#244	無理に戦う必要\nないと思いますけど	You are not obligated to fight.	
+AsOsei_08#245	刀なんか持ってるから\n戦いに巻きこまれるんです	Just because you carry a sword,\ndoesn't mean you are required\nto use it.	
+AsOsei_08#246	なら、刀を捨てればいい	Why don't you just get rid of it?	
+AsOsei_08#247	まあ、あなたには\n理解できないかも\n知れませんが……	Never mind, you probably can't\ngrasp the idea anyway.	
+AsOsei_08#248	別に、理由などない	We fight for the sake of fighting.	
+AsOsei_08#249	理由もないのに\n戦うんですか	Wow, that's really deep.	
+AsOsei_08#250	ひどいですね	I feel sorry for you.	
+AsOsei_08#251	やっぱり、私には\nあなた方の考えることは\n理解できません……	I don't think I will ever\nunderstand the way of\nthe samurai.	
+AsOsei_08#252	過去のためだ\n現在のためだ\n未来のためだ	For the past.\nFor the present.\nFor the future.	
+AsOsei_08#253	過去のためだ	For the past.	
+AsOsei_08#254	つまり、仇討ちとか\nそういうことですよね	In other words, you mean\nfor revenge, right?	
+AsOsei_08#255	私には、くだらないことだと\n思えるのですけど……	I personally think that's ridiculous...	
+AsOsei_08#256	現在のためだ	For the present.	
+AsOsei_08#257	つまり、生きるため\nということですよね	In other words, you\nmean to live, right?	
+AsOsei_08#258	食べるだけなら\n他に方法はあるのでは\nないですか？	I'm sure there are other ways to\nmake a living without killing, no?	
+AsOsei_08#259	未来のためだ	For the future.	
+AsOsei_08#260	未来のため……	For the future?	
+AsOsei_08#261	あなたは、未来のために\n戦っているのですか	How do you fight for the future?	
+AsOsei_08#262	不思議なことを\n言うのですね	That's an intriguing thing to say.	
+AsOsei_08#263	今までに、そんなことを\n言った人はいなかった	I've never heard a samurai\nsay such a thing.	
+AsOsei_08#264	理解できないかも\n知れませんが……	I don't think you'll ever understand.	
+AsOsei_08#265	あなた方の考えることは\n理解できません……	I'll never understand your ways.	
+AsOsei_08#266	くだらないことだと\n思えるのですけど……	Ridiculous...	
+AsOsei_08#267	他に方法はあるのでは\nないですか？	There are other ways to live.	
+AsOsei_08#268	戦の炎は、いまも燃え広がり\n多くの人が苦しんでいます……	The flames of war are spreading\ndestruction across the land.	
+AsOsei_08#269	この村にも、遠くから\n逃げてくる人たちがいる	There are so many people\nseeking refuge in our village.	
+AsOsei_08#270	みんな戦の被害者だわ……	War victims aren't just the bodies\nleft on the battlefield, but also\nthe people caught in the middle.	
+AsOsei_08#271	あなたがた侍は\nいつになったら\n戦いをやめるの？	How many more people must die?	
+AsOsei_08#272	何人斬れば\n気がすむのですか？	How much longer until\nyou stop this war?	
+AsOsei_08#273	平和がおとずれるまでだ\n逆らう者がいなくなるまでだ\n天下人になるまでだ	Until there is peace.\nUntil everyone surrenders.\nUntil I become the ruler.	
+AsOsei_08#274	平和がおとずれるまでだ	Until there is peace.	
+AsOsei_08#275	でも、戦いは\n憎しみを生みます	But, war brings hatred.	
+AsOsei_08#276	そして、憎しみは\nさらに新しい憎しみを\n生んでいく……	And, hatred brings new hate...	
+AsOsei_08#277	そうやって戦いあっていては\nいつまでたっても\n平和な時代なんてこない……	If you continue fighting,\npeace will never come...	
+AsOsei_08#278	逆らう者がいなくなるまでだ	Until everyone surrenders.	
+AsOsei_08#279	あなたは、意見が異なる人を\nすべて斬るというのですか	You can't just go around killing\neveryone that has a different\nopinion than you.	
+AsOsei_08#280	あなたも、他の侍と同じ……	You're just like all the\nother samurai...	
+AsOsei_08#281	いいえ、それ以上だわ	Maybe even worse.	
+AsOsei_08#282	天下人になるまでだ	Until I become the ruler.	
+AsOsei_08#283	誰かが天下を統一すれば\nたしかに戦はなくなるでしょう	Wars usually end when\nthere is a new ruler.	
+AsOsei_08#284	でも、それまでに流れる血は\nどれほどの量になるでしょう	How much blood will spill on\nour soil before that happens?	
+AsOsei_08#285	それを考えると……	When I think about it...	
+AsOsei_08#286	私は、あなたの意見には\n同意できません	I don't like that idea.	
+AsOsei_08#287	そうは思いませんか？	Don't you understand?	
+AsOsei_08#288	天下が統一されれば平和になる\n敵がいなくなれば平和になる	Peace will come once the country is united.\nPeace will come when all enemies are gone.	
+AsOsei_08#289	天下が統一されれば平和になる	Peace will come once the country is united.	
+AsOsei_08#290	天下統一……	Unification of the country...	
+AsOsei_08#291	では、それまでは\nこの戦が続くのですね……	How long will that take?	
+AsOsei_08#292	統一まで、大勢の人が苦しみ\nたくさんの血が流され\n人の命が失われていく……	Until then, how many more\nlives must be lost?	
+AsOsei_08#293	敵がいなくなれば平和になる	Peace will come when all enemies are gone.	
+AsOsei_08#294	敵がいなくなるまで\n何人の敵を斬るつもりですか？	How can you live with\nyourself with all that blood\non your hands?	
+AsOsei_08#295	戦いが終わるまで\n苦しみ続ける人のことは\n何とも思わないんですか……	Don't you ever think about\nthose who suffer while the\nfighting continues?	
+AsOsei_08#296	ああ、誰でもいい\n早くこの苦しみを\n終わらせてほしい……	I want this suffering to\nend as soon as possible.	
+AsOsei_08#297	それまで、ひとりでも多く救おう\n俺が天下を統一してみせる\n結局、他人頼みなのか？	I'll save as many lives as I can.\nI'll unify the country.\nYou depend too much on others.	
+AsOsei_08#298	それまで、ひとりでも多く救おう	Until then, I'll save as many lives as possible.	
+AsOsei_08#299	本気、なのですか……？	Are you serious?	
+AsOsei_08#300	たとえ口先だけだとしても\nそんなことをいうお侍には\nはじめて会いました……	That's a first. You're probably\njust telling me what I want to\nhear though.	
+AsOsei_08#301	もし……もしも\nその気持ちが本当だとしたら\nお願いします	If you really mean what you\njust said, then I'll pray for you.	
+AsOsei_08#302	ひとりでもいい	Even if it ends up being\njust one person.	
+AsOsei_08#303	苦しんでいる人を\n助けてあげてください……	Please save them.	
+AsOsei_08#304	俺が天下を統一してみせる	I'll unify the country.	
+AsOsei_08#305	あなたが天下を\n統一する……と？	You? You will unify the country?	
+AsOsei_08#306	でも……天下統一までに\nいったいどれほどの年月が\n必要なのでしょう	How long is that\nsupposed to take?	
+AsOsei_08#307	そして、それまで\n農民たちの苦しみは\n続くのでしょうか……	And does that mean the people\nwill continue to suffer until\nthat day comes?	
+AsOsei_08#308	結局、他人頼みなのか？	So you're just going to depend on others?	
+AsOsei_08#309	だって……\n私には、何の力もない	But, there is nothing I can do.	
+AsOsei_08#310	まして、天下統一だなんて……	I can't unify a country.	
+AsOsei_08#311	祈る以外に何が\nできるというのですか……	All I can do is pray...	
+AsOsei_08#312	あなたの意見には\n同意できません	I will never agree with you.	
+AsOsei_08#313	苦しみ続ける人のことは\n何とも思わないんですか……	Remember, people are suffering.	
+AsOsei_08#314	農民たちの苦しみは\n続くのでしょうか……	How much longer should we\ncontinue to suffer?	
+AsOsei_08#315	何ができると\nいうのですか……	I wish I could do something.	
+AsOsei_08#316	この村には\n腰に刀を差した侍を\n怖がる子もいます	The sight of a sword in this\nvillage is frightening to many\nof the children here.	
+AsOsei_08#317	目立つ武器を持って\n村の中をうろうろするのは\nなるべく、やめてください	Please do your best to keep\nsuch a scary weapon out of\ntheir sight.	
+AsOsei_08#318	気をつけよう\n腰に大根でも差せと言うのか！\nこれは侍の命だ	I'll be careful.\nWhat should I carry, a radish?!\nA samurai's sword is his life.	
+AsOsei_08#319	気をつけよう	I'll be careful.	
+AsOsei_08#320	腰に大根でも差せと言うのか！	You're saying I should carry a radish?!	
+AsOsei_08#321	いっそ、そうしてくれた方が\nありがたいです	Not a bad idea.	
+AsOsei_08#322	滑稽な姿を見たら\n子供たちも笑ってくれるでしょうから	I think the children would\nget a nice laugh from that.	
+AsOsei_08#323	これは侍の命だ	A samurai's life depends on this.	
+AsOsei_08#324	命じゃなくて\n見栄でしょう	Hm...	
+AsOsei_08#325	でも、くだらない見栄は\n命を落とすきっかけに\nなると思います	I don't carry a sword,\nand I have a life.	
+AsOsei_08#326	刀なんか持ってるから\n使いたくなる……	Carrying a sword just makes\nyou want to use it.	
+AsOsei_08#327	違いますか？	Am I wrong?	
+AsOsei_08#328	この村には、侍に親を\n斬られた子供もいます	There are children here whose\nparents were killed by samurai.	
+AsOsei_08#329	だから、余計な刺激は\n与えたくなくて	So, please don't upset them.	
+AsOsei_08#330	…………\nそんな奴、俺が斬ってやる！\n武士に逆らったからだろ？	Oh...\nI'll kill those samurai!\nThey probably deserved it.	
+AsOsei_08#331	何も言えませんよね	Oh?	
+AsOsei_08#332	あなたがた、お侍が\n原因なのですから	You probably had something\nto do with it.	
+AsOsei_08#333	そんな奴、俺が斬ってやる！	I'll kill those samurai!	
+AsOsei_08#334	私の話、聞いて\nなかったのですか！？	Weren't you listening\nto anything I said?!	
+AsOsei_08#335	そんなことをして\n子供が喜ぶとでも！？	You think that'll make\nthe children happy?!	
+AsOsei_08#336	……お気持ちは\n受け取っておきます	I thank you for your concern.	
+AsOsei_08#337	ですから、もう……	But...	
+AsOsei_08#338	これ以上\n傷口を広げるような\nことをしないで……	Please don't make matters any\nworse than they are now.	
+AsOsei_08#339	武士に逆らったからだろ？	That's because they were rebellious, no?	
+AsOsei_08#340	そんな言い方って……！	How dare you!	
+AsOsei_08#341	最低な人ですね……！	You have no right!	
+AsOsei_08#342	やっぱりあなたも\n他の侍と一緒なのね……	You're just like all the other\nheartless samurai I've met.	
+AsOsei_08#343	弱い者が泣く世の中が\nいつまで続くのでしょう……	How many more tears\nmust be shed?	
+AsOsei_08#344	いつか必ず、世は変わる\n俺が、時代を変えてやる\n当分、続くだろうな	The world will change one day.\nI'll change the world.\nLots more.	
+AsOsei_08#345	いつか必ず、世は変わる	The world will change one day.	
+AsOsei_08#346	だと、いいのですけど	I sure hope so.	
+AsOsei_08#347	これ以上、皆が泣く姿を\n私は見たくありません……	I don't want to see\nany more sadness.	
+AsOsei_08#348	俺が、時代を変えてやる	I'll change the world.	
+AsOsei_08#349	……あなたが？	You?	
+AsOsei_08#350	……ふふっ\nじゃあ期待しないで\n待っていますよ	Hahaha! Well then, you had\nbetter get going then.	
+AsOsei_08#351	当分、続くだろうな	Lots more.	
+AsOsei_08#352	まるで、他人事ですね	That's what I figured...\nIt's not your problem, right?	
+AsOsei_08#353	あなただって侍なのに	Well, it is!	
+AsOsei_08#354	そんなことだから\n世の中から戦が\nなくならないんですよ！	Your wars are the reason\nfor so much heartache.	
+AsOsei_08#355	滑稽な姿を\n笑ってくれるでしょうから	Come across any giggling children?	
+AsOsei_08#356	これ以上\n傷口を広げないで……	Please don't make matters\nany worse than they are now.	
+AsOsei_08#357	他の侍と一緒なのね……	You're just like all the other\nheartless samurai I've met.	
+AsOsei_08#358	これ以上\n皆が泣く姿を\n見たくありません……	I don't want to see any\nmore sadness.	
+AsOsei_08#359	期待しないで\n待っていますよ	Change the world yet?	
+AsOsei_08#360	そんなことだから\n戦が無くならないんですよ！	Your wars are the reason for\nso much heartache.	
+AsOsei_09#361	おせいの「おにぎり」を手に入れた	Osei's [Rice Ball] obtained.	
+AsOsei_09#362	この世から、侍なんて\nいなくなってしまえばいい……	I wish all the samurai would\ndisappear from this world...	
+AsOsei_09#363	戦をする人がいなくなれば\n悲劇もおこらなくなるわ	That would stop the fighting.	
+AsOsei_09#364	侍なんかいなければ\n平和で、いい世の中に\nなるのに……	If there weren't any samurai, the\nworld would be a better place...	
+AsOsei_09#365	それは困る\nその通りだな\n国を守る者は必要だ	I can't allow that to happen.\nYou're absolutely right.\nPeople need protection.	
+AsOsei_09#366	それは困る	I can't allow that to happen.	
+AsOsei_09#367	どうしてですか？	Why not?	
+AsOsei_09#368	刀を捨てて、クワを持てば\nいいじゃないですか	You can throw away your sword\nand pick up a hoe instead.	
+AsOsei_09#369	土を耕す人が増えれば\nそれだけ国も豊かになる	The more people that cultivate\nthe land, the richer the country\nwill become.	
+AsOsei_09#370	戦ばかりの世の中より\nよほど健全だと私は思います	I think that's much healthier than\na world with never-ending wars.	
+AsOsei_09#371	あなたも侍なのに\n侍なんか、いない方が\nいいと言うのですか？	You're a samurai, and yet\nyou think the samurai\nshould disappear?	
+AsOsei_09#372	国を守る者は必要だ	People need protection.	
+AsOsei_09#373	攻める者がいなくなれば\n守る者だって必要なくなるでしょう	If there were no samurai,\nwho would people need\nprotection from?	
+AsOsei_09#374	結局あなたは、侍という\n地位にすがっていたいだけ\nではないのですか？	Be honest, it's all just about\nthe glory, isn't it?	
+AsOsei_09#375	本当にそう思うのなら\nどうして刀を捨てて\n農民にならないのです？	If you really think so, why don't\nyou get rid of your weapon and\nbecome a farmer?	
+AsOsei_09#376	侍をやめることはできぬ\nそれとこれとは話が別だ\n今の世では、侍は必要悪なのだ	I can't just stop being a samurai.\nWe're talking about different things.\nSamurai are a necessary evil.	
+AsOsei_09#377	侍をやめることはできぬ	I can't quit being a samurai.	
+AsOsei_09#378	侍は、死ぬまで\n侍でいないといけないなんて\n誰が決めたのですか？	Who decided that a samurai must\nstay a samurai until he dies?	
+AsOsei_09#379	決断する勇気さえあれば\n刀を捨てるくらい\n簡単だと思いますよ	If you have courage, throwing\naway that weapon would be easy.	
+AsOsei_09#380	それとこれとは話が別だ	We're talking about two different things.	
+AsOsei_09#381	……やっぱり\nあなたも、他の侍と同じ	I guess you're just like the\nother samurai.	
+AsOsei_09#382	自分のことしか\n考えていない	You only think of yourself.	
+AsOsei_09#383	この村……いえ、この国には\nあなたみたいな人のせいで\n大勢の人が苦しんでるのに……	This village... no, this country\nsuffers greatly because\nof people like you...	
+AsOsei_09#384	今の世では、侍は必要悪なのだ	In this world, samurai are the necessary evil.	
+AsOsei_09#385	必要悪……？	Necessary evil?	
+AsOsei_09#386	戦ばかりの世の中では\n戦う力を持つものが必要だ\nというのですね	So you're saying that in a\nwar-torn world, we need\npeople who can fight?	
+AsOsei_09#387	……そうかもしれません	Perhaps you're right.	
+AsOsei_09#388	私だって\n現実は見えています	I do live in reality too.	
+AsOsei_09#389	それでも私は\n侍なんかいない\n世の中で暮らしたい	I want to live in a\nworld without samurai.	
+AsOsei_09#390	もう争いは\nあきあきです……	I've had it with wars.	
+AsOsei_09#391	そういう未来のために俺は戦う\n力を持つ者が、未来を決める\n人類が滅びぬ限り争いは無くならない	I fight for that future.\nThe strong ones decide the future.\nWars will exist as long as mankind exists.	
+AsOsei_09#392	そういう未来のために俺は戦う	I fight for such a future.	
+AsOsei_09#393	本気なのですか？	Are you serious?	
+AsOsei_09#394	……信じられない	Incredible.	
+AsOsei_09#395	そんな侍なんて\n今までひとりもいなかった	I've never heard a samurai\nsay such a thing.	
+AsOsei_09#396	あなたは、相当変わった\nお侍さんですね……	You're quite the unusual samurai...	
+AsOsei_09#397	力を持つ者が、未来を決める	The strong ones decide on the future.	
+AsOsei_09#398	乱世にあっては\nそれが正義だと？	That's not justice.	
+AsOsei_09#399	……そんな世界\n間違っています	A world such as that is wrong.	
+AsOsei_09#400	それを肯定する人も……	Those who agree to that\nare wrong as well...	
+AsOsei_09#401	人類が滅びぬ限り争いは無くならない	Wars will exist as long as mankind exists.	
+AsOsei_09#402	あなたのような人がいる限り\n世の中は変わらないでしょう	As long as there are people like you,\nthe world will never change.	
+AsOsei_09#403	戦ばかりの世の中より\nよほど健全だと思います	I think that's much healthier than\na world with never-ending wars.	
+AsOsei_09#404	地位にすがっていたいだけ\nではないのですか？	Be honest, it's all just\nabout the glory, isn't it?	
+AsOsei_09#405	刀を捨てるくらい\n簡単だと思いますよ	If you have courage,\nthrow away that sword.	
+AsOsei_09#406	あなたみたいな人のせいで\n大勢の人が苦しんでるのに……	It's because of people like you,\nmany suffer...	
+AsOsei_09#407	世の中は変わらないでしょう	The world will never change.	
+AsOsei_09#408	私は、この村の人たちが好きです	I like the people from this village.	
+AsOsei_09#409	ここは温かい村だから……	Everyone is warm and inviting.	
+AsOsei_09#410	でも、侍たちはみな\n平気な顔で村の人たちを踏みにじり\n大事なものを奪っていこうとする	It's such a stark contrast to the\nsamurai, who live to destroy and\nsteal from the innocent.	
+AsOsei_09#411	奪われた方の気持ちなんか\n考えることもしないで……	Samurai don't even stop to think\nabout how their actions affect\nthose whom they victimize.	
+AsOsei_09#412	戦乱にあっては、仕方ないこと\n恨むなら、藤森を恨め\n嘆いても仕方ないだろ	That's life in times of war.\nIf you want to hate, hate Fujimori.\nWhining won't solve anything.	
+AsOsei_09#413	戦乱にあっては、仕方ないこと	That's life in times of war.	
+AsOsei_09#414	仕方がないから諦めろ\nとでも言うのですか……？	So you're saying that I should\njust sit back and watch?	
+AsOsei_09#415	あなたがたは\n私達がどれだけ苦しんでいるか\n知らないから……！	You really don't know how much\nsuffering we go through, do you?!	
+AsOsei_09#416	恨むなら、藤森を恨め	If you want to hate someone, hate Fujimori.	
+AsOsei_09#417	実利城の野武士たちも\nそんなことを言っていました	An Ouka warrior from Castle\nMinori was saying the same thing.	
+AsOsei_09#418	結局、侍というのは\n勝手な理由をつけて\n戦うだけなんですね……	Samurai will always create\na reason to fight.	
+AsOsei_09#419	嘆いても仕方ないだろ	Whining won't solve anything.	
+AsOsei_09#420	……じゃあ\nどうしろと言うんですか？	So, what do you suggest we do?	
+AsOsei_09#421	刀を取って戦えばいい\n逃げればいい\n立ちむかえばいい	Pick up a sword and fight.\nRun away.\nDeal with it.	
+AsOsei_09#422	刀を取って戦えばいい	Pick up a sword and fight.	
+AsOsei_09#423	戦うなんてこと\n私達にできると思いますか？	You seriously think we're\ncapable of fighting?	
+AsOsei_09#424	刀なんか触ったこともない\n人たちばかりなのに……	Most of us have never even\ntouched a sword...	
+AsOsei_09#425	逃げればいい	Run away.	
+AsOsei_09#426	逃げることができれば\n楽かもしれないですね	If we were able to, that\nwould be the easiest way.	
+AsOsei_09#427	でも、ここで暮らしてる人は\n他に行くあてなんてない	But, the people who live here\nhave nowhere else to go.	
+AsOsei_09#428	ここで暮らすしかないんです	They have no choice but\nto suffer through this.	
+AsOsei_09#429	立ちむかえばいい	Deal with it.	
+AsOsei_09#430	そんなこと言われても\nどうすればいいか……	We are! What else can we do?	
+AsOsei_09#431	私達は、戦い方も知らないし\n戦いたくもない	We don't know how to\nfight nor do we want to.	
+AsOsei_09#432	ただ、平和に暮らしたいだけ……	We just want to live in peace...	
+AsOsei_09#433	なら、言いなりになるしかない\n俺が戦い方を教えてやる\n弱さを言い訳にするな！	Accept the reality.\nI'll show you how to fight.\nDon't use weakness as an excuse!	
+AsOsei_09#434	なら、言いなりになるしかない	Then you'll just have to accept reality.	
+AsOsei_09#435	っ！	Huh?!	
+AsOsei_09#436	あきらめろと？	You want us to give up?!	
+AsOsei_09#437	弱い者は強い者の\n言いなりになれと\n言うんですか！？	To just lie down like dogs\nsimply because we are weak?	
+AsOsei_09#438	なんてひどい……\nやっぱり、侍なんて……！	What a terrible thing to say.\nSamurai are all...	
+AsOsei_09#439	俺が戦い方を教えてやる	I'll show you how to fight.	
+AsOsei_09#440	なにかと思えば\n結局、自分の売りこみ\nだったんですか……	You just want to show off.	
+AsOsei_09#441	生憎ですが、お断りします	Thanks, but no thanks.	
+AsOsei_09#442	そんな余裕はないし\nあなたの助けはいりません！	I don't have time for that\nand I don't need your help!	
+AsOsei_09#443	弱さを言い訳にするな！	Don't use weakness as an excuse!	
+AsOsei_09#444	……そうですね	Maybe...	
+AsOsei_09#445	あなたの言う通りかもしれない	You may be right.	
+AsOsei_09#446	弱いということを言い訳にして\n文句しか言ってこなかった	I have been using our weakness\nas an excuse to just complain.	
+AsOsei_09#447	でも、それでは駄目だと\nあなたは言うのですね	I may have been going about\nthings in the wrong way.	
+AsOsei_09#448	武器を取って戦うこと以外に……\n私達に何ができるか考えてみます……	I'll start thinking about\nways to improve our lives\nwithout using force.	
+AsOsei_09#449	どれだけ苦しんでいるか\n知らないから……！	You don't know how\nmuch we suffer!	
+AsOsei_09#450	勝手な理由をつけて\n戦うだけなんですね……	Go make up some reason to fight.	
+AsOsei_09#451	やっぱり、侍なんて……！	Samurai are a bunch of...	
+AsOsei_09#452	あなたの助けはいりません！	I don't need your help!	
+AsOsei_09#453	私達に何ができるか\n考えてみます……	I'll think about what we can do...	
+AsOsei_09#454	侍は嫌いです	I hate samurai.	
+AsOsei_09#455	人の物を奪ったり\n殺しあったりしかできないから	All they do is steal things\nand kill people.	
+AsOsei_09#456	裏で、どれほどの人が泣いているかを\n知ろうともしない人たちです……	They don't think about how\nmany people are hurt because\nof what they do...	
+AsOsei_09#457	あなたは、何をしに\nこの村に来たのですか？	Why are you here?	
+AsOsei_09#458	この村には\nあなたたちが望むようなものは\nなにもないと思うのですけれど……	I don't think there's anything\nfor you in this village...	
+AsOsei_09#459	害を与えるつもりはない\n食料があるだろう\n用心棒はいらないか？	I don't mean you any harm.\nYou've got food.\nDon't you need a bodyguard?	
+AsOsei_09#460	害を与えるつもりはない	I don't mean any harm.	
+AsOsei_09#461	えっ……？	I'm not sure I believe you.	
+AsOsei_09#462	めずらしいことを\n言うお方ですね	I have learned, the hard way,\nthat you should never trust\na samurai.	
+AsOsei_09#463	ふつう、侍はそんなことを\n言わないものですが……	But, samurai usually don't even\nbother saying anything before\nthey drive a sword into you.	
+AsOsei_09#464	でも……\nあなたたち侍には以前にも\nひどいことをされました	We have been tormented\nhorribly by your kind.	
+AsOsei_09#465	食料があるだろう	You've got food.	
+AsOsei_09#466	簡単におっしゃいますけど\nその食料を誰が作るのか\n考えたことはありますか？	Let me put it this way, did you\ngrow and refine this food?\nI didn't think so...	
+AsOsei_09#467	用心棒はいらないか？	You don't need a bodyguard?	
+AsOsei_09#468	そんな人\nこの村には必要ありません	There is no one here that needs\nany assistance from you.	
+AsOsei_09#469	私達は、争いごとや戦に\n巻きこまれたくないんです……	We don't want to get involved.\nAll samurai do is cause trouble.	
+AsOsei_09#470	害を与えるつもりはない\nと言われて\n簡単に信じるわけには……	I don't think we could ever\ntrust that a samurai was\nactually here to help us.	
+AsOsei_09#471	侍を悪だと決めつけてないか？\n俺は侍ではない、浪人だ\nそれもそうだな	Isn't that being prejudice?\nI'm not a samurai, I'm just a man.\nYou are wise.	
+AsOsei_09#472	侍を悪だと決めつけてないか？	Isn't that a prejudice?	
+AsOsei_09#473	侍が、今まで\nこの村にしてきた\n仕打ちを考えれば……	All samurai have done\nin the past is...	
+AsOsei_09#474	いえ、たしかに\nあなたの言うとおりです	Wait. You're right.	
+AsOsei_09#475	過去にひどいことをされたからって\nあなたも同じだとは限りません	We've been treated horribly,\nbut that doesn't mean I should,\ncompletely, give up hope.	
+AsOsei_09#476	侍はみんな\n自分勝手で横暴なはずだと\n思いこんでいたような気がします	I had a preconception that all\nsamurai are selfish and cruel.	
+AsOsei_09#477	指摘していただいて\nよかったです……	I'm glad you pointed it out...	
+AsOsei_09#478	俺は侍ではない、浪人だ	I'm not a samurai, I'm a ronin.	
+AsOsei_09#479	なにを言うかと思えば……	Oh, really?	
+AsOsei_09#480	真面目に聞いて\n損をしました	Well, that was a couple minutes\nof my life I'll never get back.	
+AsOsei_09#481	そんな人と\nかかわり合いに\nなりたくないです！	Liars like you, have no place here.	
+AsOsei_09#482	そうだな……って\nずいぶんあっさりと\nお認めになるんですね	Oh! You think so, huh?\nWhat are up to?	
+AsOsei_09#483	普通、村娘に\nそんなこと言われたら\n怒ると思いますけど……？	Usually a samurai wouldn't stand\nfor some village girl talking to him\nthis way...	
+AsOsei_09#484	あなたは\n変わった侍なんですね	let alone call her wise. I'm not\nsure what to make of you.	
+AsOsei_09#485	あなたがた侍が\nお米を食べられるのは\n誰のおかげかわかりますか？	Do you know who you have to thank\nfor all the rice that you people eat?	
+AsOsei_09#486	考えたこともないな\n農民たちのおかげだな\n……村長？	I've never thought about it.\nI thank the farmers.\nThe village mayor?	
+AsOsei_09#487	考えたこともないな	I've never thought about it.	
+AsOsei_09#488	あなたがたは、ご飯は\n誰かが作ってくれるものだと\n思っているのでしょう	Of course you haven't! You people\nthink that rice just magically shows\nup in your bowl.	
+AsOsei_09#489	天候、害虫\nそして厳しい年貢	You know nothing about weather,\nparasites or crippling land taxes...	
+AsOsei_09#490	お米を作るのには\n大変な時間と手間がかかります	Making rice requires an incredible\namount of time and effort.	
+AsOsei_09#491	それが分からない人に\nこの村でご飯を食べる\n資格はありません	People who don't understand that,\nhave no right to eat this village's\nrice.	
+AsOsei_09#492	農民たちのおかげだな	It's thanks to the farmers.	
+AsOsei_09#493	そんな言葉を\nあなたのような人の口から\n聞けるなんて……	That may have been the first\nsmart thing that I have ever\nheard a samurai say!	
+AsOsei_09#494	……あ\n口がすべってしまいました	Oops! I'm sorry.	
+AsOsei_09#495	ご、ごめんなさい！	That just slipped.	
+AsOsei_09#496	侍の中にも、私達の暮しのことを\n分かってくれる人がいたんですね	I guess there are some samurai\nthat actually understand what we\ngo through.	
+AsOsei_09#497	少し、嬉しいです	That actually surprises me.	
+AsOsei_09#498	……村長？	...The village mayor?	
+AsOsei_09#499	はあ……\nもう、いいです	Ah, forget it.	
+AsOsei_09#500	聞いた私が馬鹿でした	I shouldn't have asked.	
+AsOsei_09#501	これを差しあげます\nどうぞ、食べてください	Here, eat this.	
+AsOsei_09#502	巻きこまれたくないんです……	I don't want to get involved...	
+AsOsei_09#503	かかわり合いに\nなりたくないです！	Liars like you, have no place here.	
+AsOsei_09#504	この村でご飯を食べる\n資格はありません	I don't have anything for you.	
+AsOsei_09#505	はあ……	Sigh...	
+AsOsei_10#506	ああ、誰かと思えば\n戦うことしか頭にない\n浪人さんじゃないですか	Well, well. You again...	
+AsOsei_10#507	……で\n私に何か御用でしょうか？	What do you want from me?	
+AsOsei_10#508	誤解を解こうと……\nもしかして、怒ってる？\nいや、特に用はない	I want to clear something up...\nAre you upset?\nNothing in particular.	
+AsOsei_10#509	誤解を解こうと……	I want to clear something up...	
+AsOsei_10#510	誤解？	What? Do you think we have\nsome sort of misunderstanding?	
+AsOsei_10#511	そんなもの\n最初からないですよ	There is no misunderstanding.	
+AsOsei_10#512	そもそも\n最初から価値観が\nまるで違うんですから	We just have different values.	
+AsOsei_10#513	もしかして、怒ってる？	You're upset?	
+AsOsei_10#514	そう見えるなら\nそうなんじゃないですか？	Maybe I am. What do you care?	
+AsOsei_10#515	あら、それは奇遇ですねえ	That's funny.	
+AsOsei_10#516	私も、あなたに\n用なんかありません	Nothing I want from you too!	
+AsOsei_10#517	だから、もう\nあっちに行ってください！	I want nothing from you either!	
+AsOsei_10#518	話はそれでおしまいですか？	Are you done?	
+AsOsei_10#519	ごめんなさい……\nはい、おしまいです	I'm sorry...\nYes. I'm done.	
+AsOsei_10#520	ごめんなさい……	I'm sorry...	
+AsOsei_10#521	だったら今回だけは\n許してあげます	If you're really sorry,\nthen I forgive you.	
+AsOsei_10#522	ちゃんと反省してる\nみたいですしね	It looks like you've learned\nyour lesson.	
+AsOsei_10#523	はい、おしまいです	Yes I'm done.	
+AsOsei_10#524	じゃあ、もう\nあっちに行ってください！	Then please leave me alone.	
+AsOsei_10#525	あっちに行ってください！	Go away!	
+AsOsei_10#526	今回だけは\n許してあげます	I forgive you.	
+AsOsei_10#527	もしかして、怒ってる？\nいや、特に用はない	Are you upset?\nNothing in particular.	
+AsOsei_10#528	あの……\nもう話しかけないでもらえます？	Can you do me a favor?\nGet lost.	
+AsOsei_10#529	不愉快ですから	I'm starting to get annoyed.	
+AsOsei_10#530	もう話しかけないでもらえます？	Please stop annoying me...	
+AsOsei_11#531	あなたなんか\n知りません！	I don't care about you!	
+AsOsei_11#532	あなたとは\nお話したくありません	I don't want to talk to you!	
+AsOsei_11#533	来ないでください！	Don't come near me!	
+AsOsei_11#534	……何の用ですか	What?	
+AsOsei_11#535	私達はあなたに\n用などありません	I have nothing to say to you.	
+AsOsei_11#536	早々に、ここから\n立ち去ってください！	Leave now!	
+AsOsei_11#537	立ち去ってください！	Leave!	
+AsOsei_12#538	戦で被害を受けるのは、いつも\n静かに暮らしている私たちです	Please don't cause trouble for us.\nWe have suffered enough already.	
+AsOsei_12#539	もう私達は\n関わりたくありません	We are the real victims of the wars.\nAll we want is to live our simple,\nhumble lives.	
+AsOsei_12#540	戦にも、それをする侍にも……	We don't want to get involved.	
+AsOsei_12#541	私達は\n関わりたくありません	We don't want to get involved.	
+AsOsei_13#542	藤森の軍は、既に\n実利城を包囲しています	Lord Fujimori's army has\nsurrounded Castle Minori.	
+AsOsei_13#543	このままでは祐馬さんが\n殺されてしまう……	If we don't do something,\nYuma will be killed...	
+AsOsei_13#544	ああ……\nいったい、どうすればいいの？	Oh, no...\nWhat should I do?	
+AsOsei_13#545	誰か……！	I need help!	
+AsOsei_13#546	ああ……誰か……！	I need to find somebody\nto help us...	
+AsOsei_14#547	いつからそこに？	When did you get here?	
+AsOsei_14#548	込みいった事情があるようだな\n今来たところです	Looks like you have a problem.\nI just got here.	
+AsOsei_14#549	込みいった事情があるようだな	Looks like you have a situation.	
+AsOsei_14#550	……私から話すことは\n何もありません	It's nothing that concerns you.	
+AsOsei_14#551	私のことは\n放っておいてください	Leave me alone.	
+AsOsei_14#552	お願いします……	Please...	
+AsOsei_14#553	今来たところです	I just arrived now.	
+AsOsei_14#554	別に、何でもないのです	It doesn't matter.	
+AsOsei_14#555	気になさらないでください……	Don't worry about me.	
+AsOsei_15#556	力で、もめ事を\n解決しようだなんて	Violence is not the way\nto solve problems.	
+AsOsei_15#557	最低……	Only small-minded, hateful\nsamurai turn to violence.	
+AsOsei_15#558	あなたも\nあの侍たちと同じです！	You are no different.	
+AsOsei_15#559	他人のために\n頭を下げるなんて……	Apologizing for another...\nI just don't understand it.	
+AsOsei_15#560	あなた、変わった人ですね	You're an unusual person.	
+AsOsei_15#561	今後、幸太には\n近づかないでください	Don't ever come near Kota again.	
+AsOsei_15#562	この子を、あなたみたいな\n侍にはしたくないんです……	He would never want to\nbe a samurai like you.	
+AsOsei_15#563	幸太には\n近づかないでください	Stay away from Kota.	
+AsOsei_16#564	また、年貢の取り立てに\n来たのですか	You're here to tax us again,\naren't you?	
+AsOsei_16#565	あなたがた侍は\n私達からどれだけ奪えば\n気が済むのですか！	How much more do you samurai\nthink you can take from us?!	
+AsOsei_16#566	どれだけ奪えば\n気が済むのですか！	How much more can\nyou take from us?!	
+AsOsei_16#567	そんなものを振り回して\n人を思い通りにできると思ったら\n大まちがいです	You think you can own us just\nbecause you carry a sword.	
+AsOsei_16#568	少なくとも、私は\nあなたの言いなりには\nなりませんから	Well, you will never own me.	
+AsOsei_16#569	あなたの言いなりには\nなりませんから	You will never own me.	
+AsOsei_17#570	幸太の非礼は\nお詫びします	I apologize for Kota.	
+AsOsei_17#571	でも、この村に\n侍が不要なのは本当のこと	But, he's right about our village\nnot wanting a samurai around.	
+AsOsei_17#572	村に災厄を呼びこむ前に\n出ていってください	Please, leave before you\nbring us more problems.	
+AsOsei_17#573	……お願いします	I beg of you, just leave...	
+AsOsei_18#574	幸太ったらね\nいつもあなたが来るのを\n心待ちにしているのよ	Kota is always talking about you.	
+AsOsei_18#575	でも、あなたが来るのを\n一番楽しみにしているのは\n私かもしれない……	But, I know he can't be\nmissing you as much as I do.	
+AsOsei_18#576	この村で、あなたと\n一緒に暮らせたら\nもう私は何も望まない	Nothing would make me happier\nthan living in this village with you.	
+AsOsei_18#577	それ以上、幸せなことは\n何もないから……	I wouldn't ask for anything more.	
+AsOsei_19#578	宗近様が……\n亡くなったなんて……	I can't believe it...\nMunechika is... dead...	
+AsOsei_19#579	これから、私達は\nどうすればいいの……	What are we to do from now on?	
+AsOsei_19#580	これからどうすればいいの……	What are we going to do now?	
+AsOsei_20#581	梅宮信之助様が\n亡くなったと聞きました	I heard that Shinnosuke is dead.	
+AsOsei_20#582	あの方は\n自分の信念を貫くことが\nできたのでしょうか……	I hope he clung to his\nbeliefs as he passed.	
+AsOsei_20#583	自分の信念を貫くことが\nできたのでしょうか……	I hope he clung to his\nbeliefs as he passed...	

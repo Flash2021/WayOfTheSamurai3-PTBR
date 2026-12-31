@@ -1,0 +1,105 @@
+Script/scenario/p220/B00_0_00a.sx#7	たいがいにせんか 宗近！	You've gone too far!	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#32	今日という今日は 許さんぞ！	You won't see forgiveness today!	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#44	割り当てた年貢米	If you refuse to pay your rice tax,	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#69	払わんのなら 我々にも考えがある！	then we will make you pay in other ways!	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#81	払わんなどとは言っておらん	I never said we wouldn't pay.	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#106	払えんと言っておるのだ	I said, we can't pay.	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#118	我々も子供の使いではない！	We're not children running errands!	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#143	手ぶらで城に帰れるか！	We can't go back empty-handed!	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#155	だが わしらも無い袖は振れん	We cannot give you what we do not have.	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#207	来年の種もみに~n手をつけるような真似は	Lord Fujimori would not want~nnext year's rice seed...	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#232	藤森主膳殿も望まれまい	being touched, either.	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#288	今日のところはまず	So I suggest for now...	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#313	その旨を 藤森殿に~n報告に帰られてはいかがかな？	You return to the castle, and tell~nLord Fujimori what I have told you.	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#341	ええい のらりくらりと！	Oh, you're a sly one!	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#366	その手には乗らんぞ！	But I'm not falling for that!	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#712	拙者が出るまでも無い	No need for me to deal with this.	SetTalkSelect
+Script/scenario/p220/B00_0_00a.sx#713	頼む。払ってくれ	Please! Just pay!	SetTalkSelect
+Script/scenario/p220/B00_0_00a.sx#714	払わないと斬る！	Hand over the tax, or you die!	SetTalkSelect
+Script/scenario/p220/B00_0_00a.sx#732	どうしても手ぶらで帰れぬと~nいわれるのならば……	Well, I suppose if you really~ncannot go back with nothing...	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#757	この年寄りの素っ首ひとつ	Then, take this old man's head...	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#782	藤森殿への手土産に持ち帰られよ	back to Lord Fujimori, as a gift.	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#794	な なんだと？！	What?!	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#844	どうした？ いらんのか？	What? You don't want it?	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#869	よもや わしの首では~n不足というのではあるまいな？	Surely you don't mean to say~nthat my head isn't enough!	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#894	元桜井家家老 梅宮宗近の首	The head of the Sakurai Clan's~nformer chief vassal,	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#919	そうそう安いものではない	is a very valuable prize.	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#931	さあ 心して持ち帰るがいい！	He would be honored to have it.	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#956	ど どうする……？	What do we do?	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#981	我らだけでは判断できん	We can't decide this alone.	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#1006	大殿にお伺いをたてねば……	We must consult our lord.	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#1018	ええい 今日のところはこれで引く	Fine! We will leave you in peace for now.~nBut remember this!	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#1043	わしの首に用がないなら~nおまえもとっとと立ち去るがいい	Unless you want my head as well,~nthen shoo! Get out of here!	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#1068	わしの目の黒いうちは~n侍などに好き勝手はさせん	As long as these eyes can see,~nyou samurai won't get your way!	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#1093	しかと心得ておけ！	Keep that in mind!	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#2227	覚えておれ！	This has nothing to do with me...	SetTalkSelect
+Script/scenario/p220/B00_0_00a.sx#2228	俺には関係ないか……	I shall punish those who do evil!	SetTalkSelect
+Script/scenario/p220/B00_0_00a.sx#2229	悪党は拙者が成敗してくれる！	Please, have mercy.	SetTalkSelect
+Script/scenario/p220/B00_0_00a.sx#2247	お願いだ。もう勘弁してくれ	What do you think you're doing?	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#2272	なんの真似だ	Don't be a coward!	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#2284	腰抜けは出てくるな！	Well...	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#2309	他人のため 自らの頭を~n下げるような侍を はじめてみたぞ	this is the first time I have seen a samurai~nask for something by bowing his head.	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#2321	この姿勢 おまえたちにも~n見習うべきところがあると思うが？	All of you should try learning~nsome manners from him.	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#2346	ただ押すだけではなく ときには引く	Sometimes you have to give instead of take.	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#2371	侍にとっても重要なことだぞ	All samurai should know that.	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#2383	ええい やかましい！~n口答えできる立場だと思うか！	Quiet, old fool!~nYou're not in a place to mouth off!	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#2580	いい度胸だ！~n我らに たてつこうというのだな！	You've got some nerve!~nDo you really mean to defy us?!	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#2605	我らに逆らうは 大殿に逆らうも同じ！	To defy us is to defy Lord Shuzen!	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#2630	ここで斬ってくれる！	You shall die here!	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#2705	おのれ 調子にのりおって……！	Don't get carried away with yourself!	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#2730	よせ  こやつ かなりの手練れだ	Be careful! He is more dangerous than he looks.	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#2755	ええい  今日のところは これで引く	Fine. We'll leave you in peace for now.~nBut remember this!	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#2780	余計なことをしおって	I know you meant well, 	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#2805	おまえは 善意で~n村を助けたつもりかもしれぬ	but sticking your nose in this~nvillage's business won't help.	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#2830	だが……	However...	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#2842	あの侍どもは 必ずまた来る	they will most definitely be back.	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#2867	今日よりも 強固な手段でだ	And with more forceful methods...	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#2879	それで 村はどうなると思う？	What do you think will happen to the village?	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#2904	力ずくでは なにも解決せん	This cannot be solved by brute force alone.	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#2929	ただ 禍根を生むだけなのだ……	That will only bring more trouble...	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#3238	そんな脅しが~nワシに通用すると思うか？	Do you think I will cave~ninto a threat from you?	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#3250	気をつけたほうがいいぞ	You should be careful with this guy.	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#3275	こいつは何をしでかすかわからん	We're not quite sure, what he will do.	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#3287	たぶん村ごと滅ぼすんじゃないか？	Perhaps destroy the whole village?	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#3312	なんだと？ どういう意味だ？	Nonsense! What do you mean?	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#3362	できもせぬくせに	He couldn't do it anyway.	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#3374	おまえ 本気か？！	Would you?!	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#3399	本気でこの村を 滅ぼそうというのか！	Could you really just destroy the village?!	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#3436	わかった	Very well.	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#3461	年貢米は 一粒たがわず~n納めるとしよう	We will pay our annual rice tax, in full.	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#3473	最初から そうすればいいのだ	Why didn't you just do it the first place?	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#3498	あまり 我らに手間をかけさせるな	Stop wasting our time.	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#3832	き 貴様 何の真似だ！？	What do you think you are doing?!~nGravelling like that!	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#3889	まるで我らが悪人のようではないか！	Trying to make us out to be the bad guys?!	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#3901	や やめんか！	Stop it.	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#3926	この村のために なぜそこまでする？	Why are you willing to do so much for this village,	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#3951	おまえには関係ないことだろうに……	when you have nothing to do with it?	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#3976	どうだろうか	What will it be?	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#4001	この者に免じて~n今日のところはひとまず……	Why don't you just leave, for his sake?	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#4038	どうする？~nうかつに殺せば 後々大事に……	What should we do?~nKilling him could be trouble later...	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#4161	やれやれ やっと退散したか……	I thought they would never leave.	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#4198	変わった侍だな	You are a strange samurai.	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#4210	おまえのような者 はじめて見たぞ	You are unlike any I have seen before.	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#4222	気持ちは受け取っておこう	Let me express my gratitude...	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#4247	おかげで 大事は避けられた	for helping us avoid disaster.	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#4284	おまえのような侍もいるのだな……	I guess there are samurai like you in the world...	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#4714	思いのほか すんなりいったな	Well, that worked out fine.	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#4739	梅宮宗近が死んで~n年貢の取り立ても楽になったものだ	It'll be easier to collect taxes now,~nwith Munechika dead.	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#4764	どこぞの侍が斬ったそうだな	I guess some samurai killed him.	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#4789	まったく よくやってくれたものだ	Whoever killed him did a great thing for us.	SetTelopTable
+Script/scenario/p220/B00_0_00a.sx#4900	年貢を取り立てるべし	Collect taxes	InfoPlate
+Script/scenario/p220/B00_2_03.sx#7	天誅！	Damn you!	SetTelopTable
+Script/scenario/p220/B00_2_03.sx#32	兄者！	Brother!	SetTelopTable
+Script/scenario/p220/B00_2_03.sx#57	いや 藤森に寝返った裏切り者め！	You traitor, aligning with Shuzen!	SetTelopTable
+Script/scenario/p220/B00_2_03.sx#69	大義の前に 兄弟の情など不用！	I don't feel anything for you brother!	SetTelopTable
+Script/scenario/p220/B00_2_03.sx#94	兄と言えど容赦しない！	And I'll never forgive you!	SetTelopTable
+Script/scenario/p220/B00_2_03.sx#106	覚悟しろ！	Prepare yourself!	SetTelopTable
+Script/scenario/p220/B00_2_03.sx#118	勝負はついた	This is over.	SetTelopTable
+Script/scenario/p220/B00_2_03.sx#143	命を粗末にするな 祐馬	Don't waste your life, Yuma.	SetTelopTable
+Script/scenario/p220/B00_2_03.sx#155	こ 殺せ！	Just, kill me!	SetTelopTable
+Script/scenario/p220/B00_2_03.sx#180	裏切り者の情けを~n受けてまで 生きたくはない！	I'd rather die here than receive~nany pity from you, traitor!	SetTelopTable
+Script/scenario/p220/B00_2_03.sx#192	馬鹿者め！	Fool!	SetTelopTable
+Script/scenario/p220/B00_2_03.sx#217	今 なすべきこともわからん~n子供を斬る刀など持たぬ……	I am not going to kill you here.~nYou poor, lost child...	SetTelopTable
+Script/scenario/p220/B00_2_03.sx#242	桜井家を裏切った裏切り者は~n必ず俺の手で始末する！	I promise, I shall kill the traitor that~ndouble-crossed Sakurai Clan!	SetTelopTable
+Script/scenario/p220/B00_2_03.sx#267	忘れるなよ 兄者！	Remember this, brother!	SetTelopTable
+Script/scenario/p220/B00_2_03.sx#317	いつまで見ているつもりだ？	What are you looking at?	SetTelopTable

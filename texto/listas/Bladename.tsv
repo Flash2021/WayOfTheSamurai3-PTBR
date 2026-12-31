@@ -1,0 +1,387 @@
+0#0	テスト刀1	テスト刀1
+1#0	テスト忍者刀1	テスト忍者刀1
+2#0	テスト槍1	テスト槍1
+3#0	テストLOD刀	テストLOD刀
+4#0	テスト刃パーツ1	テスト刃パーツ1
+5#0	テスト刃パーツ2	テスト刃パーツ2
+6#0	テスト刃パーツ3	テスト刃パーツ3
+7#0	テスト刃パーツ4	テスト刃パーツ4
+8#0	テスト鍔パーツ1	テスト鍔パーツ1
+9#0	テスト鍔パーツ2	テスト鍔パーツ2
+10#0	テスト柄パーツ1	テスト柄パーツ1
+11#0	テスト柄パーツ2	テスト柄パーツ2
+12#0	テスト頭パーツ1	テスト頭パーツ1
+13#0	テスト頭パーツ2	テスト頭パーツ2
+14#0	国士刀	Kokushi-tou
+15#0	落雲	Ochigumo
+16#0	揚巻	Agemaki
+17#0	石松	Ishimatsu
+18#0	百々目鬼	Todomeki
+19#0	蛇作	Dasaku
+20#0	獅子奮刃	Shishi-Funjin
+21#0	鍬	Hoe
+22#0	龍雷絶天	Ryurai-Zetten
+23#0	野鎚・古式	Nozuchi Old Style
+24#0	鮫肌丸	Samehadamaru
+25#0	大黒生	Ookuronama
+26#0	中流刀	Moderate Blade
+27#0	秋雨	Akisame
+28#0	侘寂美	Wasabi
+29#0	空蝉	Utsusemi
+30#0	菊水	Kikusui
+31#0	霊宝正国	Reihou-Masakuni
+32#0	鬼切丸	Onikirimaru
+33#0	サムライソード	Samurai Sword
+34#0	なまくら刀	Dull Blade
+35#0	杜若	Kakitsubata
+36#0	茶柱	Chabashira
+37#0	巌窟刀	Gankutsu-tou
+38#0	朧月夜	Oborozukiyo
+39#0	マンジカブラ	Manji-Kabura
+40#0	カブラステギ	Kabura-Sutegi
+41#0	天邪鬼	Amanojaku
+42#0	蒼馬刀	Soumatou
+43#0	毛蟲	Caterpillar
+44#0	獄門	Gokumon
+45#0	海老天	Ebiten
+46#0	八朔刀	Hassakutou
+47#0	天引	Amabiki
+48#0	虎御前	Toragozen
+49#0	紫丸	Murasakimaru
+50#0	虎風絶地	Kofu-Zecchi
+51#0	一発丸	Ippatsumaru
+52#0	鷹眼剣	Ouganken
+53#0	ハルユキ	Haruyuki
+54#0	重森	Shigemori
+55#0	神童	Shindou
+56#0	土蜘蛛	Tuchigumo
+57#0	氷雨	Hisame
+58#0	春咲小紅	Harusaki-Kobeni
+59#0	智骨	Chikotsu
+60#0	松風	Matsukaze
+61#0	雪隠	Secchin
+62#0	桜花叉月	Oukasagetsu
+63#0	影坊主	Kagebouzu
+64#0	無神刀	Mujin-tou
+65#0	貫誠	Kansei
+66#0	俺の鍬	My Hoe
+67#0	国貞	Kunisada
+68#0	白鯨	Hakugei
+69#0	玉響	Tamayura
+70#0	死雷刀	Shirai-tou
+71#0	鈴虫	Suzumushi
+72#0	夕太刀	Yudachi
+73#0	向日葵	Sun Flower
+74#0	百鬼夜行	Hyakki-Yagyo
+75#0	廃刃	Haijin
+76#0	月光	Gekkou
+77#0	紅姫	Benihime
+78#0	斬鬼丸	Zannkimaru
+79#0	我楽多	Garakuta
+80#0	紅牡丹	Benibotan
+81#0	八百蝶	Yaochou
+82#0	天乙女	Ama-Otome
+83#0	清明	Seimei
+84#0	朧鵺	Oboro-Nue
+85#0	蒼華水連	Soukasuiren
+86#0	仙人掌	Saboten
+87#0	白雨	Hakuu
+88#0	野鎚・新式	Nozuchi New Style
+89#0	斬馬刀	Zanba-tou
+90#0	微熱	Binetsu
+91#0	美帝骨	Biteikotsu
+92#0	ネギ	Short Green Onion
+93#0	小夜時雨	Sayoshigure
+94#0	鬼爪	Kizume
+95#0	笹暮	Sasakure
+96#0	空蝉	Utsusemi
+97#0	葛之葉	Kuzu-no-ha
+98#0	夢胡蝶	Yume-kochou
+99#0	夜鴉	Yagarasu
+100#0	村柾	Muramasa
+101#0	黒蜻蛉	Kuro-tonbo
+102#0	残月	Zangetsu
+103#0	浮雲小太刀	Ukigumo-kodachi
+104#0	黒鷹	Kurotaka
+105#0	鬼灯	Houzuki
+106#0	正井	Masai
+107#0	山茶花	Sazanka
+108#0	寿大社	Kotobuki-Taisha
+109#0	三日月	Mikazuki
+110#0	蛇咬	Jakou
+111#0	炎導	Endou
+112#0	羅刹女	Rasetsunyo
+113#0	竹槍	Bamboo Spear
+114#0	長ネギ	Long Green Onion
+115#0	門下木刀	Monka-Bokuto
+116#0	木刀	Bokuto
+117#0	笹暮	Sasakure
+118#0	馬通一	Batsu-ichi
+119#0	刃・鍛冶屋の良心	Blacksmith Blade
+120#0	鍔・鍛冶屋の良心	Blacksmith Guard
+121#0	柄・鍛冶屋の良心	Blacksmith Grip
+122#0	頭・鍛冶屋の良心	Blacksmith Pommel
+123#0	刃・鍛冶屋の良心	Blacksmith Blade
+124#0	鍔・鍛冶屋の良心	Blacksmith Guard
+125#0	柄・鍛冶屋の良心	Blacksmith Grip 
+126#0	頭・鍛冶屋の良心	Blacksmith Pommel
+127#0	刃・黒塗りの刀身	Black Dyed Blade
+128#0	刃・茶塗りの刀身	Brown Dyed Blade
+129#0	刃・緑塗りの刀身	Green Dyed Blade
+130#0	刃・朱塗りの刀身	Vermillion Dyed Blade
+131#0	刃・緋紋の刀身	Himon Blade
+132#0	刃・地龍の刀身	Earth Dragon's Blade
+133#0	刃・神儀の刀身	Shingi Blade
+134#0	刃・刻死の刀身	Deadly Blade
+135#0	刃・鉄身の刀身	Steel Blade
+136#0	刃・茶塗りの削刃	Brown Jagged Blade
+137#0	刃・緑塗りの削刃	Green Jagged Blade
+138#0	刃・朱塗りの削刃	Vermillion Jagged Blade
+139#0	刃・茶塗りの錆刀	Brown Rusty Blade
+140#0	刃・緑塗りの錆刀	Green Rusty Blade
+141#0	刃・朱塗りの錆刀	Vermillion Rusty Blade
+142#0	刃・紅入の刀身	Red Detailed Blade
+143#0	刃・紅入の削刃	Red Detailed Jagged Blade
+144#0	刃・紅入の錆刀	Red Detailed Rusty Blade
+145#0	刃・白鷺の刀身	White Heron Blade
+146#0	刃・白鷺の削刃	White Heron Jagged Blade
+147#0	刃・白鷺の錆刀	White Heron Rusty Blade
+148#0	刃・紅雲の刀身	Red Cloud Blade
+149#0	刃・紅雲の削刃	Red Cloud Jagged Blade
+150#0	刃・紅雲の錆刀	Red Cloud Rusty Blade
+151#0	刃・黒漆の刀身	Black Lacquer Blade
+152#0	刃・黒漆の削刃	Black Lacquer Jagged Blade
+153#0	刃・黒漆の錆刀	Black Lacquer Rusty Blade
+154#0	刃・金巻きの刀身	Gold Blade
+155#0	刃・金巻きの削刃	Gold Jagged Blade
+156#0	刃・金巻きの錆刀	Gold Rusty Blade
+157#0	刃・茶巻の刀身	Brown Blade
+158#0	刃・藍巻の刀身	Indigo Blade
+159#0	刃・碧巻の刀身	Jasper Blade
+160#0	刃・白巻の刀身	White Blade
+161#0	刃・茶巻の削刃	Brown Jagged Blade
+162#0	刃・藍巻の削刃	Indigo Jagged Blade
+163#0	刃・碧巻の削刃	Jasper Jagged Blade
+164#0	刃・白巻の削刃	White Jagged Blade
+165#0	刃・茶巻の錆刀	Brown Rusty Blade
+166#0	刃・藍巻の錆刀	Indigo Rusty Blade
+167#0	刃・碧巻の錆刀	Jasper Rusty Blade
+168#0	刃・白巻の錆刀	White Rusty Blade
+169#0	刃・白銀龍の刀身	Silver Dragon Blade
+170#0	刃・黄金虎の刀身	Gold Tiger Blade
+171#0	刃・鷹目の刀身	Hawk Eye Blade
+172#0	刃・叢雲月の刀身	Murakumo Moon Blade
+173#0	刃・立直の刀身	Reach Blade
+174#0	刃・白木の刀身	Plain Wood Blade
+175#0	刃・愚骨の刀身	Funny Bone Blade
+176#0	刃・鮫鰭の刀身	Shark-Fin Blade
+177#0	刃・黒鉄の刀身	Black Steel Blade
+178#0	刃・墨染めの小刀身	Inked Small Blade
+179#0	刃・緋染めの小刀身	Red Dyed Small Blade
+180#0	刃・翠染めの小刀身	Green Dyed Small Blade
+181#0	刃・鳶染めの小刀身	Brown Dyed Small Blade
+182#0	刃・削木の小刀身	Scraped Small Blade
+183#0	刃・純黒の小刀身	Pure Black Small Blade
+184#0	刃・淡雲の小刀身	Cloud Small Blade
+185#0	刃・夢見の小刀身	Trance Small Blade
+186#0	刃・忍刀の刀身	Ninja Sword Blade
+187#0	刃・暁の刀身	Dawn Blade
+188#0	刃・蜻蛉の刀身	Harmful Blade
+189#0	刃・華月の刀身	Kagetsu Blade
+190#0	刃・飛鳥秘伝の刀身	Arcane Asuka Blade
+191#0	刃・雲神の長刀身	Deity of Cloud Long Blade
+192#0	刃・火神の長刀身	Deity of Fire Long Blade
+193#0	刃・森神の長刀身	Deity of Forest Long Blade
+194#0	刃・土神の長刀身	Deity of Earth Long Blade
+195#0	刃・唐獅子の長刀身	Lion Long Blade
+196#0	刃・無神の長刀身	Deity Free Long Blade
+197#0	刃・桃源の長刀身	Togen Long Blade
+198#0	刃・鬼百合の長刀身	Oniyuri Long Blade
+199#0	刃・巌窟の長刀身	Cavern Long Blade
+200#0	刃・黒牡丹の槍刀身	Black Peony Spear Blade
+201#0	刃・茶の葉の槍刀身	Brown Spear Blade
+202#0	刃・新緑の槍刀身	Green Spear Blade
+203#0	刃・紅葉の槍刀身	Red Spear Blade
+204#0	刃・斬頸の槍刀身	Neck Chopper Spear Blade
+205#0	刃・八岐の槍刀身	Eight Branch Spear Blade
+206#0	刃・棘の槍刀身	Thorn Spear Blade
+207#0	刃・羅刹の槍刀身	Rasetsu Spear Blade
+208#0	鍔・黒彫の鍔	Black Carved Guard
+209#0	鍔・一田文字の鍔	Cross Guard
+210#0	鍔・角鉄の鍔	Square Steel Guard
+211#0	鍔・牙龍の鍔	Dragon Tusk Guard
+212#0	鍔・花影の鍔	Shadow Flower Guard
+213#0	鍔・八角の鍔	Octagonal Guard
+214#0	鍔・徒花の鍔	Unfruitful Guard
+215#0	鍔・雷龍の鍔	Lightning Dragon Guard
+216#0	鍔・風虎の鍔	Wind Tiger Guard
+217#0	鍔・鷹狩の鍔	Falconry Guard
+218#0	鍔・花月の鍔	Kagetsu Guard
+219#0	鍔・打鉄の鍔	Forged-Iron Guard
+220#0	鍔・白木の鍔	Plain Wood Guard
+221#0	鍔・悪骨の鍔	Bad Bone Guard
+222#0	鍔・鮫顎の鍔	Shark Jaw Guard
+223#0	鍔・黒鉄の鍔	Black Steel Guard
+224#0	鍔・小太刀の鍔	Short Sword Guard
+225#0	鍔・木墓の鍔	Commixture Guard
+226#0	鍔・無華の鍔	Simple Guard
+227#0	鍔・雲霞の鍔	Tarnish Guard
+228#0	鍔・胡蝶の鍔	Butterfly Guard
+229#0	鍔・忍刀の鍔	Ninja Sword Guard
+230#0	鍔・暁の鍔	Dawn Guard
+231#0	鍔・蜻蛉羽の鍔	Dragonfly Wing Guard
+232#0	鍔・紅月の鍔	Rouge Moon Guard
+233#0	鍔・飛鳥秘伝の鍔	Arcane Asuka Guard
+234#0	鍔・長刀の鍔	Long Sword Guard
+235#0	鍔・烏金の鍔	Crow Guard
+236#0	鍔・不刀の鍔	Cloth Guard
+237#0	鍔・輝銀の鍔	Shining Silver Guard
+238#0	鍔・鬼薊の鍔	Thistle Guard
+239#0	鍔・巌窟の鍔	Cavern Guard
+240#0	鍔・地金の槍鍔	Standard Spear Guard
+241#0	鍔・権化の槍鍔	Avatar Spear Guard
+242#0	鍔・蛇師の槍鍔	Snake Charmer Spear Guard
+243#0	鍔・絶門の槍鍔	Zetsumon Spear Guard
+244#0	鍔・羅刹の槍鍔	Rasetsu Spear Guard
+245#0	柄・黒地拵えの柄	Black Grip
+246#0	柄・茶地拵えの柄	Brown Grip
+247#0	柄・緑地拵えの柄	Green Grip
+248#0	柄・朱地拵えの柄	Vermillion Grip
+249#0	柄・土器色の柄	Clay Color Grip
+250#0	柄・黒鬼の柄	Dark Evil Grip
+251#0	柄・白菊の柄	Feverfew Grip
+252#0	柄・金毘羅の柄	Konpira Grip
+253#0	柄・角皮の柄	Hornified Leather Grip
+254#0	柄・茶金細工の柄	Golden Brown Grip
+255#0	柄・天の柄	Heaven Grip
+256#0	柄・地の柄	Earth Grip
+257#0	柄・鷹羽の柄	Falcon Wing Grip
+258#0	柄・霞月の柄	Tarnish Grip
+259#0	柄・地鉄の柄	Steel Grip
+260#0	柄・白木の柄	Plain Wood Grip
+261#0	柄・鬼骨の柄	Devil Bone Grip
+262#0	柄・鮫眼の柄	Shark Eye Grip
+263#0	柄・黒鉄の柄	Black Steel Grip
+264#0	柄・墨拵えの小柄	Black Small Grip
+265#0	柄・緋拵えの小柄	Red Small Grip
+266#0	柄・翠拵えの小柄	Green Small Grip
+267#0	柄・鳶拵えの小柄	Brown Small Grip
+268#0	柄・木槌の小柄	Mallet Small Grip
+269#0	柄・森森の小柄	Forest Small Grip
+270#0	柄・雲影の小柄	Cloud Shadow Small Grip
+271#0	柄・舞胡の小柄	Dancing Butterfly Grip
+272#0	柄・忍刀の柄	Ninja Sword Grip
+273#0	柄・暁の柄	Dawn Grip
+274#0	柄・蜻蛉眼の柄	Dragonfly Eye Grip
+275#0	柄・妖月の柄	Shady Moon Grip
+276#0	柄・飛鳥秘伝の柄	Arcane Asuka Grip
+277#0	柄・雲神の柄	Deity of Cloud Grip
+278#0	柄・火神の柄	Deity of Fire Grip
+279#0	柄・森神の柄	Deity of Forest Grip
+280#0	柄・土神の柄	Deity of Earth Grip
+281#0	柄・自明の柄	Self Evident Grip
+282#0	柄・神楽の柄	Kagura Grip
+283#0	柄・紫衣の柄	Purple Cloth Grip
+284#0	柄・鬼桜の柄	Hell Cherry Grip
+285#0	柄・巌窟の柄	Cavern Grip
+286#0	柄・黒牡丹の槍柄	Black Peony Spear Grip
+287#0	柄・茶の葉の槍柄	Tea Leaf Spear Grip
+288#0	柄・新緑の槍柄	Tender Green Spear Grip
+289#0	柄・紅葉の槍柄	Autumn Spear Grip
+290#0	柄・緑皮の槍柄	Green Bark Spear Grip
+291#0	柄・紫衣の槍柄	Purple Cloth Spear Grip
+292#0	柄・邪艶の槍柄	Glowing Spear Grip
+293#0	柄・羅刹の槍柄	Rasetsu Spear Grip
+294#0	頭・鋼の柄頭	Steel Pommel
+295#0	頭・赤尾の柄頭	Red Tailed Pommel
+296#0	頭・白雲の柄頭	White Cloud Pommel
+297#0	頭・番の柄頭	Guarding Pommel
+298#0	頭・散花の柄頭	Falling Blossom Pommel
+299#0	頭・露の柄頭	Dew Pommel
+300#0	頭・金染めの柄頭	Gold Dyed Pommel
+301#0	頭・白銀の柄頭	White Silver Pommel
+302#0	頭・黄金の柄頭	Golden Pommel
+303#0	頭・鷹巣の柄頭	Hawk Nest Pommel
+304#0	頭・明月の柄頭	Bright Moon Pommel
+305#0	頭・一発の柄頭	Ippatsu Pommel
+306#0	頭・白木の柄頭	Plain Wood Pommel
+307#0	頭・邪骨の柄頭	Evil Bone Pommel
+308#0	頭・鮫尾の柄頭	Shark Tail Pommel
+309#0	頭・黒鉄の柄頭	Black Steel Pommel
+310#0	頭・小太刀の柄頭	Short Sword Pommel
+311#0	頭・黒点の柄頭	Black Gold Pommel
+312#0	頭・不動の柄頭	Fudo Pommel
+313#0	頭・夏雲の柄頭	Summer Cloud Pommel
+314#0	頭・幻夢の柄頭	Phantasm Pommel
+315#0	頭・忍刀の柄頭	Ninja Sword Pommel
+316#0	頭・暁の柄頭	Dawn Pommel
+317#0	頭・蜻蛉頭の柄頭	Dragonfly Head Pommel
+318#0	頭・影月の柄頭	Shadow Moon Pommel
+319#0	頭・飛鳥秘伝の柄頭	Arcane Asuka Pommel
+320#0	頭・地金の柄頭	Bare-Metal Pommel
+321#0	頭・金剛の柄頭	Diamond Pommel
+322#0	頭・仙刃の柄頭	Hsien Blade Pommel
+323#0	頭・唐草の柄頭	Arabesque Pommel
+324#0	頭・鬼蓮の柄頭	Demon Pommel
+325#0	頭・巌窟の柄頭	Cavern Pommel
+326#0	頭・金工の槍柄頭	Standard Spear Pommel
+327#0	頭・三眼の槍柄頭	Three-Eyed Spear Pommel
+328#0	頭・鉄削の槍柄頭	Steel Shaving Spear Pommel
+329#0	頭・剣斬の槍柄頭	Blade Slicer Spear Pommel
+330#0	頭・羅刹の槍柄頭	Rasetsu Spear Pommel
+331#0	蘭様の御刀	Araragi's Blade
+332#0	桜蓮根	Sakura-Renkon
+333#0	小枝	Stick
+334#0	刃・葵の小刀身	Alcea Rosea Small Blade
+335#0	鍔・羅紗掻の鍔	Dipsacus Guard
+336#0	柄・落花の小柄	Floral Small Grip
+337#0	頭・御柳の柄頭	Leptospermum Pommel
+338#0	刃・桜耀の小刀身	Glorious Small Blade
+339#0	鍔・桜耀の鍔	Glorious Guard
+340#0	柄・桜耀の小柄	Glorious Small Grip
+341#0	頭・桜耀の柄頭	Glorious Pommel
+342#0	柄・藍金細工の柄	Blue Gold Grip
+343#0	柄・葉金細工の柄	Gold Leaf Grip
+344#0	柄・鈍金細工の柄	Pure Gold Grip
+345#0	マグロ	Tuna
+346#0	ホウキ	Broom
+347#0	刃・鉄塊の刀身	Iron Chunk Blade
+348#0	鍔・鉄塊の鍔	Iron Chunk Guard
+349#0	柄・鉄塊の柄	Iron Chunk Grip
+350#0	頭・鉄塊の柄頭	Iron Chunk Pommel
+351#0	刃・種子の槍刀身	Harquebus Spear Blade
+352#0	鍔・種子の槍鍔	Harquebus Spear Guard
+353#0	柄・種子の槍柄	Harquebus Spear Grip
+354#0	頭・種子の槍柄頭	Harquebus Spear Pommel
+355#0	刃・未来の刀身	Future Blade
+356#0	鍔・未来の鍔	Future Guard
+357#0	柄・未来の柄	Future Grip
+358#0	頭・未来の柄頭	Future Pommel
+359#0	刃・機械仕掛の刀身	Mechanical Blade
+360#0	鍔・機械仕掛の鍔	Mechanical Guard
+361#0	柄・機械仕掛の柄	Mechanical Grip
+362#0	頭・機械仕掛の柄頭	Mechanical Pommel
+363#0	刃・紙の刀身	Paper Blade
+364#0	鍔・紙の鍔	Paper Guard
+365#0	柄・紙の柄	Paper Grip
+366#0	頭・紙の柄頭	Paper Pommel
+367#0	刃・鉄人の刀身	Iron Culinarian Blade
+368#0	鍔・鉄人の鍔	Iron Culinarian Guard
+369#0	柄・鉄人の柄	Iron Culinarian Grip
+370#0	頭・鉄人の柄頭	Iron Culinarian Pommel
+371#0	刃・ハイカラな刀身	Plush Blade
+372#0	鍔・ハイカラな鍔	Plush Guard
+373#0	柄・ハイカラな柄	Plush Grip
+374#0	頭・ハイカラな柄頭	Plush Pommel
+375#0	刃・海で取れた刀身	Seaworthy Blade
+376#0	鍔・海で取れた鍔	Seaworthy Guard
+377#0	柄・海で取れた柄	Seaworthy Grip
+378#0	頭・海で取れた柄頭	Seaworthy Pommel
+379#0	刃・畑で取れた刀身	Field Grown Blade
+380#0	鍔・畑で取れた鍔	Field Grown Guard
+381#0	柄・畑で取れた柄	Field Grown Grip
+382#0	頭・畑で取れた柄頭	Field Grown Pommel
+383#0	刃・灰金愚の刀身	Viking Blade
+384#0	鍔・灰金愚の鍔	Viking Guard
+385#0	柄・灰金愚の柄	Viking Grip
+386#0	頭・灰金愚の柄頭	Viking Pommel

@@ -1,0 +1,44 @@
+Script/scenario/p200/B00_3_02_fs_Before.sx#7	良いところへ来たな	You're just in time.	SetSelif
+Script/scenario/p200/B00_3_02_fs_Before.sx#28	貴様に仕事を頼みたい	I've got a job for you.	SetSelif
+Script/scenario/p200/B00_3_02_fs_Before.sx#49	実利城に巣くう~n野武士どもの中に~nこちらに通じている者がおる	We've got a spy among that~nlot of bandits that~nhang out in Castle Minori.	SetSelif
+Script/scenario/p200/B00_3_02_fs_Before.sx#70	貴様には そ奴との~n繋ぎ役をやってもらう	I need you to act as~nhis connection.	SetSelif
+Script/scenario/p200/B00_3_02_fs_Before.sx#91	まずは 奴と会ってこい	First, go and meet him.	SetSelif
+Script/scenario/p200/B00_3_02_fs_Before.sx#112	そいつに話を聞けば~nわかる手筈だ	He'll tell you~nall about the plan.	SetSelif
+Script/scenario/p200/B00_3_02_fs_Before.sx#132	密偵の仕事を受けます	Leave the secret agent work to me.	SetTalkSelect
+Script/scenario/p200/B00_3_02_fs_Before.sx#133	丁重にお断りします	I'll have to politely decline.	SetTalkSelect
+Script/scenario/p200/B00_3_02_fs_Before.sx#151	では この密書を奴に届けてこい	Good, then take this secret message to him.	SetSelif
+Script/scenario/p200/B00_3_02_fs_Before.sx#172	奴は夜になると~n御幹町のどこかに現れるだろう	He should be hanging around~nOmiki Town once it gets dark.	SetSelif
+Script/scenario/p200/B00_3_02_fs_Before.sx#193	ただし~n夜が明けたらこの仕事は失敗だ！	However, if dawn breaks before you're~ndone, then you've failed.	SetSelif
+Script/scenario/p200/B00_3_02_fs_Before.sx#214	忠告しておくが~n小さな予感のする場所に寄り道して~nこの計画を潰すなよ！	Let me warn you,~ndon't go wandering off~nand ruin this plan!	SetSelif
+Script/scenario/p200/B00_3_02_fs_Before.sx#235	ふふふ~nこの話 聞いた以上は~nもはや断れぬぞ	Hehehe...~nNow that you've heard this much,~nyou can't refuse it now! Got it?!	SetSelif
+Script/scenario/p200/B00_3_02_fs_Before.sx#256	わかったな？	Got it?	SetSelif
+Script/scenario/p200/B00_3_02_fs_Before.sx#276	理解した	Understood.	SetTalkSelect
+Script/scenario/p200/B00_3_02_fs_Before.sx#277	もう一度お願いします	Can you explain that again?	SetTalkSelect
+Script/scenario/p200/B00_3_02_fs_Before.sx#295	よし！ では行け！	Alright! Now, be gone!	SetSelif
+Script/scenario/p200/B00_3_02_fs_Before.sx#316	ちゃんと聞いとけ！~n間抜けめが！	Listen up!~nYou idiot!	SetSelif
+Script/scenario/p200/B00_3_02_fs_Before.sx#337	ふん そうか	Hmmm, is that so?	SetSelif
+Script/scenario/p200/B00_3_02_fs_Before.sx#358	ならば他の者に頼むとしよう	Then I'll just have to ask someone else.	SetSelif
+Script/scenario/p200/B00_3_02_fs_Before.sx#379	貴様の代わりなどいくらでもいる	There are any number of replacements for you.	SetSelif
+Script/scenario/p200/B00_3_02_fs_Failure.sx#7	まったく使えん奴だ！	You're useless!	SetSelif
+Script/scenario/p200/B00_3_02_fs_Failure.sx#28	もう少しうまくやれると~n思ったんだがな	I thought you'd be able to~ndo at least a bit better.	SetSelif
+Script/scenario/p200/B00_3_02_fs_Failure.sx#49	ふん まあいい	Oh well.	SetSelif
+Script/scenario/p200/B00_3_02_fs_Failure.sx#70	これは手間賃だ~nありがたく受け取れ	Here's something for your trouble.~nBe grateful for it.	SetSelif
+Script/scenario/p200/B00_3_02_fs_Success.sx#7	そうか 準備は万全か	I see. It looks like you're ready.	SetSelif
+Script/scenario/p200/B00_3_02_fs_Success.sx#28	そいつは良い知らせだ	That's good to hear.	SetSelif
+Script/scenario/p200/B00_3_02_fs_Success.sx#49	よくやった	Good job.	SetSelif
+Script/scenario/p200/B00_3_02_fs_Success.sx#70	これは褒美だ~nありがたく受け取れ！	Here's a little reward.~nBe grateful for it.	SetSelif
+Script/scenario/p200/B00_4_01.sx#7	ああ おまえか	Oh, it's you.	SetTelopTable
+Script/scenario/p200/B00_4_01.sx#32	どうした 俺になにか用か？	What is it?~nWhat do you want with me?	SetTelopTable
+Script/scenario/p200/B00_4_01.sx#106	気合入ってるな	You're working so hard.	SetTalkSelect
+Script/scenario/p200/B00_4_01.sx#107	桜花党について訊きたい	Tell me about Ouka Clan.	SetTalkSelect
+Script/scenario/p200/B00_4_01.sx#108	かわやはどこだ？	Where can I take a piss at?	SetTalkSelect
+Script/scenario/p200/B00_4_01.sx#126	ああ~n俺たち桜花党の決起の日は近い	Yes, the day we strike draws near.	SetTelopTable
+Script/scenario/p200/B00_4_01.sx#151	その日のため 腕を磨いておかねばな	And we must be prepared.~nThere is much at stake.	SetTelopTable
+Script/scenario/p200/B00_4_01.sx#253	おまえも知っての通り	As you know,	SetTelopTable
+Script/scenario/p200/B00_4_01.sx#278	祇州天奈は 代々~n桜井家が治めていた国だ	Amana was under the rule of~nSakurai Clan for generations.	SetTelopTable
+Script/scenario/p200/B00_4_01.sx#290	それを 配下であった藤森主膳が~n下克上とかほざいて奪っていったのだ	Shuzen... he was once a Sakurai vassal,~nbut he betrayed and overthrew our lord.	SetTelopTable
+Script/scenario/p200/B00_4_01.sx#315	桜井家の禄を食んでいた者として~n俺たちは 御家の復興のために戦っている	We fought for the pride of Sakurai Clan.~nNow we fight to restore its former glory.	SetTelopTable
+Script/scenario/p200/B00_4_01.sx#340	桜花党は 真の志をもつ侍集団として~n打倒藤森のための力を蓄えているのだ！	We are all samurai. True of heart, and we must be strong.~nWe need to end Shuzen's rule for good!	SetTelopTable
+Script/scenario/p200/B00_4_01.sx#561	かわや……だと？	What, are you kidding?	SetTelopTable
+Script/scenario/p200/B00_4_01.sx#586	俺は忙しいんだ~n他の者に訊け！	I'm busy! Ask someone else!	SetTelopTable
+Script/scenario/p200/B00_4_01.sx#598	来たるべき日に備えて~n少しでも腕を磨いておかねばならん！	There is much to do. I must prepare.~nThe battle draws near!	SetTelopTable
